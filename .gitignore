@@ -1,0 +1,28 @@
+/CARLA_0.9.15/
+**/__pycache__/
+*.py[cod]
+**/tmp__*/
+**/.env
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.avi
+*.mp4
+**/carla/dist/
+**/transfuser_demo/local/
+**/evaluation_output/
+**/dynamic/
+**/runs/**
+!/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/
+!/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip
+!/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/bc-anticipation-fit-20261221-104712-573235/
+!/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/bc-anticipation-fit-20261221-104712-573235/response.zip
+**/vae/log_dir/**
+!/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/vae/log_dir/vae_64/
+!/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/vae/log_dir/vae_64/best.tar
+**/tensorboard/**
+!/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/tensorboard/PPO_DDPG_finetuning/
+!/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/tensorboard/PPO_DDPG_finetuning/model_1000000_steps.zip
