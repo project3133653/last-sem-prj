@@ -48,6 +48,8 @@ class PendingCrossing:
 class Recovery:
     """Keep one unresolved record per observed conflict until visibly clear."""
 
+    extra_stop_distance_m = 0.
+
     def __init__(self):
         self.reset()
 
@@ -104,7 +106,7 @@ class Recovery:
             return 2
         # Request STOP close to the last measured conflict. A close or
         # already-passed unresolved site never expires merely with time.
-        stopping_m = max(5., 3. + .4 * speed_mps + speed_mps ** 2 / 6.)
+        stopping_m = max(5., 3. + .4 * speed_mps + speed_mps ** 2 / 6.) + self.extra_stop_distance_m
         return 0 if min(s.site_m for s in self.pending.values()) - progress_m <= stopping_m else 1
 
 

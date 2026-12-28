@@ -139,6 +139,11 @@ class CarlaRouteEnv(gym.Env):
         self.sensors.append(collision)
         collision.listen(self._collision)
         self.camera = self._camera("dashboard", 160, 80)
+        self.van_camera = None
+        if getattr(self.args, "van_caution_camera", False):
+            from van_caution import DASHBOARD_SIZE
+
+            self.van_camera = self._camera("dashboard", *DASHBOARD_SIZE)
         self.instances = (self._camera("dashboard", 160, 80, "instance_segmentation")
                           if self.mode == "occluded" else None)
         self.visibility = {}
@@ -166,6 +171,8 @@ class CarlaRouteEnv(gym.Env):
 
     def _snapshot(self, frame):
         rgb = self._frame(self.camera, frame)
+        if self.van_camera is not None:
+            self.van_rgb = self._frame(self.van_camera, frame)
         actors = self.scenario.actors
         if self.instances:
             mask = self._frame(self.instances, frame)

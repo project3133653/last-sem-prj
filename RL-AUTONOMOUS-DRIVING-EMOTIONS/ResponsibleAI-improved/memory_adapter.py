@@ -6,6 +6,24 @@ from torch.nn.functional import cross_entropy
 from config import ROOT
 
 EXAMPLES = ROOT / "runs/actor-collect-20261217-113000-205579/examples.npz"
+SAVED_COLUMNS = ROOT / "runs/memory-pilot-20261217-231053-784148/history_columns.npy"
+
+
+def history_slots(policy):
+    spaces = policy.observation_space.spaces
+    offset = sum(int(np.prod(spaces[k].shape)) for k in list(spaces)[:list(spaces).index("traffic")])
+    return slice(offset + 12, offset + 14)
+
+
+def load_columns(model, path=SAVED_COLUMNS):
+    """Restore the pilot's frozen V/M weights on the original PPO+BC reference."""
+    columns = np.load(path, allow_pickle=False)
+    weights = model.policy.mlp_extractor.policy_net[0].weight
+    slots = history_slots(model.policy)
+    if columns.shape != weights[:, slots].shape or not np.isfinite(columns).all():
+        raise ValueError(f"Invalid saved history columns: {path}")
+    with torch.no_grad():
+        weights[:, slots].copy_(torch.as_tensor(columns, device=weights.device))
 
 
 def fit_columns(model, seed=100):
@@ -34,8 +52,7 @@ def fit_columns(model, seed=100):
     traffic[masked, 11] = 0
     obs = {k: torch.from_numpy(v) for k, v in states.items()}
     x = policy.extract_features(obs)
-    offset = sum(int(np.prod(spaces[k].shape)) for k in list(spaces)[:list(spaces).index("traffic")])
-    slots = slice(offset + 12, offset + 14)
+    slots = history_slots(policy)
     assert torch.equal(x[:, slots], obs["traffic"][:, -2:])
     net = policy.mlp_extractor.policy_net
     weights = net[0].weight

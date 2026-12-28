@@ -18,17 +18,13 @@ from run import OUTPUT, session
 from run_common import environment, parser, Trace
 from vigilance_rl import evaluation_cases
 
-TRUCK_DEMO = Path(__file__).resolve().parents[1] / "transfuser_demo"
+sys.path.append(str(Path(__file__).resolve().parents[1] / "transfuser_demo"))
+from truck_crossing import TruckCrossing
 
 
 class TruckScenario(Scenario):
     """Reuse the actual truck placement, pedestrian controls and visibility checks."""
     def spawn(self):
-        demo_path = str(TRUCK_DEMO)
-        if demo_path not in sys.path:
-            sys.path.append(demo_path)
-        from truck_crossing import TruckCrossing
-
         start = self.env.map.get_spawn_points()[28]
         self.case = TruckCrossing(self.world, self.env.map, start, FPS, {"fov": 90})
         self.actors.extend([self.case.truck, self.case.walker])
@@ -94,15 +90,6 @@ def mode_for(name):
             "signals": "clear"}.get(name, name)
 
 
-def evaluation_routes():
-    cases = [("clear", 71001), ("lead", 71002), ("lead-clear", 71002),
-             ("crossing", 71003), ("crossing-clear", 71003),
-             ("intact", 84500), ("blackout", 84500)]
-    if (TRUCK_DEMO / "truck_crossing.py").is_file():
-        cases.append(("truck", 71004))
-    return [((28, 83), cases), ((70, 11), [("signals", 71005)])]
-
-
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("model_b", type=Path)
@@ -114,7 +101,10 @@ def main():
     root.mkdir(parents=True)
     print("Evaluation", root)
     results = []
-    routes = evaluation_routes()
+    routes = [((28, 83), [("clear", 71001), ("lead", 71002), ("lead-clear", 71002),
+                         ("crossing", 71003), ("crossing-clear", 71003),
+                         ("intact", 84500), ("blackout", 84500), ("truck", 71004)]),
+              ((70, 11), [("signals", 71005)])]
     for variant, path in [("B", options.model_b), ("A", options.model_a)]:
         model = load_policy(path, resume=True)
         if getattr(model, "observation_variant", "A") != variant:

@@ -24,6 +24,25 @@ class CrossingRecoveryTests(unittest.TestCase):
         self.assertEqual(self.monitor.cap(24., 0.), 0)
         self.assertEqual(self.monitor.confirmed, 0)
 
+    def test_extra_stop_distance_only_moves_the_unresolved_stop_boundary(self):
+        self.monitor.extra_stop_distance_m = 1.
+        self.monitor.update([self.conflict], 14.5)
+        self.assertEqual(self.monitor.cap(14.5, 0.), 2)
+        self.monitor.update([], 14.5)
+        unmodified = Recovery()
+        unmodified.update([self.conflict], 14.5)
+        unmodified.update([], 14.5)
+        self.assertEqual(unmodified.cap(14.5, 0.), 1)
+        self.assertEqual(self.monitor.cap(14.5, 0.), 0)
+        self.assertEqual(self.monitor.cap(13.9, 0.), 1)
+        for _ in range(CLEAR_TICKS - 1):
+            self.monitor.update([self.clear], 14.5)
+        self.assertEqual(self.monitor.confirmed, 0)
+        self.assertEqual(self.monitor.cap(14.5, 0.), 0)
+        self.monitor.update([self.clear], 14.5)
+        self.assertEqual(self.monitor.confirmed, 1)
+        self.assertEqual(self.monitor.cap(14.5, 0.), 2)
+
     def test_reacquired_blockage_resets_confirmation(self):
         self.monitor.update([self.conflict], 15.)
         self.monitor.update([], 15.)

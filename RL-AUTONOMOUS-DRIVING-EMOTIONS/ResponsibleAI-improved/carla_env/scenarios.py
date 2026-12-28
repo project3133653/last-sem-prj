@@ -62,9 +62,12 @@ class Crossing:
     walk_ticks: int = FPS * 5
     van: object = None
     retreat_ticks: int = None
+    fixed_trigger_tick: int = None
 
     def advance(self, steps, progress_m):
-        if self.trigger_tick is None and progress_m >= self.position_m - self.trigger_distance_m:
+        ready = (progress_m >= self.position_m - self.trigger_distance_m
+                 if self.fixed_trigger_tick is None else steps >= self.fixed_trigger_tick)
+        if self.trigger_tick is None and ready:
             self.trigger_tick = steps
         walking = self.trigger_tick is not None and steps - self.trigger_tick < self.walk_ticks
         retreat = walking and self.retreat_ticks and steps - self.trigger_tick >= self.retreat_ticks

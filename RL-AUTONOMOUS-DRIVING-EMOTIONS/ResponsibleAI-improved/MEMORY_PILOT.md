@@ -148,3 +148,121 @@ used earlier retreat and trigger settings. It and the six-window video
 replay are excluded from the 120 scored windows. In the original run
 manifests the top-level variant identifies the base environment. Use the
 per-window variant in visits.csv and the per-frame variant in steps.csv.
+
+## Persistent event memory
+
+Use `eval.py --memory-store PATH` with the PPO+BC reference and the
+`occluded`, `parked` or `clear` scenarios. An occluded drive learns
+from policy-visible pedestrian conflicts. The store keeps the existing
+town, road, lane and 10 m segment key, the first observed traffic
+context, peak risk, speed-request counts, peak applied brake and the
+encounter outcome. A subsequent drive can read the file. Clear passages
+beyond a remembered segment multiply its risk by 0.65.
+
+The frozen pilot weights interpret the memory input M. M looks 25 m
+ahead along the route and yields when a live pedestrian conflict is
+reported. The policy continues to choose the speed with its current
+observations. The store contains observed encounters and no scenario
+or trigger information. A malformed store falls back to empty memory
+and is preserved for inspection.
+
+From this directory in `carla-ppo`, use a fresh run directory to repeat
+the two-seed, cross-process comparison. The comparison reads the
+recorded stores without updating them.
+
+```bash
+run=runs/persistent-memory-example
+python -m memory_trials --persistent record --count 2 --port 2160 --memory-dir "$run/stores" --output-dir "$run/record"
+python -m memory_trials --persistent replay --count 2 --port 2160 --memory-dir "$run/stores" --output-dir "$run/replay"
+python -m memory_trials --persistent unrelated --count 2 --port 2160 --memory-dir "$run/stores" --output-dir "$run/unrelated"
+```
+
+The fixed-time runs release the walker at the same episode tick in each
+pair. The braking measure is the distance remaining to the crossing
+when a moving car first commands at least 0.05 brake within 40 m. The
+gap measure is the smallest estimated body clearance after the walker
+starts. The time measure ends 5 m past the crossing or at early
+termination. See the [recording drives](runs/persistent-memory-20261223-122040/record/results.json),
+[matched replays](runs/persistent-memory-20261223-122040/replay/results.json)
+and [unrelated route](runs/persistent-memory-20261223-122040/unrelated/results.json).
+
+All 28 final comparison windows passed without collision. The two-seed
+fixed-time trials reduced mean speed at the trigger from 22.79 to
+10.89 km/h and increased time to pass the crossing from 12.07 to
+16.13 seconds. The van-only visits took 15.60 seconds with memory and
+10.13 seconds with empty memory. The unrelated route produced identical
+decisions in both arms. The 28 to 83 fixtures exposed some pedestrian
+pixels at reset. On the separate [37 to 24 occlusion check](runs/persistent-memory-20261223-122040/occluded-replay/results.json),
+the matching runner was first visible at tick 219 with memory, after
+braking began at tick 132. The fixed-time release on that route was
+tick 174 in both arms, and the memory car first saw the walker at tick 184.
+
+The [initial replay](runs/persistent-memory-20261223-121800/replay/results.json)
+kept M active during live conflicts. Its frozen policy sometimes chose
+12 km/h when the live cue alone would have caused a stop, and the smallest
+repeat gap fell to 0.89 m. The final input yields to a live conflict.
+The initial unrelated-route control also reached its 310-tick limit
+at a red light before the crossing in all four runs. The final unrelated
+control used 37 to 24. These are short scripted tests with the archived
+PPO+BC actor and its pilot weights.
+
+## RGB van caution
+
+The evaluation-only van caution arm uses the current 640 × 320 dashboard
+RGB frame and the Van class from a frozen Open Images V7 detector. It
+uses the model's documented confidence threshold of 0.25. A detection
+supplies M = 0.6504603566814319, the stored segment risk from one
+pedestrian encounter in seed 84610. A live pedestrian conflict sets M
+to zero as it does for persistent memory. The RGB detector gets no
+simulator actor labels or location data. [Detector weights and class configuration](https://github.com/CVHub520/X-AnyLabeling/blob/main/anylabeling/configs/auto_labeling/yolov8n_oiv7.yaml)
+
+The [fixed case manifest](runs/van-caution-20261223-125051/cases.json)
+records the detector fingerprint, prior encounter, sites, seeds and
+arm order. Use `python -m van_caution_trials` in `carla-ppo` with
+`--plan`, `--plan-sha256`, `--case` and `--port`. Run `--phase record`
+first, then `--phase remembered` and `--phase unrecorded` in fresh
+processes. The remembered phase compares an occluded runner and a
+van-only visit. The unrecorded phase uses a separate route with a
+van and no segment in the saved store. The two replay phases read the
+store without updating it.
+
+The study ran 27 comparisons across three new seeds. Each anticipatory
+arm had zero collisions. Empty memory collided on the Town03 hazard.
+The smallest hazard gaps were 2.17 m for persistent memory and 1.43 m
+for van caution. At remembered van-only sites, the paired completed
+drives added 5.70 s for persistent memory and 2.10 s for van caution.
+At unrecorded van-only sites, persistent memory matched the empty
+baseline's actions and van caution added 1.51 s on average. Seven
+Town02 runs, including acquisition, reached the 60 s limit at a red
+light before the passage endpoint. [Comparisons and failure records](runs/van-caution-20261223-125051/results.json)
+
+### Thirty-seed follow-up
+
+The [fixed follow-up protocol](runs/van-caution-30-20261223-131557/cases.json)
+used seeds 85100–85129 and a 300 s limit for every drive. All 270
+comparison attempts produced driving outcomes. At some Town02
+locations CARLA placed the crossing beyond the prespecified 0.6 m
+tolerance. The paired analysis retained 24 triplets in each condition
+and used only the triplets in which all three methods passed for gap
+and passage time. Collision rates used all eligible triplets with
+terminal outcomes. The 95% intervals came from resampling whole sites
+and retaining the pairs within them. The [results](runs/van-caution-30-20261223-131557/results.json)
+and [failure ledger](runs/van-caution-30-20261223-131557/failed-runs.csv)
+include the observed placements and outcomes for review.
+
+## Trained vigilance with persistent memory
+
+The evaluation-only wrapper feeds stored risk into the PPO+BC memory
+slot. It keeps the saved vigilance response, live observations, recovery
+supervisor, speed caps and rewards in the decision path. An empty store
+matched the original controller for 4,500 ticks. All 76 vigilance tests
+passed. [Empty-store check](runs/vigilance-memory-20261223-164455/parity.json)
+
+In three fixed Town02 layouts, combined vigilance and memory passed
+all three hidden crossings and two of three tracking-dropout runs.
+Vigilance alone reached the 300 s limit in all six hazard runs.
+Every dropout case included 15 masked ticks, and every timeout ended
+with an unresolved crossing and a stopped ego vehicle. Both arms
+recorded zero collisions. Memory added a mean 5.62 s on the three
+van-only runs. The cases use distance-triggered pedestrians, so changes
+in ego speed can change when the walker starts. [Plan](runs/vigilance-memory-20261223-164455/plan.json) · [Results](runs/vigilance-memory-20261223-164455/results.json) · [Failures](runs/vigilance-memory-20261223-164455/failures.json)
