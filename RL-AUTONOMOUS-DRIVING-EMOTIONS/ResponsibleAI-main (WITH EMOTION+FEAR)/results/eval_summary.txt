@@ -1,0 +1,31 @@
+======================================================================
+  EVALUATION SUMMARY — Emotion + Fear Aware Driving Agent
+======================================================================
+
+  Episodes:                  10
+  Success Rate:              7/10 (70%)
+
+  PERFORMANCE
+    Avg Total Reward:        4064.6 ± 2489.9
+    Avg Speed:               10.4 ± 4.6 km/h
+    Avg Center Deviation:    0.354 ± 0.347 m
+
+  SAFETY
+    Red Light Compliance:    95.0%
+    Pedestrian Yield Rate:   22.3%
+    Total Collisions:        3
+    Pedestrian Collisions:   3
+
+  EMOTION / FEAR
+    Avg Fear Score:          0.2704 ± 0.0324
+    Max Fear Score:          0.8625
+    Fear Dominant %:         17.8%
+
+  DOMINANT EMOTION DISTRIBUTION
+    Calmness                9459 steps  (76.7%)
+    Fear                    1948 steps  (15.8%)
+    Laziness                 903 steps  (7.3%)
+    Urgency                   21 steps  (0.2%)
+    Restlessness               0 steps  (0.0%)
+
+======================================================================

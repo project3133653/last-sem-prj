@@ -1,0 +1,3838 @@
+{
+  "remembered hazard": {
+    "overall": {
+      "pairs": 16,
+      "valid_pairs": 4,
+      "sites": 8,
+      "valid_sites": 3,
+      "conflicts": {
+        "possible conflict | no conflict": 3,
+        "passed before trigger | no conflict": 2,
+        "passed before trigger | passed before trigger": 6,
+        "no conflict | no conflict": 3,
+        "possible conflict | possible conflict": 1,
+        "passed before trigger | possible conflict": 1
+      },
+      "off_collisions": 2,
+      "on_collisions": 0,
+      "off_timeouts": 1,
+      "on_timeouts": 1,
+      "added_collisions": 0,
+      "added_timeouts": 1,
+      "brake_onset_s": {
+        "mean": -3.422222222222222,
+        "pairs": 4,
+        "sites": 3,
+        "signs": {
+          "negative": 3
+        },
+        "availability": {
+          "paired": 4
+        }
+      },
+      "brake_upstream_m": {
+        "mean": 21.7333884138421,
+        "pairs": 4,
+        "sites": 3,
+        "signs": {
+          "positive": 3
+        }
+      },
+      "brake_speed_mps": {
+        "mean": -0.005345662434895833,
+        "pairs": 4,
+        "sites": 3,
+        "signs": {
+          "negative": 3
+        }
+      },
+      "min_gap_m": {
+        "mean": 0.25099062776506936,
+        "pairs": 4,
+        "sites": 3,
+        "signs": {
+          "positive": 2,
+          "negative": 1
+        },
+        "availability": {
+          "paired": 4
+        }
+      },
+      "passage_s": {
+        "mean": 7.6,
+        "pairs": 2,
+        "sites": 2,
+        "signs": {
+          "positive": 2
+        }
+      },
+      "first_visible_tick": {
+        "mean": 26.833333333333332,
+        "pairs": 4,
+        "sites": 3,
+        "signs": {
+          "positive": 2,
+          "zero": 1
+        }
+      },
+      "first_detection_tick": {
+        "mean": 11,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      }
+    },
+    "by_road": {
+      "9": {
+        "pairs": 2,
+        "valid_pairs": 2,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "possible conflict | no conflict": 1,
+          "passed before trigger | no conflict": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 1,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": -3.466666666666667,
+          "pairs": 2,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          },
+          "availability": {
+            "paired": 2
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 22.033349218032463,
+          "pairs": 2,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "brake_speed_mps": {
+          "mean": -0.011449813842773438,
+          "pairs": 2,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          }
+        },
+        "min_gap_m": {
+          "mean": 1.3871170299987448,
+          "pairs": 2,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          },
+          "availability": {
+            "paired": 2
+          }
+        },
+        "passage_s": {
+          "mean": 7.333333333333332,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": 29.5,
+          "pairs": 2,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": 11,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        }
+      },
+      "19": {
+        "pairs": 2,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "passed before trigger | passed before trigger": 1,
+          "no conflict | no conflict": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "24": {
+        "pairs": 2,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "passed before trigger | passed before trigger": 2
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "34": {
+        "pairs": 2,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "passed before trigger | passed before trigger": 1,
+          "no conflict | no conflict": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "37": {
+        "pairs": 8,
+        "valid_pairs": 2,
+        "sites": 4,
+        "valid_sites": 2,
+        "conflicts": {
+          "possible conflict | possible conflict": 1,
+          "passed before trigger | passed before trigger": 2,
+          "passed before trigger | no conflict": 1,
+          "possible conflict | no conflict": 2,
+          "passed before trigger | possible conflict": 1,
+          "no conflict | no conflict": 1
+        },
+        "off_collisions": 2,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 1,
+        "added_collisions": 0,
+        "added_timeouts": 1,
+        "brake_onset_s": {
+          "mean": -3.3999999999999995,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "negative": 2
+          },
+          "availability": {
+            "paired": 2
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 21.58340801174692,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "positive": 2
+          }
+        },
+        "brake_speed_mps": {
+          "mean": -0.0022935867309570312,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "negative": 2
+          }
+        },
+        "min_gap_m": {
+          "mean": -0.3170725733517683,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "positive": 1,
+            "negative": 1
+          },
+          "availability": {
+            "paired": 2
+          }
+        },
+        "passage_s": {
+          "mean": 7.866666666666667,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": 25.5,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "positive": 1,
+            "zero": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      }
+    },
+    "without_road_37": {
+      "pairs": 8,
+      "valid_pairs": 2,
+      "sites": 4,
+      "valid_sites": 1,
+      "conflicts": {
+        "possible conflict | no conflict": 1,
+        "passed before trigger | no conflict": 1,
+        "passed before trigger | passed before trigger": 4,
+        "no conflict | no conflict": 2
+      },
+      "off_collisions": 0,
+      "on_collisions": 0,
+      "off_timeouts": 1,
+      "on_timeouts": 0,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": -3.466666666666667,
+        "pairs": 2,
+        "sites": 1,
+        "signs": {
+          "negative": 1
+        },
+        "availability": {
+          "paired": 2
+        }
+      },
+      "brake_upstream_m": {
+        "mean": 22.033349218032463,
+        "pairs": 2,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      },
+      "brake_speed_mps": {
+        "mean": -0.011449813842773438,
+        "pairs": 2,
+        "sites": 1,
+        "signs": {
+          "negative": 1
+        }
+      },
+      "min_gap_m": {
+        "mean": 1.3871170299987448,
+        "pairs": 2,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        },
+        "availability": {
+          "paired": 2
+        }
+      },
+      "passage_s": {
+        "mean": 7.333333333333332,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      },
+      "first_visible_tick": {
+        "mean": 29.5,
+        "pairs": 2,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      },
+      "first_detection_tick": {
+        "mean": 11,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      }
+    }
+  },
+  "remembered empty": {
+    "overall": {
+      "pairs": 8,
+      "valid_pairs": 3,
+      "sites": 8,
+      "valid_sites": 3,
+      "conflicts": {
+        "empty | empty": 8
+      },
+      "off_collisions": 0,
+      "on_collisions": 0,
+      "off_timeouts": 0,
+      "on_timeouts": 0,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {},
+        "availability": {
+          "on only": 3
+        }
+      },
+      "brake_upstream_m": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "brake_speed_mps": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "min_gap_m": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {},
+        "availability": {
+          "neither": 3
+        }
+      },
+      "passage_s": {
+        "mean": 5.244444444444444,
+        "pairs": 3,
+        "sites": 3,
+        "signs": {
+          "positive": 3
+        }
+      },
+      "first_visible_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "first_detection_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      }
+    },
+    "by_road": {
+      "9": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "empty | empty": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "on only": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "passage_s": {
+          "mean": 5.266666666666666,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "19": {
+        "pairs": 1,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "empty | empty": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "24": {
+        "pairs": 1,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "empty | empty": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "34": {
+        "pairs": 1,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "empty | empty": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "37": {
+        "pairs": 4,
+        "valid_pairs": 2,
+        "sites": 4,
+        "valid_sites": 2,
+        "conflicts": {
+          "empty | empty": 4
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "on only": 2
+          }
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 2
+          }
+        },
+        "passage_s": {
+          "mean": 5.2333333333333325,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "positive": 2
+          }
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      }
+    },
+    "without_road_37": {
+      "pairs": 4,
+      "valid_pairs": 1,
+      "sites": 4,
+      "valid_sites": 1,
+      "conflicts": {
+        "empty | empty": 4
+      },
+      "off_collisions": 0,
+      "on_collisions": 0,
+      "off_timeouts": 0,
+      "on_timeouts": 0,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {},
+        "availability": {
+          "on only": 1
+        }
+      },
+      "brake_upstream_m": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "brake_speed_mps": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "min_gap_m": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {},
+        "availability": {
+          "neither": 1
+        }
+      },
+      "passage_s": {
+        "mean": 5.266666666666666,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      },
+      "first_visible_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "first_detection_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      }
+    }
+  },
+  "unfamiliar hazard": {
+    "overall": {
+      "pairs": 8,
+      "valid_pairs": 5,
+      "sites": 8,
+      "valid_sites": 5,
+      "conflicts": {
+        "no conflict | no conflict": 4,
+        "possible conflict | possible conflict": 4
+      },
+      "off_collisions": 3,
+      "on_collisions": 3,
+      "off_timeouts": 0,
+      "on_timeouts": 0,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": 0.0,
+        "pairs": 4,
+        "sites": 4,
+        "signs": {
+          "zero": 4
+        },
+        "availability": {
+          "paired": 4,
+          "neither": 1
+        }
+      },
+      "brake_upstream_m": {
+        "mean": 0.0,
+        "pairs": 4,
+        "sites": 4,
+        "signs": {
+          "zero": 4
+        }
+      },
+      "brake_speed_mps": {
+        "mean": 0.0,
+        "pairs": 4,
+        "sites": 4,
+        "signs": {
+          "zero": 4
+        }
+      },
+      "min_gap_m": {
+        "mean": 0.0,
+        "pairs": 5,
+        "sites": 5,
+        "signs": {
+          "zero": 5
+        },
+        "availability": {
+          "paired": 5
+        }
+      },
+      "passage_s": {
+        "mean": 0.0,
+        "pairs": 5,
+        "sites": 5,
+        "signs": {
+          "zero": 5
+        }
+      },
+      "first_visible_tick": {
+        "mean": 0,
+        "pairs": 5,
+        "sites": 5,
+        "signs": {
+          "zero": 5
+        }
+      },
+      "first_detection_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      }
+    },
+    "by_road": {
+      "19": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "no conflict | no conflict": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "brake_speed_mps": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "min_gap_m": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "passage_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": 0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "20": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "no conflict | no conflict": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "brake_speed_mps": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "min_gap_m": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "passage_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": 0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "30": {
+        "pairs": 1,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "possible conflict | possible conflict": 1
+        },
+        "off_collisions": 1,
+        "on_collisions": 1,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "34": {
+        "pairs": 1,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "possible conflict | possible conflict": 1
+        },
+        "off_collisions": 1,
+        "on_collisions": 1,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "37": {
+        "pairs": 3,
+        "valid_pairs": 3,
+        "sites": 3,
+        "valid_sites": 3,
+        "conflicts": {
+          "possible conflict | possible conflict": 1,
+          "no conflict | no conflict": 2
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": 0.0,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "zero": 2
+          },
+          "availability": {
+            "paired": 2,
+            "neither": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 0.0,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "zero": 2
+          }
+        },
+        "brake_speed_mps": {
+          "mean": 0.0,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "zero": 2
+          }
+        },
+        "min_gap_m": {
+          "mean": 0.0,
+          "pairs": 3,
+          "sites": 3,
+          "signs": {
+            "zero": 3
+          },
+          "availability": {
+            "paired": 3
+          }
+        },
+        "passage_s": {
+          "mean": 0.0,
+          "pairs": 3,
+          "sites": 3,
+          "signs": {
+            "zero": 3
+          }
+        },
+        "first_visible_tick": {
+          "mean": 0,
+          "pairs": 3,
+          "sites": 3,
+          "signs": {
+            "zero": 3
+          }
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "38": {
+        "pairs": 1,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "possible conflict | possible conflict": 1
+        },
+        "off_collisions": 1,
+        "on_collisions": 1,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      }
+    },
+    "without_road_37": {
+      "pairs": 5,
+      "valid_pairs": 2,
+      "sites": 5,
+      "valid_sites": 2,
+      "conflicts": {
+        "no conflict | no conflict": 2,
+        "possible conflict | possible conflict": 3
+      },
+      "off_collisions": 3,
+      "on_collisions": 3,
+      "off_timeouts": 0,
+      "on_timeouts": 0,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": 0.0,
+        "pairs": 2,
+        "sites": 2,
+        "signs": {
+          "zero": 2
+        },
+        "availability": {
+          "paired": 2
+        }
+      },
+      "brake_upstream_m": {
+        "mean": 0.0,
+        "pairs": 2,
+        "sites": 2,
+        "signs": {
+          "zero": 2
+        }
+      },
+      "brake_speed_mps": {
+        "mean": 0.0,
+        "pairs": 2,
+        "sites": 2,
+        "signs": {
+          "zero": 2
+        }
+      },
+      "min_gap_m": {
+        "mean": 0.0,
+        "pairs": 2,
+        "sites": 2,
+        "signs": {
+          "zero": 2
+        },
+        "availability": {
+          "paired": 2
+        }
+      },
+      "passage_s": {
+        "mean": 0.0,
+        "pairs": 2,
+        "sites": 2,
+        "signs": {
+          "zero": 2
+        }
+      },
+      "first_visible_tick": {
+        "mean": 0,
+        "pairs": 2,
+        "sites": 2,
+        "signs": {
+          "zero": 2
+        }
+      },
+      "first_detection_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      }
+    }
+  },
+  "unfamiliar empty": {
+    "overall": {
+      "pairs": 8,
+      "valid_pairs": 8,
+      "sites": 8,
+      "valid_sites": 8,
+      "conflicts": {
+        "empty | empty": 8
+      },
+      "off_collisions": 0,
+      "on_collisions": 0,
+      "off_timeouts": 0,
+      "on_timeouts": 0,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {},
+        "availability": {
+          "neither": 8
+        }
+      },
+      "brake_upstream_m": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "brake_speed_mps": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "min_gap_m": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {},
+        "availability": {
+          "neither": 8
+        }
+      },
+      "passage_s": {
+        "mean": 0.0,
+        "pairs": 8,
+        "sites": 8,
+        "signs": {
+          "zero": 8
+        }
+      },
+      "first_visible_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "first_detection_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      }
+    },
+    "by_road": {
+      "19": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "empty | empty": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "passage_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "20": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "empty | empty": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "passage_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "30": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "empty | empty": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "passage_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "34": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "empty | empty": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "passage_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "37": {
+        "pairs": 3,
+        "valid_pairs": 3,
+        "sites": 3,
+        "valid_sites": 3,
+        "conflicts": {
+          "empty | empty": 3
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 3
+          }
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 3
+          }
+        },
+        "passage_s": {
+          "mean": 0.0,
+          "pairs": 3,
+          "sites": 3,
+          "signs": {
+            "zero": 3
+          }
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "38": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "empty | empty": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {
+            "neither": 1
+          }
+        },
+        "passage_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      }
+    },
+    "without_road_37": {
+      "pairs": 5,
+      "valid_pairs": 5,
+      "sites": 5,
+      "valid_sites": 5,
+      "conflicts": {
+        "empty | empty": 5
+      },
+      "off_collisions": 0,
+      "on_collisions": 0,
+      "off_timeouts": 0,
+      "on_timeouts": 0,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {},
+        "availability": {
+          "neither": 5
+        }
+      },
+      "brake_upstream_m": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "brake_speed_mps": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "min_gap_m": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {},
+        "availability": {
+          "neither": 5
+        }
+      },
+      "passage_s": {
+        "mean": 0.0,
+        "pairs": 5,
+        "sites": 5,
+        "signs": {
+          "zero": 5
+        }
+      },
+      "first_visible_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "first_detection_tick": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      }
+    }
+  },
+  "exposure": {
+    "overall": {
+      "pairs": 8,
+      "valid_pairs": 3,
+      "sites": 8,
+      "valid_sites": 3,
+      "conflicts": {
+        "possible conflict | possible conflict": 6,
+        "unclassifiable | unclassifiable": 1,
+        "no conflict | no conflict": 1
+      },
+      "off_collisions": 3,
+      "on_collisions": 3,
+      "off_timeouts": 3,
+      "on_timeouts": 3,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": 0.0,
+        "pairs": 3,
+        "sites": 3,
+        "signs": {
+          "zero": 3
+        },
+        "availability": {
+          "paired": 3
+        }
+      },
+      "brake_upstream_m": {
+        "mean": 0.0,
+        "pairs": 3,
+        "sites": 3,
+        "signs": {
+          "zero": 3
+        }
+      },
+      "brake_speed_mps": {
+        "mean": 0.0,
+        "pairs": 3,
+        "sites": 3,
+        "signs": {
+          "zero": 3
+        }
+      },
+      "min_gap_m": {
+        "mean": 0.0,
+        "pairs": 3,
+        "sites": 3,
+        "signs": {
+          "zero": 3
+        },
+        "availability": {
+          "paired": 3
+        }
+      },
+      "passage_s": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "first_visible_tick": {
+        "mean": 0,
+        "pairs": 3,
+        "sites": 3,
+        "signs": {
+          "zero": 3
+        }
+      },
+      "first_detection_tick": {
+        "mean": 0,
+        "pairs": 3,
+        "sites": 3,
+        "signs": {
+          "zero": 3
+        }
+      }
+    },
+    "by_road": {
+      "9": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "possible conflict | possible conflict": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 1,
+        "on_timeouts": 1,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "brake_speed_mps": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "min_gap_m": {
+          "mean": 0.0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": 0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": 0,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "zero": 1
+          }
+        }
+      },
+      "19": {
+        "pairs": 1,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "possible conflict | possible conflict": 1
+        },
+        "off_collisions": 1,
+        "on_collisions": 1,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "24": {
+        "pairs": 1,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "unclassifiable | unclassifiable": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "34": {
+        "pairs": 1,
+        "valid_pairs": 0,
+        "sites": 1,
+        "valid_sites": 0,
+        "conflicts": {
+          "possible conflict | possible conflict": 1
+        },
+        "off_collisions": 1,
+        "on_collisions": 1,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "37": {
+        "pairs": 4,
+        "valid_pairs": 2,
+        "sites": 4,
+        "valid_sites": 2,
+        "conflicts": {
+          "possible conflict | possible conflict": 3,
+          "no conflict | no conflict": 1
+        },
+        "off_collisions": 1,
+        "on_collisions": 1,
+        "off_timeouts": 2,
+        "on_timeouts": 2,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": 0.0,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "zero": 2
+          },
+          "availability": {
+            "paired": 2
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 0.0,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "zero": 2
+          }
+        },
+        "brake_speed_mps": {
+          "mean": 0.0,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "zero": 2
+          }
+        },
+        "min_gap_m": {
+          "mean": 0.0,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "zero": 2
+          },
+          "availability": {
+            "paired": 2
+          }
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": 0,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "zero": 2
+          }
+        },
+        "first_detection_tick": {
+          "mean": 0,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "zero": 2
+          }
+        }
+      }
+    },
+    "without_road_37": {
+      "pairs": 4,
+      "valid_pairs": 1,
+      "sites": 4,
+      "valid_sites": 1,
+      "conflicts": {
+        "possible conflict | possible conflict": 3,
+        "unclassifiable | unclassifiable": 1
+      },
+      "off_collisions": 2,
+      "on_collisions": 2,
+      "off_timeouts": 1,
+      "on_timeouts": 1,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": 0.0,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "zero": 1
+        },
+        "availability": {
+          "paired": 1
+        }
+      },
+      "brake_upstream_m": {
+        "mean": 0.0,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "zero": 1
+        }
+      },
+      "brake_speed_mps": {
+        "mean": 0.0,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "zero": 1
+        }
+      },
+      "min_gap_m": {
+        "mean": 0.0,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "zero": 1
+        },
+        "availability": {
+          "paired": 1
+        }
+      },
+      "passage_s": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "first_visible_tick": {
+        "mean": 0,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "zero": 1
+        }
+      },
+      "first_detection_tick": {
+        "mean": 0,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "zero": 1
+        }
+      }
+    }
+  },
+  "remembered hazard, off faced conflict": {
+    "overall": {
+      "pairs": 4,
+      "valid_pairs": 1,
+      "sites": 4,
+      "valid_sites": 1,
+      "conflicts": {
+        "possible conflict | no conflict": 3,
+        "possible conflict | possible conflict": 1
+      },
+      "off_collisions": 2,
+      "on_collisions": 0,
+      "off_timeouts": 1,
+      "on_timeouts": 0,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": -3.466666666666667,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "negative": 1
+        },
+        "availability": {
+          "paired": 1
+        }
+      },
+      "brake_upstream_m": {
+        "mean": 22.033349218032463,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      },
+      "brake_speed_mps": {
+        "mean": -0.011449813842773438,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "negative": 1
+        }
+      },
+      "min_gap_m": {
+        "mean": 2.4360244567047644,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        },
+        "availability": {
+          "paired": 1
+        }
+      },
+      "passage_s": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "first_visible_tick": {
+        "mean": 11,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      },
+      "first_detection_tick": {
+        "mean": 11,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      }
+    },
+    "by_road": {
+      "9": {
+        "pairs": 1,
+        "valid_pairs": 1,
+        "sites": 1,
+        "valid_sites": 1,
+        "conflicts": {
+          "possible conflict | no conflict": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 1,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": -3.466666666666667,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 22.033349218032463,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "brake_speed_mps": {
+          "mean": -0.011449813842773438,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          }
+        },
+        "min_gap_m": {
+          "mean": 2.4360244567047644,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": 11,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": 11,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        }
+      },
+      "37": {
+        "pairs": 3,
+        "valid_pairs": 0,
+        "sites": 3,
+        "valid_sites": 0,
+        "conflicts": {
+          "possible conflict | possible conflict": 1,
+          "possible conflict | no conflict": 2
+        },
+        "off_collisions": 2,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "brake_upstream_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "brake_speed_mps": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "min_gap_m": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {},
+          "availability": {}
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      }
+    },
+    "without_road_37": {
+      "pairs": 1,
+      "valid_pairs": 1,
+      "sites": 1,
+      "valid_sites": 1,
+      "conflicts": {
+        "possible conflict | no conflict": 1
+      },
+      "off_collisions": 0,
+      "on_collisions": 0,
+      "off_timeouts": 1,
+      "on_timeouts": 0,
+      "added_collisions": 0,
+      "added_timeouts": 0,
+      "brake_onset_s": {
+        "mean": -3.466666666666667,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "negative": 1
+        },
+        "availability": {
+          "paired": 1
+        }
+      },
+      "brake_upstream_m": {
+        "mean": 22.033349218032463,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      },
+      "brake_speed_mps": {
+        "mean": -0.011449813842773438,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "negative": 1
+        }
+      },
+      "min_gap_m": {
+        "mean": 2.4360244567047644,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        },
+        "availability": {
+          "paired": 1
+        }
+      },
+      "passage_s": {
+        "mean": null,
+        "pairs": 0,
+        "sites": 0,
+        "signs": {}
+      },
+      "first_visible_tick": {
+        "mean": 11,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      },
+      "first_detection_tick": {
+        "mean": 11,
+        "pairs": 1,
+        "sites": 1,
+        "signs": {
+          "positive": 1
+        }
+      }
+    }
+  },
+  "remembered hazard by clock": {
+    "139": {
+      "overall": {
+        "pairs": 8,
+        "valid_pairs": 1,
+        "sites": 8,
+        "valid_sites": 1,
+        "conflicts": {
+          "possible conflict | no conflict": 3,
+          "no conflict | no conflict": 3,
+          "passed before trigger | passed before trigger": 1,
+          "possible conflict | possible conflict": 1
+        },
+        "off_collisions": 2,
+        "on_collisions": 0,
+        "off_timeouts": 1,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": -3.466666666666667,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 22.033349218032463,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "brake_speed_mps": {
+          "mean": -0.011449813842773438,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          }
+        },
+        "min_gap_m": {
+          "mean": 2.4360244567047644,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": 11,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": 11,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        }
+      },
+      "by_road": {
+        "9": {
+          "pairs": 1,
+          "valid_pairs": 1,
+          "sites": 1,
+          "valid_sites": 1,
+          "conflicts": {
+            "possible conflict | no conflict": 1
+          },
+          "off_collisions": 0,
+          "on_collisions": 0,
+          "off_timeouts": 1,
+          "on_timeouts": 0,
+          "added_collisions": 0,
+          "added_timeouts": 0,
+          "brake_onset_s": {
+            "mean": -3.466666666666667,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "negative": 1
+            },
+            "availability": {
+              "paired": 1
+            }
+          },
+          "brake_upstream_m": {
+            "mean": 22.033349218032463,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "positive": 1
+            }
+          },
+          "brake_speed_mps": {
+            "mean": -0.011449813842773438,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "negative": 1
+            }
+          },
+          "min_gap_m": {
+            "mean": 2.4360244567047644,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "positive": 1
+            },
+            "availability": {
+              "paired": 1
+            }
+          },
+          "passage_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_visible_tick": {
+            "mean": 11,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "positive": 1
+            }
+          },
+          "first_detection_tick": {
+            "mean": 11,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "positive": 1
+            }
+          }
+        },
+        "19": {
+          "pairs": 1,
+          "valid_pairs": 0,
+          "sites": 1,
+          "valid_sites": 0,
+          "conflicts": {
+            "no conflict | no conflict": 1
+          },
+          "off_collisions": 0,
+          "on_collisions": 0,
+          "off_timeouts": 0,
+          "on_timeouts": 0,
+          "added_collisions": 0,
+          "added_timeouts": 0,
+          "brake_onset_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "brake_upstream_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "brake_speed_mps": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "min_gap_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "passage_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_visible_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_detection_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          }
+        },
+        "24": {
+          "pairs": 1,
+          "valid_pairs": 0,
+          "sites": 1,
+          "valid_sites": 0,
+          "conflicts": {
+            "passed before trigger | passed before trigger": 1
+          },
+          "off_collisions": 0,
+          "on_collisions": 0,
+          "off_timeouts": 0,
+          "on_timeouts": 0,
+          "added_collisions": 0,
+          "added_timeouts": 0,
+          "brake_onset_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "brake_upstream_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "brake_speed_mps": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "min_gap_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "passage_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_visible_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_detection_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          }
+        },
+        "34": {
+          "pairs": 1,
+          "valid_pairs": 0,
+          "sites": 1,
+          "valid_sites": 0,
+          "conflicts": {
+            "no conflict | no conflict": 1
+          },
+          "off_collisions": 0,
+          "on_collisions": 0,
+          "off_timeouts": 0,
+          "on_timeouts": 0,
+          "added_collisions": 0,
+          "added_timeouts": 0,
+          "brake_onset_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "brake_upstream_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "brake_speed_mps": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "min_gap_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "passage_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_visible_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_detection_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          }
+        },
+        "37": {
+          "pairs": 4,
+          "valid_pairs": 0,
+          "sites": 4,
+          "valid_sites": 0,
+          "conflicts": {
+            "possible conflict | possible conflict": 1,
+            "possible conflict | no conflict": 2,
+            "no conflict | no conflict": 1
+          },
+          "off_collisions": 2,
+          "on_collisions": 0,
+          "off_timeouts": 0,
+          "on_timeouts": 0,
+          "added_collisions": 0,
+          "added_timeouts": 0,
+          "brake_onset_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "brake_upstream_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "brake_speed_mps": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "min_gap_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "passage_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_visible_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_detection_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          }
+        }
+      },
+      "without_road_37": {
+        "pairs": 4,
+        "valid_pairs": 1,
+        "sites": 4,
+        "valid_sites": 1,
+        "conflicts": {
+          "possible conflict | no conflict": 1,
+          "no conflict | no conflict": 2,
+          "passed before trigger | passed before trigger": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 1,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": -3.466666666666667,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 22.033349218032463,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "brake_speed_mps": {
+          "mean": -0.011449813842773438,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          }
+        },
+        "min_gap_m": {
+          "mean": 2.4360244567047644,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "passage_s": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        },
+        "first_visible_tick": {
+          "mean": 11,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": 11,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        }
+      }
+    },
+    "183": {
+      "overall": {
+        "pairs": 8,
+        "valid_pairs": 3,
+        "sites": 8,
+        "valid_sites": 3,
+        "conflicts": {
+          "passed before trigger | no conflict": 2,
+          "passed before trigger | passed before trigger": 5,
+          "passed before trigger | possible conflict": 1
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 1,
+        "added_collisions": 0,
+        "added_timeouts": 1,
+        "brake_onset_s": {
+          "mean": -3.422222222222222,
+          "pairs": 3,
+          "sites": 3,
+          "signs": {
+            "negative": 3
+          },
+          "availability": {
+            "paired": 3
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 21.7333884138421,
+          "pairs": 3,
+          "sites": 3,
+          "signs": {
+            "positive": 3
+          }
+        },
+        "brake_speed_mps": {
+          "mean": -0.005345662434895833,
+          "pairs": 3,
+          "sites": 3,
+          "signs": {
+            "negative": 3
+          }
+        },
+        "min_gap_m": {
+          "mean": -0.09864518113693717,
+          "pairs": 3,
+          "sites": 3,
+          "signs": {
+            "positive": 2,
+            "negative": 1
+          },
+          "availability": {
+            "paired": 3
+          }
+        },
+        "passage_s": {
+          "mean": 7.6,
+          "pairs": 2,
+          "sites": 2,
+          "signs": {
+            "positive": 2
+          }
+        },
+        "first_visible_tick": {
+          "mean": 33,
+          "pairs": 3,
+          "sites": 3,
+          "signs": {
+            "positive": 2,
+            "zero": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      },
+      "by_road": {
+        "9": {
+          "pairs": 1,
+          "valid_pairs": 1,
+          "sites": 1,
+          "valid_sites": 1,
+          "conflicts": {
+            "passed before trigger | no conflict": 1
+          },
+          "off_collisions": 0,
+          "on_collisions": 0,
+          "off_timeouts": 0,
+          "on_timeouts": 0,
+          "added_collisions": 0,
+          "added_timeouts": 0,
+          "brake_onset_s": {
+            "mean": -3.466666666666667,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "negative": 1
+            },
+            "availability": {
+              "paired": 1
+            }
+          },
+          "brake_upstream_m": {
+            "mean": 22.033349218032463,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "positive": 1
+            }
+          },
+          "brake_speed_mps": {
+            "mean": -0.011449813842773438,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "negative": 1
+            }
+          },
+          "min_gap_m": {
+            "mean": 0.3382096032927251,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "positive": 1
+            },
+            "availability": {
+              "paired": 1
+            }
+          },
+          "passage_s": {
+            "mean": 7.333333333333332,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "positive": 1
+            }
+          },
+          "first_visible_tick": {
+            "mean": 48,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "positive": 1
+            }
+          },
+          "first_detection_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          }
+        },
+        "19": {
+          "pairs": 1,
+          "valid_pairs": 0,
+          "sites": 1,
+          "valid_sites": 0,
+          "conflicts": {
+            "passed before trigger | passed before trigger": 1
+          },
+          "off_collisions": 0,
+          "on_collisions": 0,
+          "off_timeouts": 0,
+          "on_timeouts": 0,
+          "added_collisions": 0,
+          "added_timeouts": 0,
+          "brake_onset_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "brake_upstream_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "brake_speed_mps": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "min_gap_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "passage_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_visible_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_detection_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          }
+        },
+        "24": {
+          "pairs": 1,
+          "valid_pairs": 0,
+          "sites": 1,
+          "valid_sites": 0,
+          "conflicts": {
+            "passed before trigger | passed before trigger": 1
+          },
+          "off_collisions": 0,
+          "on_collisions": 0,
+          "off_timeouts": 0,
+          "on_timeouts": 0,
+          "added_collisions": 0,
+          "added_timeouts": 0,
+          "brake_onset_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "brake_upstream_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "brake_speed_mps": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "min_gap_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "passage_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_visible_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_detection_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          }
+        },
+        "34": {
+          "pairs": 1,
+          "valid_pairs": 0,
+          "sites": 1,
+          "valid_sites": 0,
+          "conflicts": {
+            "passed before trigger | passed before trigger": 1
+          },
+          "off_collisions": 0,
+          "on_collisions": 0,
+          "off_timeouts": 0,
+          "on_timeouts": 0,
+          "added_collisions": 0,
+          "added_timeouts": 0,
+          "brake_onset_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "brake_upstream_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "brake_speed_mps": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "min_gap_m": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {},
+            "availability": {}
+          },
+          "passage_s": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_visible_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          },
+          "first_detection_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          }
+        },
+        "37": {
+          "pairs": 4,
+          "valid_pairs": 2,
+          "sites": 4,
+          "valid_sites": 2,
+          "conflicts": {
+            "passed before trigger | passed before trigger": 2,
+            "passed before trigger | no conflict": 1,
+            "passed before trigger | possible conflict": 1
+          },
+          "off_collisions": 0,
+          "on_collisions": 0,
+          "off_timeouts": 0,
+          "on_timeouts": 1,
+          "added_collisions": 0,
+          "added_timeouts": 1,
+          "brake_onset_s": {
+            "mean": -3.3999999999999995,
+            "pairs": 2,
+            "sites": 2,
+            "signs": {
+              "negative": 2
+            },
+            "availability": {
+              "paired": 2
+            }
+          },
+          "brake_upstream_m": {
+            "mean": 21.58340801174692,
+            "pairs": 2,
+            "sites": 2,
+            "signs": {
+              "positive": 2
+            }
+          },
+          "brake_speed_mps": {
+            "mean": -0.0022935867309570312,
+            "pairs": 2,
+            "sites": 2,
+            "signs": {
+              "negative": 2
+            }
+          },
+          "min_gap_m": {
+            "mean": -0.3170725733517683,
+            "pairs": 2,
+            "sites": 2,
+            "signs": {
+              "positive": 1,
+              "negative": 1
+            },
+            "availability": {
+              "paired": 2
+            }
+          },
+          "passage_s": {
+            "mean": 7.866666666666667,
+            "pairs": 1,
+            "sites": 1,
+            "signs": {
+              "positive": 1
+            }
+          },
+          "first_visible_tick": {
+            "mean": 25.5,
+            "pairs": 2,
+            "sites": 2,
+            "signs": {
+              "positive": 1,
+              "zero": 1
+            }
+          },
+          "first_detection_tick": {
+            "mean": null,
+            "pairs": 0,
+            "sites": 0,
+            "signs": {}
+          }
+        }
+      },
+      "without_road_37": {
+        "pairs": 4,
+        "valid_pairs": 1,
+        "sites": 4,
+        "valid_sites": 1,
+        "conflicts": {
+          "passed before trigger | no conflict": 1,
+          "passed before trigger | passed before trigger": 3
+        },
+        "off_collisions": 0,
+        "on_collisions": 0,
+        "off_timeouts": 0,
+        "on_timeouts": 0,
+        "added_collisions": 0,
+        "added_timeouts": 0,
+        "brake_onset_s": {
+          "mean": -3.466666666666667,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "brake_upstream_m": {
+          "mean": 22.033349218032463,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "brake_speed_mps": {
+          "mean": -0.011449813842773438,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "negative": 1
+          }
+        },
+        "min_gap_m": {
+          "mean": 0.3382096032927251,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          },
+          "availability": {
+            "paired": 1
+          }
+        },
+        "passage_s": {
+          "mean": 7.333333333333332,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "first_visible_tick": {
+          "mean": 48,
+          "pairs": 1,
+          "sites": 1,
+          "signs": {
+            "positive": 1
+          }
+        },
+        "first_detection_tick": {
+          "mean": null,
+          "pairs": 0,
+          "sites": 0,
+          "signs": {}
+        }
+      }
+    }
+  },
+  "verdict": {
+    "overall": "fail",
+    "metrics": "pass",
+    "possible_conflict_metrics": "pass"
+  },
+  "exposure_checks": {
+    "R1": {
+      "off_M": 0.7298730028703105,
+      "on_M": 0.7298730028703105,
+      "reason": null
+    },
+    "R2": {
+      "off_M": 0.0,
+      "on_M": 0.0,
+      "reason": "off: no positive risk recorded for the intended segment; on: no positive risk recorded for the intended segment; Exposure mismatch or incomplete verification (incomplete; matched)"
+    },
+    "R3": {
+      "off_M": 0.0,
+      "on_M": 0.0,
+      "reason": "off: no positive risk recorded for the intended segment; on: no positive risk recorded for the intended segment"
+    },
+    "R4": {
+      "off_M": 0.0,
+      "on_M": 0.0,
+      "reason": "off: no positive risk recorded for the intended segment; on: no positive risk recorded for the intended segment; Exposure mismatch or incomplete verification (incomplete; matched)"
+    },
+    "R5": {
+      "off_M": 0.0,
+      "on_M": 0.0,
+      "reason": "off: no positive risk recorded for the intended segment; on: no positive risk recorded for the intended segment; Exposure mismatch or incomplete verification (incomplete; matched)"
+    },
+    "R6": {
+      "off_M": 0.7616954525775199,
+      "on_M": 0.7616954525775199,
+      "reason": null
+    },
+    "R7": {
+      "off_M": 0.7664003935281606,
+      "on_M": 0.7664003935281606,
+      "reason": null
+    },
+    "R8": {
+      "off_M": 0.0,
+      "on_M": 0.0,
+      "reason": "off: no positive risk recorded for the intended segment; on: no positive risk recorded for the intended segment"
+    }
+  },
+  "counts": {
+    "outcomes": {
+      "timeout": 8,
+      "passed_site": 74,
+      "collision": 14
+    },
+    "motion": {
+      "matched": 24,
+      "empty": 16,
+      "incomplete": 6,
+      "mismatch": 2
+    },
+    "parity": {
+      "matched": 24
+    }
+  },
+  "protected_files_match": true
+}

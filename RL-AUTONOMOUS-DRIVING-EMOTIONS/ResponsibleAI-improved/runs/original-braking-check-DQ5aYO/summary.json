@@ -1,0 +1,489 @@
+[
+  {
+    "model": "runs/actor-fit-20261217-113051-812018/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1456,
+    "outcome": "success",
+    "violations": 0,
+    "stops": [
+      [
+        18,
+        5.07,
+        5.07,
+        200
+      ],
+      [
+        8,
+        4.63,
+        4.63,
+        67
+      ],
+      [
+        5,
+        4.24,
+        4.24,
+        421
+      ]
+    ]
+  },
+  {
+    "model": "runs/actor-fit-20261217-105428-763096/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1458,
+    "outcome": "success",
+    "violations": 0,
+    "stops": [
+      [
+        18,
+        4.65,
+        4.64,
+        197
+      ],
+      [
+        8,
+        5.23,
+        5.23,
+        71
+      ],
+      [
+        5,
+        5.24,
+        5.23,
+        422
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261219-114504-622024/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1451,
+    "outcome": "success",
+    "violations": 1,
+    "stops": [
+      [
+        18,
+        6.74,
+        6.74,
+        234
+      ],
+      [
+        8,
+        9.59,
+        9.59,
+        1
+      ],
+      [
+        5,
+        8.65,
+        2.14,
+        447
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261217-194107-563868/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 2600,
+    "outcome": "timeout",
+    "violations": 0,
+    "stops": [
+      [
+        18,
+        42.85,
+        42.85,
+        295
+      ],
+      [
+        18,
+        4.43,
+        4.43,
+        484
+      ],
+      [
+        18,
+        4.43,
+        4.43,
+        484
+      ],
+      [
+        18,
+        4.43,
+        4.43,
+        484
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261217-101058-467140/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1496,
+    "outcome": "success",
+    "violations": 0,
+    "stops": [
+      [
+        18,
+        8.92,
+        8.92,
+        234
+      ],
+      [
+        8,
+        5.42,
+        5.42,
+        81
+      ],
+      [
+        5,
+        10.98,
+        10.98,
+        439
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261217-101058-467140/braking/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1120,
+    "outcome": "success",
+    "violations": 1,
+    "stops": [
+      [
+        18,
+        10.59,
+        10.59,
+        193
+      ],
+      [
+        8,
+        47.71,
+        47.71,
+        161
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261217-101058-467140/pedestrians/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 2600,
+    "outcome": "timeout",
+    "violations": 0,
+    "stops": [
+      [
+        18,
+        9.95,
+        9.95,
+        231
+      ],
+      [
+        18,
+        9.95,
+        9.95,
+        484
+      ],
+      [
+        18,
+        9.95,
+        9.95,
+        484
+      ],
+      [
+        18,
+        9.95,
+        9.95,
+        484
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261217-101058-467140/signals/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1061,
+    "outcome": "success",
+    "violations": 1,
+    "stops": [
+      [
+        18,
+        55.87,
+        55.87,
+        350
+      ],
+      [
+        8,
+        34.79,
+        34.79,
+        48
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261217-194107-563868/braking/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 2600,
+    "outcome": "timeout",
+    "violations": 0,
+    "stops": [
+      [
+        18,
+        1.45,
+        1.45,
+        199
+      ],
+      [
+        18,
+        1.34,
+        1.34,
+        484
+      ],
+      [
+        18,
+        1.2,
+        1.2,
+        484
+      ],
+      [
+        18,
+        1.06,
+        0.7,
+        484
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261217-194107-563868/pedestrians/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 2600,
+    "outcome": "timeout",
+    "violations": 0,
+    "stops": [
+      [
+        18,
+        1.9,
+        1.9,
+        132
+      ],
+      [
+        18,
+        1.9,
+        1.9,
+        484
+      ],
+      [
+        18,
+        1.9,
+        1.9,
+        484
+      ],
+      [
+        18,
+        1.9,
+        1.9,
+        484
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261217-194107-563868/signals/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1168,
+    "outcome": "success",
+    "violations": 2,
+    "stops": [
+      [
+        8,
+        33.33,
+        33.33,
+        224
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261219-113221-036803/braking/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1020,
+    "outcome": "success",
+    "violations": 1,
+    "stops": [
+      [
+        18,
+        3.91,
+        3.91,
+        215
+      ],
+      [
+        8,
+        10.46,
+        10.45,
+        113
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261219-113221-036803/pedestrians/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 2222,
+    "outcome": "success",
+    "violations": 0,
+    "stops": [
+      [
+        18,
+        6.57,
+        6.57,
+        163
+      ],
+      [
+        8,
+        47.81,
+        47.69,
+        163
+      ],
+      [
+        8,
+        3.65,
+        3.65,
+        478
+      ],
+      [
+        5,
+        18.3,
+        18.3,
+        386
+      ]
+    ]
+  },
+  {
+    "model": "runs/curriculum-A-20261219-113221-036803/signals/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1465,
+    "outcome": "success",
+    "violations": 0,
+    "stops": [
+      [
+        18,
+        17.17,
+        17.17,
+        258
+      ],
+      [
+        8,
+        21.06,
+        21.06,
+        110
+      ],
+      [
+        5,
+        18.39,
+        8.21,
+        404
+      ]
+    ]
+  },
+  {
+    "model": "runs/reward-pilot-01/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 658,
+    "outcome": "success",
+    "violations": 3,
+    "stops": []
+  },
+  {
+    "model": "runs/ppo-check-01/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 2600,
+    "outcome": "timeout",
+    "violations": 0,
+    "stops": []
+  },
+  {
+    "model": "runs/ppo-check-09/model.zip",
+    "seed": 205,
+    "route": [
+      28,
+      83
+    ],
+    "original_braking": true,
+    "steps": 1300,
+    "outcome": "success",
+    "violations": 1,
+    "stops": []
+  }
+]

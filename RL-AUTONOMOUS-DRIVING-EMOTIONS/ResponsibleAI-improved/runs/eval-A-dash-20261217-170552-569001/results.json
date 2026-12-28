@@ -1,0 +1,123 @@
+[
+  {
+    "episode": 1,
+    "scenario": "dash",
+    "seed": 93000,
+    "steps": 992,
+    "assisted": false,
+    "override_steps": 0,
+    "peak_kmh": 23.79,
+    "red_stops": 1,
+    "pedestrian_stops": 3,
+    "pedestrian_decisions": [
+      {
+        "actor_id": 87,
+        "first_tick": 125,
+        "switches": 0,
+        "stopped_ticks": 17,
+        "first_stop_m": 4.64,
+        "resume_tick": 152,
+        "last_tick": 146
+      },
+      {
+        "actor_id": 88,
+        "first_tick": 629,
+        "switches": 0,
+        "stopped_ticks": 16,
+        "first_stop_m": 7.62,
+        "resume_tick": 655,
+        "last_tick": 649
+      },
+      {
+        "actor_id": 89,
+        "first_tick": 824,
+        "switches": 0,
+        "stopped_ticks": 14,
+        "first_stop_m": 6.12,
+        "resume_tick": 849,
+        "last_tick": 843
+      }
+    ],
+    "clean_finish": true,
+    "crossing_sites_m": [
+      41.0,
+      117.48,
+      169.48
+    ],
+    "crossing_triggers_m": [
+      6.260834131447353,
+      9.116531941419328,
+      7.830267658737846
+    ],
+    "walker_speeds_mps": [
+      3.8566850296097113,
+      4.064636851662094,
+      4.280446644415525
+    ],
+    "crossing_ticks": [
+      121,
+      625,
+      820
+    ],
+    "outcome": "success",
+    "collision_type": "",
+    "progress_m": 210.0380284381712,
+    "return_sum": 288.1555714580512,
+    "leads": 0,
+    "pedestrians": 3,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 121,
+    "traffic_actors": 3,
+    "dashes": [
+      {
+        "actor_id": 87,
+        "side": "right",
+        "start_tick": 122,
+        "moving_tick": 122,
+        "approach_kmh": 10.84425859451294,
+        "warning_tick": 125,
+        "warning_m": 5.478459023643147,
+        "brake_tick": 125,
+        "first_stop_tick": 130,
+        "passed_tick": 468,
+        "peak_walker_mps": 3.856654405593872,
+        "min_gap_m": 1.9973215083613507,
+        "brake_from_start_s": 0.2,
+        "brake_from_warning_s": 0.0
+      },
+      {
+        "actor_id": 88,
+        "side": "right",
+        "start_tick": 626,
+        "moving_tick": 626,
+        "approach_kmh": 10.727098846435547,
+        "warning_tick": 629,
+        "warning_m": 8.44200646007802,
+        "brake_tick": 629,
+        "first_stop_tick": 634,
+        "passed_tick": 710,
+        "peak_walker_mps": 4.064663410186768,
+        "min_gap_m": 2.771861421485328,
+        "brake_from_start_s": 0.2,
+        "brake_from_warning_s": 0.0
+      },
+      {
+        "actor_id": 89,
+        "side": "left",
+        "start_tick": 821,
+        "moving_tick": 821,
+        "approach_kmh": 11.03697338104248,
+        "warning_tick": 824,
+        "warning_m": 7.073700699647418,
+        "brake_tick": 824,
+        "first_stop_tick": 830,
+        "passed_tick": 906,
+        "peak_walker_mps": 4.280582427978516,
+        "min_gap_m": 2.8737143730723886,
+        "brake_from_start_s": 0.2,
+        "brake_from_warning_s": 0.0
+      }
+    ]
+  }
+]

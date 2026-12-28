@@ -1,0 +1,18 @@
+[
+  {
+    "episode": 1,
+    "scenario": "traffic",
+    "seed": 100,
+    "steps": 100,
+    "outcome": "timeout",
+    "collision_type": "",
+    "progress_m": 18.423380749810025,
+    "return_sum": 7.059212585191628,
+    "leads": 0,
+    "pedestrians": 0,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": null,
+    "traffic_actors": 25
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "drills": {
+    "baseline": {
+      "attempts": 36,
+      "passes": 34,
+      "collisions": 2,
+      "hazard_passes": 16,
+      "controls": 18,
+      "zero_gap_passes": 0,
+      "clear_stops": 0,
+      "reds": 0
+    },
+    "pilot": {
+      "attempts": 36,
+      "passes": 36,
+      "collisions": 0,
+      "hazard_passes": 18,
+      "controls": 18,
+      "zero_gap_passes": 0,
+      "clear_stops": 0,
+      "reds": 0
+    },
+    "candidate": {
+      "attempts": 36,
+      "passes": 36,
+      "collisions": 0,
+      "hazard_passes": 18,
+      "controls": 18,
+      "zero_gap_passes": 0,
+      "clear_stops": 0,
+      "reds": 0
+    },
+    "no-history": {
+      "attempts": 36,
+      "passes": 34,
+      "collisions": 2,
+      "hazard_passes": 16,
+      "controls": 18,
+      "zero_gap_passes": 0,
+      "clear_stops": 0,
+      "reds": 0
+    }
+  },
+  "familiar": {
+    "baseline": {
+      "attempts": 4,
+      "passes": 4,
+      "collisions": 0,
+      "hazard_passes": 1,
+      "controls": 3,
+      "zero_gap_passes": 0,
+      "clear_stops": 0,
+      "reds": 0
+    },
+    "pilot": {
+      "attempts": 4,
+      "passes": 4,
+      "collisions": 0,
+      "hazard_passes": 1,
+      "controls": 3,
+      "zero_gap_passes": 0,
+      "clear_stops": 0,
+      "reds": 0
+    },
+    "candidate": {
+      "attempts": 4,
+      "passes": 4,
+      "collisions": 0,
+      "hazard_passes": 1,
+      "controls": 3,
+      "zero_gap_passes": 0,
+      "clear_stops": 0,
+      "reds": 0
+    }
+  }
+}

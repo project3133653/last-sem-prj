@@ -1,0 +1,21 @@
+{
+  "selected": "candidate",
+  "candidate": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/bc-vigilance-extension-20261221-093211-772175/stage-01/model.zip",
+  "candidate_steps": 16384,
+  "candidate_score": [
+    0,
+    9,
+    0,
+    9,
+    0,
+    0
+  ],
+  "pilot_score": [
+    0,
+    9,
+    0,
+    9,
+    0,
+    0
+  ]
+}

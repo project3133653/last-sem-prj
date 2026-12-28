@@ -1,0 +1,18 @@
+[
+  {
+    "episode": 1,
+    "scenario": "lead",
+    "seed": 100,
+    "steps": 72,
+    "outcome": "collision",
+    "collision_type": "vehicle.audi.a2",
+    "progress_m": 24.60835786018752,
+    "return_sum": -69.22513612898993,
+    "leads": 1,
+    "pedestrians": 0,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 40,
+    "traffic_actors": 1
+  }
+]

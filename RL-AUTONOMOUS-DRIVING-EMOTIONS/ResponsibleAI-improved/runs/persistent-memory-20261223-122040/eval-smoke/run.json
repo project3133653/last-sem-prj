@@ -1,0 +1,45 @@
+{
+  "variant": "A",
+  "reward_version": "A3",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2160,
+  "seed": 100,
+  "scenario": "clear",
+  "schedule": [
+    "clear"
+  ],
+  "route": [
+    37,
+    24
+  ],
+  "max_steps": 145,
+  "vehicles": 25,
+  "with_traffic": false,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/persistent-memory-20261223-122040/eval-smoke",
+  "crossings": 3,
+  "vary_crossings": false,
+  "town": "Town02",
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip",
+  "probe": null,
+  "num_episodes": 1,
+  "assist": false,
+  "original_braking": false,
+  "memory_store": "runs/persistent-memory-20261223-122040/eval-smoke-store.json",
+  "roadside": true,
+  "training": false,
+  "history_columns": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/memory-pilot-20261217-231053-784148/history_columns.npy",
+  "training_method": "ppo_bc + saved history columns",
+  "training_reward": "A2",
+  "training_steps": 102400
+}

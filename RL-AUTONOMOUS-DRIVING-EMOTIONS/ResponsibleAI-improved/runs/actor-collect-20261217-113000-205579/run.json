@@ -1,0 +1,51 @@
+{
+  "variant": "A",
+  "reward_version": "A3",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "mode": "collect",
+  "port": 2020,
+  "seed": 81000,
+  "scenario": "mixed",
+  "schedule": [
+    "dash",
+    "dash-clear",
+    "dash",
+    "clear",
+    "dash",
+    "dash-clear",
+    "dash",
+    "dash",
+    "dash-clear",
+    "dash",
+    "clear",
+    "dash",
+    "dash",
+    "dash-clear",
+    "dash",
+    "dash"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 250,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-collect-20261217-113000-205579",
+  "crossings": 1,
+  "vary_crossings": true,
+  "roadside": true,
+  "town": "Town02",
+  "training": true,
+  "assist": false
+}

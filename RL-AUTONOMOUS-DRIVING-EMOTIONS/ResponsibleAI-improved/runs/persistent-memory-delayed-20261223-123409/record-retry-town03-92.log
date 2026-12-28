@@ -1,0 +1,20 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+eval | Town03 92 -> 208 | ['occluded']
+Output /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/persistent-memory-delayed-20261223-123409/record-retry/town03-92
+Traceback (most recent call last):
+  File "<stdin>", line 57, in <module>
+  File "/home/ai-81/miniconda3/envs/carla-ppo/lib/python3.10/contextlib.py", line 135, in __enter__
+    return next(self.gen)
+  File "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/run_common.py", line 77, in environment
+    with simulator(args) as (client, world):
+  File "/home/ai-81/miniconda3/envs/carla-ppo/lib/python3.10/contextlib.py", line 135, in __enter__
+    return next(self.gen)
+  File "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/carla_env/simulator.py", line 42, in simulator
+    _check_ports(args.port)
+  File "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/carla_env/simulator.py", line 60, in _check_ports
+    raise RuntimeError(f"Port {port} in use. Select another --port.")
+RuntimeError: Port 2160 in use. Select another --port.
+town03-92 runner record error None None RuntimeError: Port 2160 in use. Select another --port.

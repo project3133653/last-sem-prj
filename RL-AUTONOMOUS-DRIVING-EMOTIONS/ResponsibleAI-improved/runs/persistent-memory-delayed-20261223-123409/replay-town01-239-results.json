@@ -1,0 +1,58 @@
+[
+  {
+    "case": "town01-239",
+    "town": "Town01",
+    "route": [
+      239,
+      245
+    ],
+    "seed": 84611,
+    "confirm_ticks": 9,
+    "kind": "runner",
+    "memory_condition": "memory",
+    "outcome": "error",
+    "error": "RuntimeError: Port 2160 in use. Select another --port."
+  },
+  {
+    "case": "town01-239",
+    "town": "Town01",
+    "route": [
+      239,
+      245
+    ],
+    "seed": 84611,
+    "confirm_ticks": 9,
+    "kind": "runner",
+    "memory_condition": "empty",
+    "outcome": "error",
+    "error": "RuntimeError: Port 2160 in use. Select another --port."
+  },
+  {
+    "case": "town01-239",
+    "town": "Town01",
+    "route": [
+      239,
+      245
+    ],
+    "seed": 84611,
+    "confirm_ticks": 9,
+    "kind": "empty",
+    "memory_condition": "memory",
+    "outcome": "error",
+    "error": "RuntimeError: Port 2160 in use. Select another --port."
+  },
+  {
+    "case": "town01-239",
+    "town": "Town01",
+    "route": [
+      239,
+      245
+    ],
+    "seed": 84611,
+    "confirm_ticks": 9,
+    "kind": "empty",
+    "memory_condition": "empty",
+    "outcome": "error",
+    "error": "RuntimeError: Port 2160 in use. Select another --port."
+  }
+]

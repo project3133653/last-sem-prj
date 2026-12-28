@@ -1,0 +1,33 @@
+[
+  {
+    "variant": "B",
+    "name": "truck",
+    "family": "truck",
+    "hazard": true,
+    "seed": 326,
+    "level": 1,
+    "steps": 206,
+    "progress_m": 82.39,
+    "status": "pass",
+    "outcome": "passed_site",
+    "collision": "",
+    "reds": 0,
+    "clear_stop": false,
+    "min_ttc_s": null,
+    "min_gap_m": 3.6740794804961863,
+    "trigger": 128,
+    "site_m": 76.09320026254038,
+    "exposed": true,
+    "masked": 0,
+    "reappear": null,
+    "first_detect": 150,
+    "first_brake": null,
+    "peak_v": 1.0,
+    "initial_speed_mps": 0.00292001711204648,
+    "visibility": {
+      "visible": 102,
+      "hidden": 134,
+      "reappeared": 150
+    }
+  }
+]

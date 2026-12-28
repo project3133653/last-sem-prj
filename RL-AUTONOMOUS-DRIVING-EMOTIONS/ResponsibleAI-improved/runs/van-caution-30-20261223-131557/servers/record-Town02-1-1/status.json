@@ -1,0 +1,9 @@
+{
+  "stage": "record",
+  "town": "Town02",
+  "shard": 1,
+  "attempt": 1,
+  "port": 2890,
+  "exit_code": 0,
+  "log": "servers/record-Town02-1-1/batch.log"
+}

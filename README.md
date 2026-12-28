@@ -50,3 +50,45 @@ vigilance="$rl/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance"
 ```
 
 The pilot, response and current VAE checkpoints are included at the paths the code expects. Legacy evaluations require their matching VAE at the legacy path. The optional truck replay in `ppo_vigilance/evaluate.py` runs only when its TransFuser demo helper is available. Full run archives and the CARLA installation are distributed separately.
+
+## Continue on another machine
+
+Clone the published project and follow the CARLA and Python setup above.
+
+```bash
+git clone --branch migration-backup https://github.com/project3133653/last-sem-prj.git
+cd last-sem-prj
+```
+
+The checkout includes the PPO vigilance checkpoints, training traces, evaluation
+results, and the other pilot experiments. The CARLA installation and CARLA
+wheels are separate downloads. The TransFuser demo prepares its own dependencies
+when launched.
+
+To replay the 121-episode Town02 suite in a live window with recording disabled,
+activate `carla-ppo`, set `CARLA_ROOT`, and run:
+
+```bash
+rl="$PWD/RL-AUTONOMOUS-DRIVING-EMOTIONS"
+vigilance="$rl/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance"
+PYTHONPATH="$rl/ResponsibleAI-improved" python "$vigilance/evaluate_gui.py" \
+  --output-dir "$PWD/local-results/town02-gui"
+```
+
+Use Space to pause or resume and Esc to stop. Pick a new output directory for
+each evaluation.
+
+Existing videos are available in the
+[project transfer release](https://github.com/project3133653/last-sem-prj/releases/tag/project-transfer-20261228).
+They are optional for training and evaluation. To restore them to their original
+paths with the GitHub CLI installed, run these commands from the checkout:
+
+```bash
+media_dir="$(mktemp -d)"
+gh release download project-transfer-20261228 --repo project3133653/last-sem-prj \
+  --pattern 'project-media-*.tar' --pattern SHA256SUMS --dir "$media_dir"
+(cd "$media_dir" && sha256sum -c SHA256SUMS)
+for archive in "$media_dir"/project-media-*.tar; do
+    tar -xf "$archive"
+done
+```

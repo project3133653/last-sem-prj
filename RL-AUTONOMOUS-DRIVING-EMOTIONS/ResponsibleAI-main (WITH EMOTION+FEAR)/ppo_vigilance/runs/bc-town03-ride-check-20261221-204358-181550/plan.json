@@ -1,0 +1,21 @@
+{
+  "map": "Town03",
+  "anchors": [
+    19,
+    139,
+    147
+  ],
+  "route_length_m": 3025.9454344298238,
+  "lap_m": 3026.133251538895,
+  "planned_laps": 1,
+  "target_sim_s": 60,
+  "seed": 73003,
+  "vehicles": 12,
+  "crossings": 6,
+  "stop_line_occurrences": 12,
+  "checkpoint": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/bc-anticipation-fit-20261221-104712-573235/response.zip",
+  "checkpoint_sha256": "67d52e4d8b5e223e2e311cd80e6934582124330fc9c5369b483f8b52cb326c8f",
+  "dynamic_speed": true,
+  "recovery": true,
+  "video": false
+}

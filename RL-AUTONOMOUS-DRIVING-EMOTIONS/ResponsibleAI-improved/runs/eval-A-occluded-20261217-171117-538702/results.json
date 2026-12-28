@@ -1,0 +1,59 @@
+[
+  {
+    "episode": 1,
+    "scenario": "occluded",
+    "seed": 72000,
+    "steps": 115,
+    "assisted": false,
+    "override_steps": 0,
+    "peak_kmh": 23.69,
+    "red_stops": 0,
+    "pedestrian_stops": 0,
+    "pedestrian_decisions": [],
+    "clean_finish": false,
+    "crossing_sites_m": [
+      45.86
+    ],
+    "crossing_triggers_m": [
+      8.154167762187388
+    ],
+    "walker_speeds_mps": [
+      4.168371698967391
+    ],
+    "crossing_ticks": [
+      101
+    ],
+    "outcome": "collision",
+    "collision_type": "walker.pedestrian.0001",
+    "progress_m": 43.91321128187812,
+    "return_sum": -67.75542534603886,
+    "leads": 0,
+    "pedestrians": 0,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 101,
+    "parked_vehicles": 1,
+    "traffic_actors": 2,
+    "dashes": [
+      {
+        "actor_id": 113,
+        "side": "left",
+        "start_tick": 102,
+        "moving_tick": 102,
+        "approach_kmh": 22.661797714233398,
+        "warning_tick": null,
+        "warning_m": null,
+        "brake_tick": null,
+        "first_stop_tick": null,
+        "passed_tick": null,
+        "peak_walker_mps": 4.168369293212891,
+        "min_gap_m": 0.0,
+        "van_id": 114,
+        "van_pixels_at_start": 0,
+        "walker_pixels_at_start": 0,
+        "brake_from_start_s": null,
+        "brake_from_warning_s": null
+      }
+    ]
+  }
+]

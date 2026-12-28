@@ -1,0 +1,160 @@
+{
+  "best": {
+    "name": "signals",
+    "steps": 20480,
+    "eligible": true,
+    "rank": [
+      0.6875,
+      -8,
+      0,
+      0,
+      -3060
+    ],
+    "metrics": {
+      "pass": 12,
+      "collision": 8,
+      "near_miss": 0,
+      "red": 0,
+      "incomplete": 0,
+      "off_route": 0,
+      "unverified": 0,
+      "attempts": 20,
+      "red_violations": 0,
+      "clear_stops": 0,
+      "hazard_passes": 1,
+      "hazard_attempts": 9
+    }
+  },
+  "stages": [
+    {
+      "name": "signals",
+      "steps": 20480,
+      "eligible": true,
+      "rank": [
+        0.6875,
+        -8,
+        0,
+        0,
+        -3060
+      ],
+      "metrics": {
+        "pass": 12,
+        "collision": 8,
+        "near_miss": 0,
+        "red": 0,
+        "incomplete": 0,
+        "off_route": 0,
+        "unverified": 0,
+        "attempts": 20,
+        "red_violations": 0,
+        "clear_stops": 0,
+        "hazard_passes": 1,
+        "hazard_attempts": 9
+      }
+    },
+    {
+      "name": "braking",
+      "steps": 66560,
+      "eligible": true,
+      "rank": [
+        0.6875,
+        -8,
+        0,
+        0,
+        -3102
+      ],
+      "metrics": {
+        "pass": 12,
+        "collision": 8,
+        "near_miss": 0,
+        "red": 0,
+        "incomplete": 0,
+        "off_route": 0,
+        "unverified": 0,
+        "attempts": 20,
+        "red_violations": 0,
+        "clear_stops": 0,
+        "hazard_passes": 1,
+        "hazard_attempts": 9
+      }
+    },
+    {
+      "name": "crossings",
+      "steps": 112640,
+      "eligible": true,
+      "rank": [
+        0.6875,
+        -8,
+        0,
+        0,
+        -3095
+      ],
+      "metrics": {
+        "pass": 12,
+        "collision": 8,
+        "near_miss": 0,
+        "red": 0,
+        "incomplete": 0,
+        "off_route": 0,
+        "unverified": 0,
+        "attempts": 20,
+        "red_violations": 0,
+        "clear_stops": 0,
+        "hazard_passes": 1,
+        "hazard_attempts": 9
+      }
+    },
+    {
+      "name": "loss",
+      "steps": 158720,
+      "eligible": false,
+      "rank": [
+        0.5625,
+        -8,
+        0,
+        -1,
+        -1672
+      ],
+      "metrics": {
+        "pass": 11,
+        "collision": 8,
+        "near_miss": 0,
+        "red": 0,
+        "incomplete": 1,
+        "off_route": 0,
+        "unverified": 0,
+        "attempts": 20,
+        "red_violations": 0,
+        "clear_stops": 1,
+        "hazard_passes": 1,
+        "hazard_attempts": 9
+      }
+    },
+    {
+      "name": "mixed",
+      "steps": 204800,
+      "eligible": true,
+      "rank": [
+        0.6875,
+        -8,
+        0,
+        0,
+        -3081
+      ],
+      "metrics": {
+        "pass": 12,
+        "collision": 8,
+        "near_miss": 0,
+        "red": 0,
+        "incomplete": 0,
+        "off_route": 0,
+        "unverified": 0,
+        "attempts": 20,
+        "red_violations": 0,
+        "clear_stops": 0,
+        "hazard_passes": 1,
+        "hazard_attempts": 9
+      }
+    }
+  ]
+}

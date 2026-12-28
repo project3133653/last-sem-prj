@@ -1,0 +1,135 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+CARLA 0.9.15 loading Town02
+Verified CARLA map Town02
+Episode 1, seed 610000, lead, 1 traffic actors, gap 13.6 m
+Live viewport ready x11 (1140, 584)
+Score lead 610000 pass 219
+Episode 2, seed 610000, lead-clear, 1 traffic actors, gap 13.6 m
+Score lead-clear 610000 pass 134
+Crossing sites (m) [57.0]
+Episode 3, seed 610001, dash, 1 traffic actors, gap 60.0 m
+Score walk 610001 pass 266
+Crossing sites (m) [57.0]
+Episode 4, seed 610001, dash-clear, 1 traffic actors, gap 60.0 m
+Score walk-clear 610001 pass 201
+Crossing sites (m) [59.0]
+Episode 5, seed 610002, dash, 1 traffic actors, gap 60.0 m
+Score run 610002 pass 258
+Crossing sites (m) [59.0]
+Episode 6, seed 610002, dash-clear, 1 traffic actors, gap 60.0 m
+Score run-clear 610002 pass 207
+Crossing sites (m) [53.0]
+Episode 7, seed 610003, dash, 1 traffic actors, gap 60.0 m
+Score gap 610003 pass 246
+Crossing sites (m) [53.0]
+Episode 8, seed 610003, dash-clear, 1 traffic actors, gap 60.0 m
+Score gap-clear 610003 pass 195
+Crossing sites (m) [46.0]
+Episode 9, seed 610004, dash, 1 traffic actors, gap 60.0 m
+Score blackout 610004 pass 225
+Crossing sites (m) [46.0]
+Episode 10, seed 610004, dash-clear, 1 traffic actors, gap 60.0 m
+Score blackout-clear 610004 pass 175
+Crossing sites (m) [45.0]
+Episode 11, seed 610005, dash, 1 traffic actors, gap 60.0 m
+Score retreat 610005 pass 203
+Crossing sites (m) [45.0]
+Episode 12, seed 610005, dash-clear, 1 traffic actors, gap 60.0 m
+Score retreat-clear 610005 pass 172
+Episode 13, seed 610100, lead, 1 traffic actors, gap 10.7 m
+Score lead 610100 pass 227
+Episode 14, seed 610100, lead-clear, 1 traffic actors, gap 10.7 m
+Score lead-clear 610100 pass 137
+Crossing sites (m) [57.0]
+Episode 15, seed 610101, dash, 1 traffic actors, gap 60.0 m
+Score walk 610101 pass 253
+Crossing sites (m) [57.0]
+Episode 16, seed 610101, dash-clear, 1 traffic actors, gap 60.0 m
+Score walk-clear 610101 pass 191
+Crossing sites (m) [59.0]
+Episode 17, seed 610102, dash, 1 traffic actors, gap 60.0 m
+Score run 610102 pass 246
+Crossing sites (m) [59.0]
+Episode 18, seed 610102, dash-clear, 1 traffic actors, gap 60.0 m
+Score run-clear 610102 pass 198
+Crossing sites (m) [42.0]
+Episode 19, seed 610103, dash, 1 traffic actors, gap 60.0 m
+Score gap 610103 pass 211
+Crossing sites (m) [42.0]
+Episode 20, seed 610103, dash-clear, 1 traffic actors, gap 60.0 m
+Score gap-clear 610103 pass 162
+Crossing sites (m) [54.0]
+Episode 21, seed 610104, dash, 1 traffic actors, gap 60.0 m
+Score blackout 610104 pass 239
+Crossing sites (m) [54.0]
+Episode 22, seed 610104, dash-clear, 1 traffic actors, gap 60.0 m
+Score blackout-clear 610104 pass 190
+Crossing sites (m) [55.0]
+Episode 23, seed 610105, dash, 1 traffic actors, gap 60.0 m
+Score retreat 610105 pass 218
+Crossing sites (m) [55.0]
+Episode 24, seed 610105, dash-clear, 1 traffic actors, gap 60.0 m
+Score retreat-clear 610105 pass 187
+Episode 25, seed 610200, lead, 1 traffic actors, gap 6.3 m
+Score lead 610200 pass 232
+Episode 26, seed 610200, lead-clear, 1 traffic actors, gap 6.3 m
+Score lead-clear 610200 pass 147
+Crossing sites (m) [52.0]
+Episode 27, seed 610201, dash, 1 traffic actors, gap 60.0 m
+Score walk 610201 pass 235
+Crossing sites (m) [52.0]
+Episode 28, seed 610201, dash-clear, 1 traffic actors, gap 60.0 m
+Score walk-clear 610201 pass 176
+Crossing sites (m) [55.0]
+Episode 29, seed 610202, dash, 1 traffic actors, gap 60.0 m
+Score run 610202 pass 230
+Crossing sites (m) [55.0]
+Episode 30, seed 610202, dash-clear, 1 traffic actors, gap 60.0 m
+Score run-clear 610202 pass 183
+Crossing sites (m) [40.0]
+Episode 31, seed 610203, dash, 1 traffic actors, gap 60.0 m
+Score gap 610203 pass 195
+Crossing sites (m) [40.0]
+Episode 32, seed 610203, dash-clear, 1 traffic actors, gap 60.0 m
+Score gap-clear 610203 pass 147
+Crossing sites (m) [45.0]
+Episode 33, seed 610204, dash, 1 traffic actors, gap 60.0 m
+Score blackout 610204 pass 204
+Crossing sites (m) [45.0]
+Episode 34, seed 610204, dash-clear, 1 traffic actors, gap 60.0 m
+Score blackout-clear 610204 pass 156
+Crossing sites (m) [41.0]
+Episode 35, seed 610205, dash, 1 traffic actors, gap 60.0 m
+Score retreat 610205 pass 180
+Crossing sites (m) [41.0]
+Episode 36, seed 610205, dash-clear, 1 traffic actors, gap 60.0 m
+Score retreat-clear 610205 pass 151
+Episode 37, seed 611000, lead, 1 traffic actors, gap 13.6 m
+Score lead 611000 pass 219
+Episode 38, seed 611000, lead-clear, 1 traffic actors, gap 13.6 m
+Score lead-clear 611000 pass 134
+Crossing sites (m) [46.0]
+Episode 39, seed 611001, dash, 1 traffic actors, gap 60.0 m
+Score walk 611001 pass 240
+Crossing sites (m) [46.0]
+Episode 40, seed 611001, dash-clear, 1 traffic actors, gap 60.0 m
+Score walk-clear 611001 pass 175
+Crossing sites (m) [52.0]
+Episode 41, seed 611002, dash, 1 traffic actors, gap 60.0 m
+Score run 611002 pass 242
+Crossing sites (m) [52.0]
+Episode 42, seed 611002, dash-clear, 1 traffic actors, gap 60.0 m
+Score run-clear 611002 pass 192
+Crossing sites (m) [48.0]
+Episode 43, seed 611003, dash, 1 traffic actors, gap 60.0 m
+Score gap 611003 pass 229
+Crossing sites (m) [48.0]
+Episode 44, seed 611003, dash-clear, 1 traffic actors, gap 60.0 m
+Score gap-clear 611003 pass 178
+Crossing sites (m) [44.0]
+Episode 45, seed 611004, dash, 1 traffic actors, gap 60.0 m
+GUI evaluation stopped
+Evaluation status {"state": "canceled", "started_local": "2026-12-28T09:45:26.317067+05:30", "completed_episodes": 44, "planned_episodes": 121, "overall": {"pass": 44, "collision": 0, "near_miss": 0, "red": 0, "incomplete": 0, "off_route": 0, "unverified": 0, "attempts": 44, "red_violations": 0, "clear_stops": 0, "hazard_passes": 22, "hazard_attempts": 22}}

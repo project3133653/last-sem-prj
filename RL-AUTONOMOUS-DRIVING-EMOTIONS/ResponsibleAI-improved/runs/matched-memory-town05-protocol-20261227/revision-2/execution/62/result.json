@@ -1,0 +1,83 @@
+{
+  "run": "62",
+  "site": "R6",
+  "town": "Town05",
+  "road": "37",
+  "lane": "-3",
+  "station_m": "314",
+  "start_station_m": "260",
+  "seed": "927111",
+  "visit": "exposure",
+  "store": "on",
+  "trigger_tick": "139",
+  "confirm_frames": "1",
+  "nominal_profile": "fast",
+  "nominal_upstream_m": "5.72",
+  "invalid_reason": null,
+  "start_M": 0,
+  "intended_segment": [
+    "Town05",
+    37,
+    -3,
+    31
+  ],
+  "site_m": 57.90506425231093,
+  "stored_M_at_reset": 0.0,
+  "collision": false,
+  "collision_type": "",
+  "min_gap_m": 1.2247817605032338,
+  "first_visible_tick": 133,
+  "first_confirmed_tick": 133,
+  "first_detection_tick": 142,
+  "first_nonzero_M_tick": null,
+  "brake_tick": 133,
+  "brake_onset_s": 8.866666666666667,
+  "brake_upstream_m": 7.113082181410476,
+  "brake_speed_mps": 6.329146385192871,
+  "passage_s": null,
+  "release_pose": {
+    "tick": 139,
+    "ego_pose": [
+      -247.74827575683594,
+      -93.3660888671875,
+      10.002555847167969,
+      89.49143981933594
+    ],
+    "ego_progress_m": 52.90454749646025,
+    "ego_speed_mps": 2.0463526248931885,
+    "walker_pose": [
+      -251.14048767089844,
+      -88.31505584716797,
+      10.951521873474121,
+      89.156005859375
+    ],
+    "walker_speed_mps": 0.0,
+    "walker_pixels": 129,
+    "visible_streak": 7,
+    "detected": false,
+    "M": 0,
+    "policy_action": 1,
+    "recovery_action": 1,
+    "recovery_cap": 2,
+    "recovery_phase": "clear",
+    "command_throttle": 0.7413008880615235,
+    "command_brake": 0.0,
+    "target_kmh": 12,
+    "steer": -0.0029153607320040464
+  },
+  "actual_trigger_tick": 139,
+  "motion_end_tick": 4500,
+  "outcome": "timeout",
+  "steps": 4500,
+  "brake_relative_to_detection_s": -0.6,
+  "actual_upstream_at_trigger_m": 5.000516755850676,
+  "recorded_M": 0.7616954525775199,
+  "recorded_segments": [
+    [
+      "Town05",
+      37,
+      -3,
+      31
+    ]
+  ]
+}

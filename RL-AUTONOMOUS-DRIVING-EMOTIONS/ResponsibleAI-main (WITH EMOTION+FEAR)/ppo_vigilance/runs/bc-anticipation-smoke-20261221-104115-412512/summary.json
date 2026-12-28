@@ -1,0 +1,20 @@
+{
+  "validation": {
+    "reference": {
+      "passed": 6,
+      "attempts": 6,
+      "collisions": 0,
+      "near_misses": 0,
+      "clear_stops": 0,
+      "red_violations": 0
+    },
+    "response": {
+      "passed": 6,
+      "attempts": 6,
+      "collisions": 0,
+      "near_misses": 0,
+      "clear_stops": 0,
+      "red_violations": 0
+    }
+  }
+}

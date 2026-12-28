@@ -1,0 +1,71 @@
+{
+  "variant": "A",
+  "reward_version": "A3",
+  "map": "Town01",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2320,
+  "seed": 84720,
+  "scenario": "mixed",
+  "schedule": [
+    "occluded",
+    "parked"
+  ],
+  "route": [
+    116,
+    94
+  ],
+  "max_steps": 900,
+  "vehicles": 25,
+  "with_traffic": false,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/van-caution-20261223-125051/remembered/town01-116",
+  "crossings": 1,
+  "vary_crossings": false,
+  "town": "Town01",
+  "roadside": true,
+  "training": false,
+  "assist": false,
+  "plan_sha256": "4a15891b7855fac5c01abfe841b572ace09ff61ffd3768125fe7012a879a5e8a",
+  "confirm_ticks": 6,
+  "van_caution_camera": true,
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip",
+  "history_columns": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/memory-pilot-20261217-231053-784148/history_columns.npy",
+  "training_method": "ppo_bc + saved history columns",
+  "study_phase": "remembered",
+  "study_case": {
+    "id": "town01-116",
+    "seed": 84720,
+    "town": "Town01",
+    "confirm_ticks": 6,
+    "trigger_m": 8.4,
+    "speed_mps": 4.1,
+    "remembered": {
+      "route": [
+        116,
+        94
+      ],
+      "site_m": 84.4
+    },
+    "unrecorded": {
+      "route": [
+        105,
+        164
+      ],
+      "site_m": 78.7
+    },
+    "arms": [
+      "empty",
+      "persistent",
+      "van-caution"
+    ]
+  }
+}

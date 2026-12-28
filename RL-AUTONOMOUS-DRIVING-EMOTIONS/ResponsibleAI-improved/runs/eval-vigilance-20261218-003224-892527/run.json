@@ -1,0 +1,47 @@
+{
+  "variant": "multiple",
+  "reward_version": "A3",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2050,
+  "seed": 84500,
+  "scenario": "dash",
+  "schedule": [
+    "dash"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 310,
+  "vehicles": 25,
+  "with_traffic": false,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/eval-vigilance-20261218-003224-892527",
+  "crossings": 1,
+  "vary_crossings": false,
+  "town": "Town02",
+  "roadside": true,
+  "training": false,
+  "assist": false,
+  "reference": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip",
+  "reference_sha256": "6eaec1a62c05085bc68c41b9a02fabf7f1f3c4c92089f4127f1f6d5d95c2f7a3",
+  "training_method": "ppo_history_branch",
+  "pair": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/vigilance-rl-20261218-002854-791671",
+  "variants": [
+    "baseline",
+    "control",
+    "shaped"
+  ],
+  "count": 4,
+  "cases": null
+}

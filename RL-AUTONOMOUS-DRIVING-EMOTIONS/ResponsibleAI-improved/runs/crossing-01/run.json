@@ -1,0 +1,29 @@
+{
+  "variant": "A",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2010,
+  "seed": 100,
+  "scenario": "crossing",
+  "route": [
+    0,
+    72
+  ],
+  "max_steps": 110,
+  "vehicles": 25,
+  "gui": false,
+  "video": true,
+  "emergency_brake": false,
+  "output_dir": "runs/crossing-01",
+  "model": null,
+  "probe": "go",
+  "num_episodes": 2,
+  "training": false
+}

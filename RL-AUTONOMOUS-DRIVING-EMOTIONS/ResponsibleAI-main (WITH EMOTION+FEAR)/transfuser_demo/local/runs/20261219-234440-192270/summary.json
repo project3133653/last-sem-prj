@@ -1,0 +1,30 @@
+{
+  "outcome": "passed",
+  "town": "Town02",
+  "route": [
+    28,
+    83
+  ],
+  "checkpoint": "all_towns/model_0030_0.pth",
+  "revision": "48e6a6dbcb133220333bd65e242fbc2b492bb15b",
+  "distance_m": 63.78,
+  "peak_kmh": 57.68,
+  "frames": 126,
+  "goal_distance_m": 155.11,
+  "collision_with": [],
+  "case": "camera-loss",
+  "layout_seed": 84509,
+  "site_m": 57.858657,
+  "side": "left",
+  "pilot_trigger_m": 5.8,
+  "release_m": 29.559,
+  "target_time_s": 1.920883164673413,
+  "walker_mps": 4.1,
+  "trigger_tick": 77,
+  "trigger_speed_kmh": 56.45,
+  "min_gap_m": 4.215985912368714,
+  "camera_loss_frames": 20,
+  "camera_loss_before_site": 20,
+  "fps": 20,
+  "lidar_live": true
+}

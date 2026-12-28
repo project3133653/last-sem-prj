@@ -1,0 +1,59 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+ppo_bc | trained with A2 | 102,400 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip
+eval | Town02 28 -> 83 | ['clear']
+Output /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/original-braking-check-DQ5aYO/session
+CARLA 0.9.15 loading Town02
+Verified CARLA map Town02
+Episode 1, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/actor-fit-20261217-113051-812018/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1456, 'outcome': 'success', 'violations': 0, 'stops': [[18, 5.07, 5.07, 200], [8, 4.63, 4.63, 67], [5, 4.24, 4.24, 421]]}
+ppo_bc | trained with A2 | 102,400 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-105428-763096/model.zip
+Episode 2, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/actor-fit-20261217-105428-763096/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1458, 'outcome': 'success', 'violations': 0, 'stops': [[18, 4.65, 4.64, 197], [8, 5.23, 5.23, 71], [5, 5.24, 5.23, 422]]}
+ppo_only | trained with A3 | 102,400 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261219-114504-622024/model.zip
+Episode 3, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261219-114504-622024/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1451, 'outcome': 'success', 'violations': 1, 'stops': [[18, 6.74, 6.74, 234], [8, 9.59, 9.59, 1], [5, 8.65, 2.14, 447]]}
+ppo_only | trained with A3 | 102,400 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-194107-563868/model.zip
+Episode 4, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261217-194107-563868/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 2600, 'outcome': 'timeout', 'violations': 0, 'stops': [[18, 42.85, 42.85, 295], [18, 4.43, 4.43, 484], [18, 4.43, 4.43, 484], [18, 4.43, 4.43, 484]]}
+ppo_only | trained with A2 | 102,400 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-101058-467140/model.zip
+Episode 5, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261217-101058-467140/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1496, 'outcome': 'success', 'violations': 0, 'stops': [[18, 8.92, 8.92, 234], [8, 5.42, 5.42, 81], [5, 10.98, 10.98, 439]]}
+unverified | trained with unknown | 40,960 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-101058-467140/braking/model.zip
+Episode 6, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261217-101058-467140/braking/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1120, 'outcome': 'success', 'violations': 1, 'stops': [[18, 10.59, 10.59, 193], [8, 47.71, 47.71, 161]]}
+unverified | trained with unknown | 61,440 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-101058-467140/pedestrians/model.zip
+Episode 7, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261217-101058-467140/pedestrians/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 2600, 'outcome': 'timeout', 'violations': 0, 'stops': [[18, 9.95, 9.95, 231], [18, 9.95, 9.95, 484], [18, 9.95, 9.95, 484], [18, 9.95, 9.95, 484]]}
+unverified | trained with unknown | 20,480 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-101058-467140/signals/model.zip
+Episode 8, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261217-101058-467140/signals/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1061, 'outcome': 'success', 'violations': 1, 'stops': [[18, 55.87, 55.87, 350], [8, 34.79, 34.79, 48]]}
+ppo_only | trained with A3 | 40,960 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-194107-563868/braking/model.zip
+Episode 9, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261217-194107-563868/braking/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 2600, 'outcome': 'timeout', 'violations': 0, 'stops': [[18, 1.45, 1.45, 199], [18, 1.34, 1.34, 484], [18, 1.2, 1.2, 484], [18, 1.06, 0.7, 484]]}
+ppo_only | trained with A3 | 61,440 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-194107-563868/pedestrians/model.zip
+Episode 10, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261217-194107-563868/pedestrians/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 2600, 'outcome': 'timeout', 'violations': 0, 'stops': [[18, 1.9, 1.9, 132], [18, 1.9, 1.9, 484], [18, 1.9, 1.9, 484], [18, 1.9, 1.9, 484]]}
+ppo_only | trained with A3 | 20,480 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-194107-563868/signals/model.zip
+Episode 11, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261217-194107-563868/signals/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1168, 'outcome': 'success', 'violations': 2, 'stops': [[8, 33.33, 33.33, 224]]}
+ppo_only | trained with A3 | 40,960 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261219-113221-036803/braking/model.zip
+Episode 12, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261219-113221-036803/braking/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1020, 'outcome': 'success', 'violations': 1, 'stops': [[18, 3.91, 3.91, 215], [8, 10.46, 10.45, 113]]}
+ppo_only | trained with A3 | 61,440 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261219-113221-036803/pedestrians/model.zip
+Episode 13, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261219-113221-036803/pedestrians/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 2222, 'outcome': 'success', 'violations': 0, 'stops': [[18, 6.57, 6.57, 163], [8, 47.81, 47.69, 163], [8, 3.65, 3.65, 478], [5, 18.3, 18.3, 386]]}
+ppo_only | trained with A3 | 20,480 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261219-113221-036803/signals/model.zip
+Episode 14, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/curriculum-A-20261219-113221-036803/signals/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1465, 'outcome': 'success', 'violations': 0, 'stops': [[18, 17.17, 17.17, 258], [8, 21.06, 21.06, 110], [5, 18.39, 8.21, 404]]}
+unverified | trained with unknown | 10,240 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/reward-pilot-01/model.zip
+Episode 15, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/reward-pilot-01/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 658, 'outcome': 'success', 'violations': 3, 'stops': []}
+unverified | trained with unknown | 64 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/ppo-check-01/model.zip
+Episode 16, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/ppo-check-01/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 2600, 'outcome': 'timeout', 'violations': 0, 'stops': []}
+unverified | trained with unknown | 128 steps | /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/ppo-check-09/model.zip
+Episode 17, seed 205, clear, 0 traffic actors, gap 60.0 m
+RESULT {'model': 'runs/ppo-check-09/model.zip', 'seed': 205, 'route': (28, 83), 'original_braking': True, 'steps': 1300, 'outcome': 'success', 'violations': 1, 'stops': []}

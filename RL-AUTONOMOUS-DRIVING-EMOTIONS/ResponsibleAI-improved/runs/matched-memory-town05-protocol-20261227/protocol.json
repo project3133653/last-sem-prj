@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sha256": {
+    "model_sha256": "67d52e4d8b5e223e2e311cd80e6934582124330fc9c5369b483f8b52cb326c8f",
+    "baseline_sha256": "6eaec1a62c05085bc68c41b9a02fabf7f1f3c4c92089f4127f1f6d5d95c2f7a3",
+    "columns_sha256": "f0cec5ac31a900b44bcbb7cb1f296158bbedcba0bc46eb28bc10618501e9ed99"
+  },
+  "camera_fov_deg": 90,
+  "fps": 15,
+  "extra_stop_margin_m": 1.5,
+  "limit_ticks": 4500,
+  "video": false,
+  "start": "Station is OpenDRIVE s in metres. Ego stationary, 54 station metres upstream.",
+  "placement_tolerance_m": 0.6,
+  "passage": "First tick ego passes site + 5 m; time since visit reset. Timeout and unavailable metrics explicitly reported.",
+  "walker": "Right curb, parked van present on every visit, 4.1 m/s straight across, fixed trigger from first visit control tick, no distance fallback. Same actor blueprint, transform, control sequence and seed within pair.",
+  "motion_check": "Compare world xyz each matched tick up to contact or end of common trace at 0.01 m tolerance, movement onset same tick. Report any divergence and unmatched tail. Collision still counted.",
+  "stores": "Reset at each site. Both exposure arms start empty, record for audit, no retrieved risk. Freeze enabled exposure store, reload in fresh process per revisit. Off retrieves nothing. Unfamiliar starts empty on every visit. No learning during tests.",
+  "brake": "First executed brake >=0.05 at speed >2 km/h within 40 m before crossing. Record time since reset, signed distance upstream, ego speed, and timing relative to detection; missing onset stays missing.",
+  "report": "All runs, reasons, first raw pixel and six-frame confirmation separately, reset M, stored segment risk, first nonzero M tick. Compare decisions per tick on unfamiliar sites including requested and executed actions. Memory-on minus off; paired times and gaps only when defined, with denominators. Timeout and collision counted separately; no replacements, no tuning.",
+  "sensitivity": {
+    "samples": 256,
+    "switches": 240,
+    "stored_M": 0.6499191810877,
+    "neutral_auxiliary_hazard_cues": true
+  }
+}

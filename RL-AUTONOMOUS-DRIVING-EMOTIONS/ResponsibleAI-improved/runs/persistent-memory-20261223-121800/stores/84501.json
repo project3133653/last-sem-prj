@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "segments": [
+    {
+      "segment": [
+        "Town02",
+        1,
+        1,
+        4
+      ],
+      "risk": 0.713364372870528
+    }
+  ],
+  "encounters": [
+    {
+      "segment": [
+        "Town02",
+        1,
+        1,
+        4
+      ],
+      "context": {
+        "pedestrian_m": 6.039790595811958,
+        "roadside_m": 60.0,
+        "lead_gap_m": null,
+        "lead_closing_mps": null,
+        "light_state": 0,
+        "light_m": 40.77804913875641
+      },
+      "peak_risk": 0.7926270809672533,
+      "actions": {
+        "0": 19
+      },
+      "outcome": "incomplete",
+      "drive_outcome": "passed"
+    }
+  ]
+}

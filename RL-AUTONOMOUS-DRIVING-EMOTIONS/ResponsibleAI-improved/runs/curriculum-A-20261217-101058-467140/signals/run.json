@@ -1,0 +1,34 @@
+{
+  "variant": "A",
+  "reward_version": "A2",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2010,
+  "seed": 100,
+  "scenario": "clear",
+  "schedule": [
+    "clear"
+  ],
+  "route": [
+    70,
+    11
+  ],
+  "max_steps": 1100,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-101058-467140/signals",
+  "crossings": 1,
+  "training": true,
+  "assist": false,
+  "steps": 20480,
+  "rollout": 512
+}

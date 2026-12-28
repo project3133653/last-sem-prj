@@ -14,5 +14,6 @@ if [[ ! -f local/ready || ! -f local/pretrained_models/all_towns/model_0030_0.pt
     python prepare.py
     touch local/ready
 fi
-export PYTHONPATH="$PWD/local/packages:$PWD/local/team_code:$PWD/../../../CARLA_0.9.15/PythonAPI/carla"
+carla_root="${CARLA_ROOT:-$PWD/../../../CARLA_0.9.15}"
+export PYTHONPATH="$PWD/local/packages:$PWD/local/team_code:$carla_root/PythonAPI/carla"
 exec python -u drive.py "$@"

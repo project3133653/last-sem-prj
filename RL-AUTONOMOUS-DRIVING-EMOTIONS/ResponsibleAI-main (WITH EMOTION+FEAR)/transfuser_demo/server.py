@@ -11,7 +11,7 @@ import time
 
 import carla
 
-CARLA = Path(__file__).resolve().parents[3] / "CARLA_0.9.15"
+CARLA = Path(os.environ.get("CARLA_ROOT", Path(__file__).resolve().parents[3] / "CARLA_0.9.15")).resolve()
 
 
 def private_binary(folder):

@@ -1,0 +1,23 @@
+[
+  {
+    "family": "lead",
+    "seed": 400000,
+    "route": [
+      28,
+      83
+    ],
+    "hazard": true,
+    "level": 1,
+    "ego_mps": 2.0,
+    "lead_index": 14,
+    "lead_mps": 5.0,
+    "brake": 0.85,
+    "site_m": 53.0,
+    "side": "right",
+    "trigger_m": 5.8,
+    "speed_mps": 4.1,
+    "gap_ticks": 0,
+    "camera_loss": false,
+    "full": false
+  }
+]

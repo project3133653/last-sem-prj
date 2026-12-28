@@ -1,0 +1,46 @@
+{
+  "variant": "A",
+  "reward_version": "A3",
+  "map": "Town03",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2060,
+  "seed": 72007,
+  "scenario": "occluded",
+  "schedule": [
+    "occluded"
+  ],
+  "route": [
+    92,
+    208
+  ],
+  "max_steps": 2600,
+  "vehicles": 25,
+  "with_traffic": true,
+  "gui": true,
+  "video": true,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/paired-crossings-20261219-123957-267880/town03-92",
+  "crossings": 1,
+  "vary_crossings": false,
+  "town": "Town03",
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip",
+  "probe": null,
+  "num_episodes": 1,
+  "assist": false,
+  "original_braking": true,
+  "roadside": true,
+  "training": false,
+  "training_method": "ppo_bc",
+  "training_reward": "A2",
+  "training_steps": 102400,
+  "blind_pair": "cross",
+  "pair_site": "town03-92",
+  "pair_position_m": 79.4
+}

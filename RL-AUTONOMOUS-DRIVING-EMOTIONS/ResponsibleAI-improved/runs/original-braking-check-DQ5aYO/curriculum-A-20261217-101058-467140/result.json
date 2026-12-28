@@ -1,0 +1,32 @@
+{
+  "model": "runs/curriculum-A-20261217-101058-467140/model.zip",
+  "seed": 205,
+  "route": [
+    28,
+    83
+  ],
+  "original_braking": true,
+  "steps": 1496,
+  "outcome": "success",
+  "violations": 0,
+  "stops": [
+    [
+      18,
+      8.92,
+      8.92,
+      234
+    ],
+    [
+      8,
+      5.42,
+      5.42,
+      81
+    ],
+    [
+      5,
+      10.98,
+      10.98,
+      439
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "mode": "fit",
+  "model": "runs/actor-fit-20261217-105428-763096/model.zip",
+  "examples": "runs/actor-collect-20261217-113000-205579/examples.npz",
+  "replay": "runs/actor-collect-20261217-105232-592134/examples.npz",
+  "epochs": 30,
+  "seed": 81000,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018",
+  "method": "actor behaviour cloning",
+  "samples": 11288,
+  "source_ppo_steps": 102400,
+  "roadside": true,
+  "diagnostics": [
+    {
+      "epoch": 0,
+      "label_agreement": 0.888916015625
+    },
+    {
+      "epoch": 5,
+      "label_agreement": 0.955078125
+    },
+    {
+      "epoch": 10,
+      "label_agreement": 0.962646484375
+    },
+    {
+      "epoch": 15,
+      "label_agreement": 0.964111328125
+    },
+    {
+      "epoch": 20,
+      "label_agreement": 0.972900390625
+    },
+    {
+      "epoch": 25,
+      "label_agreement": 0.974609375
+    },
+    {
+      "epoch": 30,
+      "label_agreement": 0.97412109375
+    }
+  ]
+}

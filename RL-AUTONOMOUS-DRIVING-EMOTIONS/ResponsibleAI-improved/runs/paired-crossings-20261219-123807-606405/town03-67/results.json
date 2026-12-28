@@ -1,0 +1,117 @@
+[
+  {
+    "episode": 1,
+    "scenario": "occluded",
+    "seed": 72007,
+    "steps": 527,
+    "training_method": "ppo_bc",
+    "assisted": false,
+    "override_steps": 0,
+    "peak_kmh": 23.71,
+    "red_stops": 0,
+    "pedestrian_stops": 1,
+    "pedestrian_decisions": [
+      {
+        "actor_id": 89,
+        "first_tick": 360,
+        "switches": 0,
+        "stopped_ticks": 19,
+        "first_stop_m": 9.51,
+        "resume_tick": 389,
+        "last_tick": 383
+      }
+    ],
+    "clean_finish": true,
+    "crossing_sites_m": [
+      69.4,
+      81.4
+    ],
+    "crossing_triggers_m": [
+      11.0,
+      4.6
+    ],
+    "walker_speeds_mps": [
+      3.6,
+      5.2
+    ],
+    "crossing_ticks": [
+      356,
+      null
+    ],
+    "outcome": "success",
+    "collision_type": "",
+    "progress_m": 108.53039041035957,
+    "return_sum": 164.45241753198286,
+    "leads": 1,
+    "pedestrians": 1,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 356,
+    "parked_vehicles": 1,
+    "traffic_actors": 28,
+    "traffic_vehicles": 25,
+    "walkers_spawned": 2,
+    "pair_site": "town03-67",
+    "condition": "wait",
+    "road_id": 4,
+    "lane_id": 3,
+    "crossing_xy_m": [
+      -74.12,
+      90.36
+    ],
+    "runner_collision": false,
+    "crossing_traffic": [
+      {
+        "walker_id": 89,
+        "moving_ticks": 35,
+        "nearby_ticks": 35,
+        "moving_traffic_ticks": 0,
+        "min_vehicle_m": 11.414,
+        "min_moving_vehicle_m": 31.801
+      },
+      {
+        "walker_id": 87,
+        "moving_ticks": 0,
+        "nearby_ticks": 0,
+        "moving_traffic_ticks": 0,
+        "min_vehicle_m": null,
+        "min_moving_vehicle_m": null
+      }
+    ],
+    "dashes": [
+      {
+        "actor_id": 89,
+        "side": "right",
+        "start_tick": 357,
+        "moving_tick": 357,
+        "approach_kmh": 10.937086200714111,
+        "warning_tick": 360,
+        "warning_m": 10.354416138289444,
+        "brake_tick": 360,
+        "first_stop_tick": 365,
+        "passed_tick": 439,
+        "peak_walker_mps": 3.600013494491577,
+        "min_gap_m": 2.6546577146887387,
+        "brake_from_start_s": 0.2,
+        "brake_from_warning_s": 0.0
+      },
+      {
+        "actor_id": 87,
+        "side": "right",
+        "start_tick": null,
+        "moving_tick": null,
+        "approach_kmh": null,
+        "warning_tick": null,
+        "warning_m": null,
+        "brake_tick": null,
+        "first_stop_tick": null,
+        "passed_tick": null,
+        "peak_walker_mps": 0.0,
+        "min_gap_m": null,
+        "first_visible_tick": 439,
+        "brake_from_start_s": null,
+        "brake_from_warning_s": null
+      }
+    ]
+  }
+]

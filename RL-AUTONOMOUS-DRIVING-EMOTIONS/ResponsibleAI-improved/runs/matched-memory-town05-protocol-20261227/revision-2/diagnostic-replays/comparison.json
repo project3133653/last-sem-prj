@@ -1,0 +1,41 @@
+{
+  "replays": [
+    {
+      "run": 13,
+      "outcome": "collision",
+      "steps": 153,
+      "discrete_mismatches": 0,
+      "maximum_command_delta": 0.0,
+      "observer_frames": 154
+    },
+    {
+      "run": 33,
+      "outcome": "collision",
+      "steps": 153,
+      "discrete_mismatches": 0,
+      "maximum_command_delta": 0.0,
+      "observer_frames": 154
+    },
+    {
+      "run": 77,
+      "outcome": "passed_site",
+      "steps": 162,
+      "discrete_mismatches": 0,
+      "maximum_command_delta": 0.0,
+      "observer_frames": 163
+    },
+    {
+      "run": 78,
+      "outcome": "timeout",
+      "steps": 4500,
+      "discrete_mismatches": 0,
+      "maximum_command_delta": 0.0,
+      "observer_frames": 4501
+    }
+  ],
+  "r7_walker_max_position_delta_m": 0.0,
+  "r7_walker_compared_ticks": [
+    183,
+    214
+  ]
+}

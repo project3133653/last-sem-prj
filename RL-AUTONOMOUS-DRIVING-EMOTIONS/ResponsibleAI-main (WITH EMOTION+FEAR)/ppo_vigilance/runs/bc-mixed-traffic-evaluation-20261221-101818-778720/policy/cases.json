@@ -1,0 +1,65 @@
+[
+  {
+    "family": "follow",
+    "seed": 620112,
+    "route": [
+      34,
+      39
+    ],
+    "hazard": true,
+    "level": 2,
+    "ego_mps": 4.0,
+    "lead_index": 12,
+    "lead_mps": 6.2,
+    "brake": 1.0,
+    "site_m": 58.71776736151875,
+    "side": "left",
+    "trigger_m": 5.8,
+    "speed_mps": 4.1,
+    "gap_ticks": 12,
+    "camera_loss": true,
+    "full": false
+  },
+  {
+    "family": "follow",
+    "seed": 620112,
+    "route": [
+      34,
+      39
+    ],
+    "hazard": false,
+    "level": 2,
+    "ego_mps": 4.0,
+    "lead_index": 12,
+    "lead_mps": 6.2,
+    "brake": 1.0,
+    "site_m": 58.71776736151875,
+    "side": "left",
+    "trigger_m": 5.8,
+    "speed_mps": 4.1,
+    "gap_ticks": 12,
+    "camera_loss": true,
+    "full": false
+  },
+  {
+    "family": "blackout",
+    "seed": 620200,
+    "route": [
+      34,
+      39
+    ],
+    "hazard": true,
+    "level": 1,
+    "ego_mps": 2.0,
+    "lead_index": 14,
+    "lead_mps": 6.5,
+    "brake": 0.85,
+    "site_m": 57.66297647351276,
+    "side": "right",
+    "trigger_m": 7.8,
+    "speed_mps": 4.6,
+    "gap_ticks": 500,
+    "camera_loss": true,
+    "full": false
+  }
+]

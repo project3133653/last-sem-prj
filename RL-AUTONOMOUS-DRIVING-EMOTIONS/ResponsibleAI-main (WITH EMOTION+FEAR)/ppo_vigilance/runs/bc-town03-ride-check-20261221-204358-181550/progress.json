@@ -1,0 +1,19 @@
+{
+  "visit": 1,
+  "map": "Town03",
+  "status": "duration_reached",
+  "ticks": 900,
+  "elapsed_sim_s": 60.0,
+  "target_sim_s": 60,
+  "progress_m": 374.94491794052584,
+  "route_length_m": 3025.9454344298238,
+  "speed_kmh": 22.97570972442627,
+  "max_speed_kmh": 23.674524307250977,
+  "collision": "",
+  "red_violations": 0,
+  "background_vehicles": 12,
+  "pedestrians_spawned": 6,
+  "crossings_triggered": 0,
+  "recovery_interventions": 0,
+  "intermediate_targets": 0
+}

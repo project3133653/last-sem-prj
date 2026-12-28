@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "gap",
+    "arm": "baseline",
+    "n": 1,
+    "passed": 0,
+    "collisions": 1,
+    "exposed": 1,
+    "gap_m": 0.0,
+    "pass_s": null,
+    "stopped_s": 0.0
+  },
+  {
+    "kind": "gap",
+    "arm": "control",
+    "n": 1,
+    "passed": 0,
+    "collisions": 1,
+    "exposed": 1,
+    "gap_m": 0.0,
+    "pass_s": null,
+    "stopped_s": 0.0
+  },
+  {
+    "kind": "gap",
+    "arm": "shaped",
+    "n": 1,
+    "passed": 1,
+    "collisions": 0,
+    "exposed": 1,
+    "gap_m": 0.302,
+    "pass_s": 13.2,
+    "stopped_s": 0.333
+  }
+]

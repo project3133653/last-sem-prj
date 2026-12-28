@@ -1,0 +1,18 @@
+checkpoint,route,seed,original_braking,outcome,red_violations,last_stopped_gap_m_per_red_phase,red_light_ids
+runs/actor-fit-20261217-113051-812018/model.zip,Town02 28 to 83,205,True,success,0,5.07 / 4.63 / 4.24,18 / 8 / 5
+runs/actor-fit-20261217-105428-763096/model.zip,Town02 28 to 83,205,True,success,0,4.64 / 5.23 / 5.23,18 / 8 / 5
+runs/curriculum-A-20261219-114504-622024/model.zip,Town02 28 to 83,205,True,success,1,6.74 / 9.59 / 2.14,18 / 8 / 5
+runs/curriculum-A-20261217-194107-563868/model.zip,Town02 28 to 83,205,True,timeout,0,42.85 / 4.43 / 4.43 / 4.43,18 / 18 / 18 / 18
+runs/curriculum-A-20261217-101058-467140/model.zip,Town02 28 to 83,205,True,success,0,8.92 / 5.42 / 10.98,18 / 8 / 5
+runs/curriculum-A-20261217-101058-467140/braking/model.zip,Town02 28 to 83,205,True,success,1,10.59 / 47.71,18 / 8
+runs/curriculum-A-20261217-101058-467140/pedestrians/model.zip,Town02 28 to 83,205,True,timeout,0,9.95 / 9.95 / 9.95 / 9.95,18 / 18 / 18 / 18
+runs/curriculum-A-20261217-101058-467140/signals/model.zip,Town02 28 to 83,205,True,success,1,55.87 / 34.79,18 / 8
+runs/curriculum-A-20261217-194107-563868/braking/model.zip,Town02 28 to 83,205,True,timeout,0,1.45 / 1.34 / 1.2 / 0.7,18 / 18 / 18 / 18
+runs/curriculum-A-20261217-194107-563868/pedestrians/model.zip,Town02 28 to 83,205,True,timeout,0,1.9 / 1.9 / 1.9 / 1.9,18 / 18 / 18 / 18
+runs/curriculum-A-20261217-194107-563868/signals/model.zip,Town02 28 to 83,205,True,success,2,33.33,8
+runs/curriculum-A-20261219-113221-036803/braking/model.zip,Town02 28 to 83,205,True,success,1,3.91 / 10.45,18 / 8
+runs/curriculum-A-20261219-113221-036803/pedestrians/model.zip,Town02 28 to 83,205,True,success,0,6.57 / 47.69 / 3.65 / 18.3,18 / 8 / 8 / 5
+runs/curriculum-A-20261219-113221-036803/signals/model.zip,Town02 28 to 83,205,True,success,0,17.17 / 21.06 / 8.21,18 / 8 / 5
+runs/reward-pilot-01/model.zip,Town02 28 to 83,205,True,success,3,,
+runs/ppo-check-01/model.zip,Town02 28 to 83,205,True,timeout,0,,
+runs/ppo-check-09/model.zip,Town02 28 to 83,205,True,success,1,,

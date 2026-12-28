@@ -1,0 +1,10 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+CARLA 0.9.15 loading Town02
+Verified CARLA map Town02
+Crossing sites (m) [52.9]
+Episode 1, seed 85211, occluded, 2 traffic actors, gap 60.0 m
+Score dropout 85211 incomplete 4500
+[{'variant': 'B', 'name': 'dropout', 'family': 'dropout', 'hazard': True, 'seed': 85211, 'level': 1, 'steps': 4500, 'progress_m': 47.873, 'status': 'incomplete', 'outcome': 'timeout', 'collision': '', 'reds': 0, 'clear_stop': False, 'min_ttc_s': None, 'min_gap_m': 2.61030505368507, 'trigger': 180, 'site_m': 52.85865973108131, 'exposed': True, 'reversed': False, 'masked': 15, 'reappear': None, 'first_detect': 188, 'first_brake': 188, 'peak_v': 0.0, 'initial_speed_mps': 0.00292001711204648, 'initial_lead_mps': None, 'visibility': None, 'following_triggered': False, 'following_observed': False, 'peak_defensive_vigilance': 0.5836689031870809, 'actions_changed': 4298, 'recovery_interventions': 4286, 'confirmed_clear': 0, 'first_release_step': None, 'recovery_ticks': 4311, 'unobserved_ticks': 4306, 'pending_at_end': 1, 'first_cue': 188, 'first_secondary': None, 'first_more_conservative': None, 'intermediate_targets': 13, 'min_intermediate_kmh': 2.6987352441727848, 'max_intermediate_kmh': 3.57969662884282}]

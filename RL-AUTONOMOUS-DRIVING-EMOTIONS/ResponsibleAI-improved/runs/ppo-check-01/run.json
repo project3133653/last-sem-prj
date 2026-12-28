@@ -1,0 +1,28 @@
+{
+  "variant": "A",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2010,
+  "seed": 100,
+  "scenario": "lead",
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 40,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/ppo-check-01",
+  "steps": 64,
+  "rollout": 32,
+  "training": true
+}

@@ -70,4 +70,3 @@ class ModelBTests(unittest.TestCase):
         self.car.override = True
         with self.assertRaisesRegex(RuntimeError, "override"):
             self.env.step(0)
-

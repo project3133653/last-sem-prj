@@ -1,0 +1,38 @@
+{
+  "model": "runs/curriculum-A-20261217-194107-563868/pedestrians/model.zip",
+  "seed": 205,
+  "route": [
+    28,
+    83
+  ],
+  "original_braking": true,
+  "steps": 2600,
+  "outcome": "timeout",
+  "violations": 0,
+  "stops": [
+    [
+      18,
+      1.9,
+      1.9,
+      132
+    ],
+    [
+      18,
+      1.9,
+      1.9,
+      484
+    ],
+    [
+      18,
+      1.9,
+      1.9,
+      484
+    ],
+    [
+      18,
+      1.9,
+      1.9,
+      484
+    ]
+  ]
+}

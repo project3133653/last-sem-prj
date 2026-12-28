@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "B",
+    "name": "run",
+    "family": "run",
+    "hazard": true,
+    "seed": 205,
+    "level": 1,
+    "steps": 124,
+    "progress_m": 47.018,
+    "status": "collision",
+    "outcome": "collision",
+    "collision": "walker.pedestrian.0001",
+    "reds": 0,
+    "clear_stop": false,
+    "min_ttc_s": null,
+    "min_gap_m": 0.0,
+    "trigger": 111,
+    "site_m": 48.99727983421963,
+    "exposed": true,
+    "masked": 0,
+    "reappear": null,
+    "first_detect": 114,
+    "first_brake": null,
+    "peak_v": 1.0,
+    "initial_speed_mps": 0.002919950522482395,
+    "visibility": null
+  }
+]

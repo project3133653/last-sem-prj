@@ -1,0 +1,9 @@
+{
+  "stage": "replay",
+  "town": "Town03",
+  "shard": 0,
+  "attempt": 1,
+  "port": 3050,
+  "exit_code": 0,
+  "log": "servers/replay-Town03-0-1/batch.log"
+}

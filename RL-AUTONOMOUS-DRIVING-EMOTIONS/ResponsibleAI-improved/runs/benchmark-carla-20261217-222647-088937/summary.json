@@ -1,0 +1,17 @@
+{
+  "mode": "carla",
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "seed": 100,
+  "warmup_steps": 512,
+  "timed_steps": 2048,
+  "results": {
+    "cpu": {
+      "seconds": 20.591505796997808,
+      "steps_per_second": 99.45848643563471
+    },
+    "cuda": {
+      "seconds": 25.519976937008323,
+      "steps_per_second": 80.25085622354347
+    }
+  }
+}

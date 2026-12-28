@@ -1,0 +1,158 @@
+"""Offline imitation update for the A speed actor. No teacher runs in eval.py."""
+import argparse
+from datetime import datetime
+import json
+import os
+from pathlib import Path
+
+import numpy as np
+from stable_baselines3 import PPO
+from stable_baselines3.common.utils import set_random_seed
+import torch
+from torch.nn.functional import cross_entropy
+
+from carla_env.driving import Traffic
+from config import ROOT
+from run_common import Trace, environment, parser
+
+
+def label(traffic, speed_mps):
+    """Training examples for STOP, SLOW and GO from current observations only."""
+    stop = bool(traffic.pedestrian_id) and traffic.pedestrian_m <= 16
+    slow = bool(traffic.pedestrian_id) or traffic.roadside_m <= 15
+    if traffic.light_state != 2:
+        stop |= traffic.light_m <= 6
+        slow |= traffic.light_m <= 19
+    if traffic.lead_id:
+        lead_mps = speed_mps - traffic.closing_mps
+        ttc = traffic.ttc_s
+        stop |= ((traffic.gap_m < 6 and lead_mps < 2.5)
+                 or (ttc is not None and ttc < 2.5))
+        slow |= traffic.gap_m < 15 or (ttc is not None and ttc < 4)
+    return 0 if stop else 1 if slow else 2
+
+
+def demonstrate(args):
+    """Collect camera and geometry examples under varied speeds and hazards."""
+    examples, actions = [], []
+    with environment(args) as env, (args.output_dir / "steps.csv").open("x", newline="") as stream:
+        trace = Trace(stream)
+        for i in range(len(args.schedule)):
+            obs, _ = env.reset(seed=args.seed + i)
+            while True:
+                action = label(env.traffic, env.speed_mps)
+                examples.append(obs)
+                actions.append(action)
+                obs, _, done, truncated, info = env.step(action)
+                trace.write(info)
+                if done or truncated:
+                    print(env.mode, info["outcome"], round(env.progress_m, 1), env.events.red_violations)
+                    break
+    samples = {key: np.stack([x[key] for x in examples]) for key in examples[0]}
+    np.savez_compressed(args.output_dir / "examples.npz", **samples, actions=actions, roadside=args.roadside)
+
+
+def augment(examples, actions, rng, n, roadside=False):
+    """Vary risk independently of scene texture, route, light phase and past controls."""
+    draws = rng.integers(len(actions), size=n)
+    samples = {key: value[draws].copy() for key, value in examples.items()}
+    labels = actions[draws].copy()
+    for i in range(3 * n // 4):
+        speed = rng.uniform(0, 7.5)
+        lead = rng.random() < 0.45
+        walker = rng.random() < 0.23
+        light = rng.random() < 0.8
+        traffic = Traffic(
+            lead_id=int(lead), gap_m=rng.uniform(0, 36) if lead else 60,
+            closing_mps=speed - (0 if rng.random() < 0.4 else rng.uniform(0, 10)) if lead else 0,
+            pedestrian_id=int(walker), pedestrian_m=rng.uniform(1, 21) if walker else 60,
+            light_id=int(light), light_m=rng.uniform(0, 45) if light else 60,
+            light_state=int(rng.integers(3)) if light else 2,
+            roadside_m=rng.uniform(0, 35) if roadside and not walker and rng.random() < 0.4 else 60)
+        samples["vehicle"][i, 0] = speed / 12
+        samples["traffic"][i] = traffic.features()
+        labels[i] = label(traffic, speed)
+    return {k: torch.from_numpy(v) for k, v in samples.items()}, torch.from_numpy(labels)
+
+
+def fit(args):
+    set_random_seed(args.seed)
+    torch.set_num_threads(2)
+    model = PPO.load(args.model, device="cpu")
+    with np.load(args.examples) as data:
+        examples = {k: data[k] for k in model.observation_space.spaces}
+        actions = data["actions"]
+        roadside = bool(data["roadside"]) if "roadside" in data else False
+    if args.replay:
+        with np.load(args.replay) as previous:
+            if "roadside" in previous and previous["roadside"] and not roadside:
+                raise ValueError("Roadside replay requires a roadside-aware actor")
+            examples = {k: np.concatenate([v, previous[k]]) for k, v in examples.items()}
+            actions = np.concatenate([actions, previous["actions"]])
+    rng = np.random.default_rng(args.seed)
+    policy = model.policy
+    actor = [*policy.mlp_extractor.policy_net.parameters(), *policy.action_net.parameters()]
+    opt = torch.optim.Adam(actor, lr=0.002)
+    validation, answers = augment(examples, actions, rng, 4096, roadside)
+    scores = []
+    for epoch in range(args.epochs + 1):
+        if epoch:
+            batch, labels = augment(examples, actions, rng, 16384, roadside)
+            for indices in torch.randperm(len(labels)).split(256):
+                obs = {k: v[indices] for k, v in batch.items()}
+                logits = policy.get_distribution(obs).distribution.logits
+                loss = cross_entropy(logits, labels[indices])
+                opt.zero_grad()
+                loss.backward()
+                opt.step()
+        if epoch % 5 == 0 or epoch == args.epochs:
+            with torch.no_grad():
+                predicted = policy.get_distribution(validation).distribution.probs.argmax(dim=1)
+                agreement = (predicted == answers).float().mean().item()
+                scores.append(dict(epoch=epoch, label_agreement=agreement))
+                print(scores[-1])
+    # Stale PPO actor gradients must not affect a subsequent optimization run.
+    for param in actor:
+        policy.optimizer.state.pop(param, None)
+    model.roadside = roadside
+    model.imitation_epochs = args.epochs
+    model.save(args.output_dir / "model.zip")
+    meta = dict(**vars(args), method="actor behaviour cloning", samples=len(actions),
+                source_ppo_steps=model.num_timesteps, roadside=roadside, diagnostics=scores)
+    (args.output_dir / "fit.json").write_text(json.dumps(meta, default=str, indent=2))
+
+
+def main():
+    if os.environ.get("CONDA_DEFAULT_ENV") != "carla-ppo":
+        raise SystemExit("Activate carla-ppo")
+    cli = argparse.ArgumentParser(description=__doc__)
+    commands = cli.add_subparsers(dest="mode", required=True)
+    demo = commands.add_parser("collect", parents=[parser(training=True)], add_help=False)
+    demo.add_argument("--roadside", action="store_true",
+                      help="Collect caution examples around stationary people near the lane")
+    demo.set_defaults(seed=5100, route=(28, 83), crossings=3, max_steps=2600,
+                      schedule=["crossing", "lead", "traffic", "clear", "crossing"])
+    train = commands.add_parser("fit")
+    train.add_argument("--model", required=True, type=Path)
+    train.add_argument("--examples", required=True, type=Path)
+    train.add_argument("--replay", type=Path, help="Also replay earlier examples to retain other skills")
+    train.add_argument("--epochs", type=int, default=35)
+    train.add_argument("--seed", type=int, default=5100)
+    train.add_argument("--output_dir", type=Path)
+    args = cli.parse_args()
+    if args.output_dir is None:
+        args.output_dir = ROOT / "runs" / f"actor-{args.mode}-{datetime.now():%Y%m%d-%H%M%S-%f}"
+    print(args.output_dir)
+    if args.mode == "collect":
+        if args.emergency_brake:
+            cli.error("Collect direct commands only")
+        demonstrate(args)
+    else:
+        if args.epochs < 1:
+            cli.error("Provide a positive epoch count")
+        args.output_dir.mkdir(parents=True)
+        fit(args)
+
+
+if __name__ == "__main__":
+    main()

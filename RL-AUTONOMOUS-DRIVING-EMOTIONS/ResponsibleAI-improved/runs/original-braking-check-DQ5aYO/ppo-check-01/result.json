@@ -1,0 +1,13 @@
+{
+  "model": "runs/ppo-check-01/model.zip",
+  "seed": 205,
+  "route": [
+    28,
+    83
+  ],
+  "original_braking": true,
+  "steps": 2600,
+  "outcome": "timeout",
+  "violations": 0,
+  "stops": []
+}

@@ -1,0 +1,85 @@
+{
+  "note": "Re-scored identical traces using backed-up reward. Prior totals approximate waypoint index by whole metres, route count by 266 and initial speed and progress by zero.",
+  "results": {
+    "go": {
+      "old_estimated": 43.64004643992713,
+      "new": 45.09758671008733,
+      "discounted_old_estimated": 25.5383777257086,
+      "discounted_new": 26.616199558858998,
+      "waiting_old_estimated": 0.0,
+      "waiting_new": 0.0
+    },
+    "slow": {
+      "old_estimated": 18.497696692949308,
+      "new": 20.841005144908575,
+      "discounted_old_estimated": 10.919424750264106,
+      "discounted_new": 12.385969362175965,
+      "waiting_old_estimated": 0.0,
+      "waiting_new": 0.0
+    },
+    "idle": {
+      "old_estimated": -7.997862799577645,
+      "new": -5.653748376768665,
+      "discounted_old_estimated": -5.035610921975307,
+      "discounted_new": -3.568697267443657,
+      "waiting_old_estimated": 0.0,
+      "waiting_new": 0.0
+    },
+    "follow": {
+      "old_estimated": 11.132505670079881,
+      "new": 17.478963312140067,
+      "discounted_old_estimated": 9.600145537330853,
+      "discounted_new": 12.99813602114595,
+      "waiting_old_estimated": -4.549567863746519,
+      "waiting_new": -0.021092906096382855
+    },
+    "late": {
+      "old_estimated": 5.4533389602027285,
+      "new": -7.7806360079994406,
+      "discounted_old_estimated": 6.553794838616186,
+      "discounted_new": -1.1874853676273431,
+      "waiting_old_estimated": -3.308390141574404,
+      "waiting_new": -0.19283848035373347
+    },
+    "rear_end": {
+      "old_estimated": -54.01640453209126,
+      "new": -153.18004387271301,
+      "discounted_old_estimated": -23.088924234303988,
+      "discounted_new": -73.02910887059376,
+      "waiting_old_estimated": 0.0,
+      "waiting_new": 0.0
+    },
+    "yield": {
+      "old_estimated": 76.62493063990759,
+      "new": 86.06321977470016,
+      "discounted_old_estimated": 30.79654424395149,
+      "discounted_new": 34.12031943671764,
+      "waiting_old_estimated": -4.576503584072915,
+      "waiting_new": -2.0055187890308788
+    },
+    "hit": {
+      "old_estimated": -28.920661568169677,
+      "new": -104.41035845031281,
+      "discounted_old_estimated": 11.979047836726643,
+      "discounted_new": -1.9819977456445628,
+      "waiting_old_estimated": 0.0,
+      "waiting_new": 0.0
+    },
+    "obey": {
+      "old_estimated": 279.91346732315344,
+      "new": 354.98215475001984,
+      "discounted_old_estimated": 36.32286080537028,
+      "discounted_new": 38.92307693202205,
+      "waiting_old_estimated": -56.884055152495705,
+      "waiting_new": -0.11042248872279056
+    },
+    "violate": {
+      "old_estimated": 189.42921157344466,
+      "new": -58.02434271434273,
+      "discounted_old_estimated": 35.08797016615513,
+      "discounted_new": 24.585345329068065,
+      "waiting_old_estimated": 0.0,
+      "waiting_new": 0.0
+    }
+  }
+}

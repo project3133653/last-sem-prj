@@ -1,0 +1,30 @@
+[
+  {
+    "episode": 1,
+    "scenario": "crossing",
+    "seed": 100,
+    "steps": 1452,
+    "assisted": true,
+    "override_steps": 1400,
+    "crossing_sites_m": [
+      65.86,
+      132.45,
+      199.75
+    ],
+    "crossing_ticks": [
+      129,
+      523,
+      796
+    ],
+    "outcome": "success",
+    "collision_type": "",
+    "progress_m": 264.0280934020006,
+    "return_sum": 100.88040627653892,
+    "leads": 0,
+    "pedestrians": 3,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 129,
+    "traffic_actors": 3
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "variant": "B",
+    "name": "lead",
+    "family": "lead",
+    "hazard": true,
+    "seed": 400000,
+    "level": 1,
+    "steps": 75,
+    "progress_m": 24.938,
+    "status": "collision",
+    "outcome": "collision",
+    "collision": "vehicle.audi.a2",
+    "reds": 0,
+    "clear_stop": false,
+    "min_ttc_s": 0.06577625909950996,
+    "min_gap_m": 0.1271188440704094,
+    "trigger": 52,
+    "site_m": null,
+    "exposed": true,
+    "reversed": false,
+    "masked": 0,
+    "reappear": null,
+    "first_detect": null,
+    "first_brake": null,
+    "peak_v": 1.0,
+    "initial_speed_mps": 2.0226235389709473,
+    "visibility": null
+  }
+]

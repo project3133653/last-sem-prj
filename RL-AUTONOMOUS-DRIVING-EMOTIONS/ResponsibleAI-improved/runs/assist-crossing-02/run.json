@@ -1,0 +1,34 @@
+{
+  "variant": "A",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2010,
+  "seed": 100,
+  "scenario": "crossing",
+  "schedule": [
+    "crossing"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 2600,
+  "vehicles": 25,
+  "gui": false,
+  "video": true,
+  "emergency_brake": false,
+  "output_dir": "runs/assist-crossing-02",
+  "crossings": 3,
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/ppo-check-09/model.zip",
+  "probe": null,
+  "num_episodes": 1,
+  "assist": true,
+  "training": false
+}

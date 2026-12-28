@@ -1,0 +1,386 @@
+{
+  "summary": [
+    {
+      "condition": "delayed-hazard",
+      "arm": "empty",
+      "planned": 30,
+      "driving_results": 24,
+      "terminal_triplets": 24,
+      "passage_triplets": 10,
+      "collisions": 14,
+      "mean_gap_m": 0.7947399467108583,
+      "worst_gap_m": 0.08458151702586747,
+      "mean_passage_s": 16.813333333333333
+    },
+    {
+      "condition": "delayed-hazard",
+      "arm": "persistent",
+      "planned": 30,
+      "driving_results": 24,
+      "terminal_triplets": 24,
+      "passage_triplets": 10,
+      "collisions": 0,
+      "mean_gap_m": 2.450632204962119,
+      "worst_gap_m": 2.0056865549660468,
+      "mean_passage_s": 21.433333333333334
+    },
+    {
+      "condition": "delayed-hazard",
+      "arm": "van-caution",
+      "planned": 30,
+      "driving_results": 24,
+      "terminal_triplets": 24,
+      "passage_triplets": 10,
+      "collisions": 0,
+      "mean_gap_m": 2.487050935125235,
+      "worst_gap_m": 2.1066677262825735,
+      "mean_passage_s": 18.626666666666665
+    },
+    {
+      "condition": "empty-remembered",
+      "arm": "empty",
+      "planned": 30,
+      "driving_results": 24,
+      "terminal_triplets": 24,
+      "passage_triplets": 24,
+      "collisions": 0,
+      "mean_gap_m": null,
+      "worst_gap_m": null,
+      "mean_passage_s": 16.916666666666668
+    },
+    {
+      "condition": "empty-remembered",
+      "arm": "persistent",
+      "planned": 30,
+      "driving_results": 24,
+      "terminal_triplets": 24,
+      "passage_triplets": 24,
+      "collisions": 0,
+      "mean_gap_m": null,
+      "worst_gap_m": null,
+      "mean_passage_s": 22.058333333333334
+    },
+    {
+      "condition": "empty-remembered",
+      "arm": "van-caution",
+      "planned": 30,
+      "driving_results": 24,
+      "terminal_triplets": 24,
+      "passage_triplets": 24,
+      "collisions": 0,
+      "mean_gap_m": null,
+      "worst_gap_m": null,
+      "mean_passage_s": 18.977777777777778
+    },
+    {
+      "condition": "empty-unrecorded",
+      "arm": "empty",
+      "planned": 30,
+      "driving_results": 24,
+      "terminal_triplets": 24,
+      "passage_triplets": 24,
+      "collisions": 0,
+      "mean_gap_m": null,
+      "worst_gap_m": null,
+      "mean_passage_s": 17.994444444444444
+    },
+    {
+      "condition": "empty-unrecorded",
+      "arm": "persistent",
+      "planned": 30,
+      "driving_results": 24,
+      "terminal_triplets": 24,
+      "passage_triplets": 24,
+      "collisions": 0,
+      "mean_gap_m": null,
+      "worst_gap_m": null,
+      "mean_passage_s": 18.0
+    },
+    {
+      "condition": "empty-unrecorded",
+      "arm": "van-caution",
+      "planned": 30,
+      "driving_results": 24,
+      "terminal_triplets": 24,
+      "passage_triplets": 24,
+      "collisions": 0,
+      "mean_gap_m": null,
+      "worst_gap_m": null,
+      "mean_passage_s": 19.644444444444446
+    }
+  ],
+  "paired_differences": [
+    {
+      "condition": "delayed-hazard",
+      "left": "persistent",
+      "right": "empty",
+      "collision_pp": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": -58.333333333333336,
+        "interval": [
+          -66.66666666666667,
+          -41.666666666666664
+        ]
+      },
+      "minimum_gap_m": {
+        "cases": 10,
+        "sites": 8,
+        "estimate": 1.6558922582512605,
+        "interval": [
+          0.9516478441729265,
+          2.3707938896076803
+        ]
+      },
+      "passage_s": {
+        "cases": 10,
+        "sites": 8,
+        "estimate": 4.62,
+        "interval": [
+          4.20952380952381,
+          5.15
+        ]
+      }
+    },
+    {
+      "condition": "delayed-hazard",
+      "left": "van-caution",
+      "right": "empty",
+      "collision_pp": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": -58.333333333333336,
+        "interval": [
+          -66.66666666666667,
+          -41.666666666666664
+        ]
+      },
+      "minimum_gap_m": {
+        "cases": 10,
+        "sites": 8,
+        "estimate": 1.6923109884143763,
+        "interval": [
+          1.026439755387932,
+          2.371987051486318
+        ]
+      },
+      "passage_s": {
+        "cases": 10,
+        "sites": 8,
+        "estimate": 1.813333333333334,
+        "interval": [
+          1.3666666666666665,
+          2.483541666666652
+        ]
+      }
+    },
+    {
+      "condition": "delayed-hazard",
+      "left": "persistent",
+      "right": "van-caution",
+      "collision_pp": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "minimum_gap_m": {
+        "cases": 10,
+        "sites": 8,
+        "estimate": -0.0364187301631159,
+        "interval": [
+          -0.07534963409563705,
+          0.0002103784154914301
+        ]
+      },
+      "passage_s": {
+        "cases": 10,
+        "sites": 8,
+        "estimate": 2.806666666666666,
+        "interval": [
+          2.2533333333333325,
+          3.4499999999999997
+        ]
+      }
+    },
+    {
+      "condition": "empty-remembered",
+      "left": "persistent",
+      "right": "empty",
+      "collision_pp": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "minimum_gap_m": {
+        "cases": 0,
+        "sites": 0,
+        "estimate": null,
+        "interval": null
+      },
+      "passage_s": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 5.141666666666667,
+        "interval": [
+          4.733333333333333,
+          5.508333333333332
+        ]
+      }
+    },
+    {
+      "condition": "empty-remembered",
+      "left": "van-caution",
+      "right": "empty",
+      "collision_pp": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "minimum_gap_m": {
+        "cases": 0,
+        "sites": 0,
+        "estimate": null,
+        "interval": null
+      },
+      "passage_s": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 2.0611111111111104,
+        "interval": [
+          1.463888888888888,
+          2.6861111111111113
+        ]
+      }
+    },
+    {
+      "condition": "empty-remembered",
+      "left": "persistent",
+      "right": "van-caution",
+      "collision_pp": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "minimum_gap_m": {
+        "cases": 0,
+        "sites": 0,
+        "estimate": null,
+        "interval": null
+      },
+      "passage_s": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 3.0805555555555557,
+        "interval": [
+          2.372222222222223,
+          3.8249999999999997
+        ]
+      }
+    },
+    {
+      "condition": "empty-unrecorded",
+      "left": "persistent",
+      "right": "empty",
+      "collision_pp": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "minimum_gap_m": {
+        "cases": 0,
+        "sites": 0,
+        "estimate": null,
+        "interval": null
+      },
+      "passage_s": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 0.005555555555555832,
+        "interval": [
+          0.0,
+          0.016666666666667496
+        ]
+      }
+    },
+    {
+      "condition": "empty-unrecorded",
+      "left": "van-caution",
+      "right": "empty",
+      "collision_pp": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "minimum_gap_m": {
+        "cases": 0,
+        "sites": 0,
+        "estimate": null,
+        "interval": null
+      },
+      "passage_s": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 1.6500000000000001,
+        "interval": [
+          1.0083333333333335,
+          2.2500000000000004
+        ]
+      }
+    },
+    {
+      "condition": "empty-unrecorded",
+      "left": "persistent",
+      "right": "van-caution",
+      "collision_pp": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "minimum_gap_m": {
+        "cases": 0,
+        "sites": 0,
+        "estimate": null,
+        "interval": null
+      },
+      "passage_s": {
+        "cases": 24,
+        "sites": 8,
+        "estimate": -1.6444444444444442,
+        "interval": [
+          -2.2388888888888885,
+          -1.0083333333333333
+        ]
+      }
+    }
+  ],
+  "failures": 74,
+  "startup_retries": []
+}

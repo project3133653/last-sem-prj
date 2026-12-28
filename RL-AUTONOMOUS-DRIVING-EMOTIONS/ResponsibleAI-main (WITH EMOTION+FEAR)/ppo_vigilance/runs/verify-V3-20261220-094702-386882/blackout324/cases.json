@@ -1,0 +1,23 @@
+[
+  {
+    "family": "blackout",
+    "seed": 324,
+    "route": [
+      28,
+      83
+    ],
+    "hazard": true,
+    "level": 1,
+    "ego_mps": 2.0,
+    "lead_index": 14,
+    "lead_mps": 5.0,
+    "brake": 0.85,
+    "site_m": 51.80180760745745,
+    "side": "left",
+    "trigger_m": 7.8,
+    "speed_mps": 4.6,
+    "gap_ticks": 12,
+    "camera_loss": true,
+    "full": false
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "state": "canceled",
+  "started_local": "2026-12-28T09:45:26.317067+05:30",
+  "completed_episodes": 44,
+  "planned_episodes": 121,
+  "overall": {
+    "pass": 44,
+    "collision": 0,
+    "near_miss": 0,
+    "red": 0,
+    "incomplete": 0,
+    "off_route": 0,
+    "unverified": 0,
+    "attempts": 44,
+    "red_violations": 0,
+    "clear_stops": 0,
+    "hazard_passes": 22,
+    "hazard_attempts": 22
+  }
+}

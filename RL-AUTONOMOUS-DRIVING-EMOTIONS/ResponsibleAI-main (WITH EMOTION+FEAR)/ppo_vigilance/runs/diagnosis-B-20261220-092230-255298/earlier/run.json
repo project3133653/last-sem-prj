@@ -1,0 +1,52 @@
+{
+  "variant": "B",
+  "reward_version": "A3",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2110,
+  "seed": 71001,
+  "scenario": "mixed",
+  "schedule": [
+    "lead",
+    "crossing",
+    "dash",
+    "dash"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 2600,
+  "vehicles": 25,
+  "with_traffic": false,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/diagnosis-B-20261220-092230-255298/earlier",
+  "crossings": 1,
+  "vary_crossings": true,
+  "town": "Town02",
+  "roadside": true,
+  "training": false,
+  "assist": false,
+  "checkpoints": {
+    "lead": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/train-B-20261220-004150-855913/braking/model.zip",
+    "crossing": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/train-B-20261220-004150-855913/pedestrians/model.zip",
+    "intact": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/train-B-20261220-004150-855913/runners/model.zip",
+    "blackout": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/train-B-20261220-004150-855913/runners/model.zip"
+  },
+  "variants": [
+    "B"
+  ],
+  "vigilance": true,
+  "location_memory": false,
+  "tau_s": 1.0,
+  "alpha": 0.8
+}

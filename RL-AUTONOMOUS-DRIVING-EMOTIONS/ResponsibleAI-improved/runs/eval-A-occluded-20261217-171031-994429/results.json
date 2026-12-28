@@ -1,0 +1,56 @@
+[
+  {
+    "episode": 1,
+    "scenario": "occluded",
+    "seed": 72000,
+    "steps": 82,
+    "assisted": false,
+    "override_steps": 0,
+    "peak_kmh": 23.69,
+    "red_stops": 0,
+    "pedestrian_stops": 0,
+    "pedestrian_decisions": [],
+    "clean_finish": false,
+    "crossing_sites_m": [
+      45.86
+    ],
+    "crossing_triggers_m": [
+      8.154167762187388
+    ],
+    "walker_speeds_mps": [
+      4.168371698967391
+    ],
+    "crossing_ticks": [
+      null
+    ],
+    "outcome": "collision",
+    "collision_type": "vehicle.mercedes.sprinter",
+    "progress_m": 29.2449039269134,
+    "return_sum": -84.15839923886583,
+    "leads": 0,
+    "pedestrians": 0,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": null,
+    "parked_vehicles": 1,
+    "traffic_actors": 2,
+    "dashes": [
+      {
+        "actor_id": 115,
+        "side": "left",
+        "start_tick": null,
+        "moving_tick": null,
+        "approach_kmh": null,
+        "warning_tick": null,
+        "warning_m": null,
+        "brake_tick": null,
+        "first_stop_tick": null,
+        "passed_tick": null,
+        "peak_walker_mps": 0.0,
+        "min_gap_m": null,
+        "brake_from_start_s": null,
+        "brake_from_warning_s": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "B",
+    "name": "retreat",
+    "family": "retreat",
+    "hazard": true,
+    "seed": 325,
+    "level": 1,
+    "steps": 146,
+    "progress_m": 57.092,
+    "status": "pass",
+    "outcome": "passed_site",
+    "collision": "",
+    "reds": 0,
+    "clear_stop": false,
+    "min_ttc_s": null,
+    "min_gap_m": 1.838835649962391,
+    "trigger": 113,
+    "site_m": 50.85865467629213,
+    "exposed": true,
+    "masked": 0,
+    "reappear": null,
+    "first_detect": 116,
+    "first_brake": null,
+    "peak_v": 1.0,
+    "initial_speed_mps": 0.00292001711204648,
+    "visibility": null
+  }
+]

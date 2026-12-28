@@ -1,0 +1,27 @@
+eval | Town01 105 -> 164 | ['occluded']
+Output /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/persistent-memory-delayed-20261223-123409/record/town01-105
+CARLA 0.9.15 loading Town01
+Verified CARLA map Town01
+Crossing sites (m) [78.7]
+Episode 1, seed 84610, occluded, 2 traffic actors, gap 60.0 m
+town01-105 runner record passed 15.933333333333334 2.582745928419058 None
+eval | Town01 239 -> 245 | ['occluded']
+Output /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/persistent-memory-delayed-20261223-123409/record/town01-239
+CARLA 0.9.15 loading Town01
+Verified CARLA map Town01
+Crossing sites (m) [78.6]
+Episode 1, seed 84611, occluded, 2 traffic actors, gap 60.0 m
+town01-239 runner record passed 42.733333333333334 2.5851509487827764 None
+eval | Town02 11 -> 34 | ['occluded']
+Output /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/persistent-memory-delayed-20261223-123409/record/town02-11
+CARLA 0.9.15 loading Town02
+Verified CARLA map Town02
+Crossing sites (m) [74.3]
+Episode 1, seed 84612, occluded, 2 traffic actors, gap 60.0 m
+town02-11 runner record passed 15.266666666666667 2.5826818873653146 None
+eval | Town03 92 -> 208 | ['occluded']
+Output /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/persistent-memory-delayed-20261223-123409/record/town03-92
+CARLA 0.9.15 loading Town03
+Verified CARLA map Town03
+Crossing sites (m) [79.4]
+Episode 1, seed 84613, occluded, 2 traffic actors, gap 60.0 m

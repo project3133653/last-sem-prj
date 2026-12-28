@@ -1,0 +1,86 @@
+{
+  "variant": "A",
+  "reward": "A3",
+  "seed": 100,
+  "rollout": 512,
+  "vary_crossings": true,
+  "ppo": {
+    "learning_rate": 0.0003,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.05
+  },
+  "training_method": "ppo_only",
+  "assist": false,
+  "emergency_brake": false,
+  "stages": [
+    {
+      "name": "signals",
+      "route": [
+        70,
+        11
+      ],
+      "schedule": [
+        "clear"
+      ],
+      "steps": 20480,
+      "episode_limit": 1100,
+      "crossings": 1
+    },
+    {
+      "name": "braking",
+      "route": [
+        28,
+        83
+      ],
+      "schedule": [
+        "lead",
+        "lead-clear",
+        "lead",
+        "clear"
+      ],
+      "steps": 20480,
+      "episode_limit": 400,
+      "crossings": 1
+    },
+    {
+      "name": "pedestrians",
+      "route": [
+        28,
+        83
+      ],
+      "schedule": [
+        "crossing",
+        "crossing-clear",
+        "crossing",
+        "lead"
+      ],
+      "steps": 20480,
+      "episode_limit": 480,
+      "crossings": 1
+    },
+    {
+      "name": "mixed",
+      "route": [
+        28,
+        83
+      ],
+      "schedule": [
+        "clear",
+        "lead",
+        "crossing",
+        "traffic",
+        "lead-clear",
+        "crossing-clear",
+        "crossing",
+        "lead"
+      ],
+      "steps": 40960,
+      "episode_limit": 2600,
+      "crossings": 3
+    }
+  ],
+  "total_steps": 102400
+}

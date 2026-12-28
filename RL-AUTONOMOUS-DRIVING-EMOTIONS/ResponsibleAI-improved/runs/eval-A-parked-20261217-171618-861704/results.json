@@ -1,0 +1,30 @@
+[
+  {
+    "episode": 1,
+    "scenario": "parked",
+    "seed": 72007,
+    "steps": 240,
+    "assisted": false,
+    "override_steps": 0,
+    "peak_kmh": 23.69,
+    "red_stops": 0,
+    "pedestrian_stops": 0,
+    "pedestrian_decisions": [],
+    "clean_finish": false,
+    "crossing_sites_m": [],
+    "crossing_triggers_m": [],
+    "walker_speeds_mps": [],
+    "crossing_ticks": [],
+    "outcome": "timeout",
+    "collision_type": "",
+    "progress_m": 84.62703034638147,
+    "return_sum": 103.51387540250252,
+    "leads": 0,
+    "pedestrians": 0,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": null,
+    "parked_vehicles": 1,
+    "traffic_actors": 1
+  }
+]

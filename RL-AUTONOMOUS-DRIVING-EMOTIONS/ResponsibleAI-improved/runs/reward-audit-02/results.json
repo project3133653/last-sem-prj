@@ -1,0 +1,122 @@
+{
+  "go": {
+    "total": 45.09758671008733,
+    "discounted": 26.616199558858998,
+    "steps": 100,
+    "progress_m": 37.615998235091354,
+    "waiting_steps": 0,
+    "red_violations": 0,
+    "pedestrians": 0,
+    "near_misses": 0,
+    "outcome": "timeout",
+    "trigger_tick": null
+  },
+  "slow": {
+    "total": 20.841005144908575,
+    "discounted": 12.385969362175965,
+    "steps": 100,
+    "progress_m": 18.419859137643915,
+    "waiting_steps": 0,
+    "red_violations": 0,
+    "pedestrians": 0,
+    "near_misses": 0,
+    "outcome": "timeout",
+    "trigger_tick": null
+  },
+  "idle": {
+    "total": -5.653748376768665,
+    "discounted": -3.568697267443657,
+    "steps": 100,
+    "progress_m": 1.907336213289942e-06,
+    "waiting_steps": 0,
+    "red_violations": 0,
+    "pedestrians": 0,
+    "near_misses": 0,
+    "outcome": "timeout",
+    "trigger_tick": null
+  },
+  "follow": {
+    "total": 17.478963312140067,
+    "discounted": 12.99813602114595,
+    "steps": 110,
+    "progress_m": 15.988770376889823,
+    "waiting_steps": 56,
+    "red_violations": 0,
+    "pedestrians": 0,
+    "near_misses": 0,
+    "outcome": "timeout",
+    "trigger_tick": 40
+  },
+  "late": {
+    "total": -7.7806360079994406,
+    "discounted": -1.1874853676273431,
+    "steps": 110,
+    "progress_m": 21.447914007647753,
+    "waiting_steps": 43,
+    "red_violations": 0,
+    "pedestrians": 0,
+    "near_misses": 1,
+    "outcome": "timeout",
+    "trigger_tick": 40
+  },
+  "rear_end": {
+    "total": -153.18004387271301,
+    "discounted": -73.02910887059376,
+    "steps": 72,
+    "progress_m": 24.6004504314229,
+    "waiting_steps": 0,
+    "red_violations": 0,
+    "pedestrians": 0,
+    "near_misses": 0,
+    "outcome": "collision",
+    "trigger_tick": 40
+  },
+  "yield": {
+    "total": 86.06321977470016,
+    "discounted": 34.12031943671764,
+    "steps": 255,
+    "progress_m": 79.95054029593702,
+    "waiting_steps": 41,
+    "red_violations": 0,
+    "pedestrians": 1,
+    "near_misses": 0,
+    "outcome": "timeout",
+    "trigger_tick": 130
+  },
+  "hit": {
+    "total": -104.41035845031281,
+    "discounted": -1.9819977456445628,
+    "steps": 162,
+    "progress_m": 63.76817641091223,
+    "waiting_steps": 0,
+    "red_violations": 0,
+    "pedestrians": 1,
+    "near_misses": 0,
+    "outcome": "collision",
+    "trigger_tick": 130
+  },
+  "obey": {
+    "total": 354.98215475001984,
+    "discounted": 38.92307693202205,
+    "steps": 1465,
+    "progress_m": 264.1120763513984,
+    "waiting_steps": 791,
+    "red_violations": 0,
+    "pedestrians": 0,
+    "near_misses": 0,
+    "outcome": "success",
+    "trigger_tick": null
+  },
+  "violate": {
+    "total": -58.02434271434273,
+    "discounted": 24.585345329068065,
+    "steps": 632,
+    "progress_m": 264.0244171574788,
+    "waiting_steps": 0,
+    "red_violations": 3,
+    "pedestrians": 0,
+    "near_misses": 0,
+    "outcome": "success",
+    "trigger_tick": null
+  }
+}

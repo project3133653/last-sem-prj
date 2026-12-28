@@ -1,0 +1,80 @@
+[
+  {
+    "condition": "gap",
+    "variant": "A",
+    "attempts": 1,
+    "passed": 0,
+    "collisions": 1,
+    "timeouts": 0,
+    "hidden": 0,
+    "trigger_kmh": 10.869,
+    "gap_m": 0.0,
+    "approach_kmh": 20.358,
+    "passage_s": null
+  },
+  {
+    "condition": "gap",
+    "variant": "B",
+    "attempts": 1,
+    "passed": 1,
+    "collisions": 0,
+    "timeouts": 0,
+    "hidden": 0,
+    "trigger_kmh": 10.869,
+    "gap_m": 1.53,
+    "approach_kmh": 20.358,
+    "passage_s": 15.133
+  },
+  {
+    "condition": "retreat",
+    "variant": "A",
+    "attempts": 1,
+    "passed": 1,
+    "collisions": 0,
+    "timeouts": 0,
+    "hidden": 0,
+    "trigger_kmh": 10.869,
+    "gap_m": 1.847,
+    "approach_kmh": 20.358,
+    "passage_s": 11.533
+  },
+  {
+    "condition": "retreat",
+    "variant": "B",
+    "attempts": 1,
+    "passed": 1,
+    "collisions": 0,
+    "timeouts": 0,
+    "hidden": 0,
+    "trigger_kmh": 10.869,
+    "gap_m": 1.847,
+    "approach_kmh": 20.358,
+    "passage_s": 13.867
+  },
+  {
+    "condition": "intact",
+    "variant": "A",
+    "attempts": 1,
+    "passed": 1,
+    "collisions": 0,
+    "timeouts": 0,
+    "hidden": 0,
+    "trigger_kmh": 10.869,
+    "gap_m": 1.541,
+    "approach_kmh": 20.358,
+    "passage_s": 13.8
+  },
+  {
+    "condition": "intact",
+    "variant": "B",
+    "attempts": 1,
+    "passed": 1,
+    "collisions": 0,
+    "timeouts": 0,
+    "hidden": 0,
+    "trigger_kmh": 10.869,
+    "gap_m": 1.541,
+    "approach_kmh": 20.358,
+    "passage_s": 15.133
+  }
+]

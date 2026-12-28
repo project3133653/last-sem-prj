@@ -1,0 +1,10 @@
+{
+  "town": "Town02",
+  "route": [
+    34,
+    39
+  ],
+  "checkpoint_sha256": "67d52e4d8b5e223e2e311cd80e6934582124330fc9c5369b483f8b52cb326c8f",
+  "dynamic_speed": true,
+  "video": false
+}

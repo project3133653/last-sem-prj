@@ -1,0 +1,34 @@
+[
+  {
+    "episode": 1,
+    "scenario": "traffic",
+    "seed": 100,
+    "steps": 64,
+    "outcome": "timeout",
+    "collision_type": "",
+    "progress_m": 21.5977967355042,
+    "return_sum": 1.7748842344934637,
+    "leads": 0,
+    "pedestrians": 0,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": null,
+    "traffic_actors": 25
+  },
+  {
+    "episode": 2,
+    "scenario": "traffic",
+    "seed": 101,
+    "steps": 64,
+    "outcome": "timeout",
+    "collision_type": "",
+    "progress_m": 21.61519175028013,
+    "return_sum": -7.927238693621749,
+    "leads": 1,
+    "pedestrians": 0,
+    "lead_near_misses": 1,
+    "red_light_violations": 0,
+    "trigger_tick": null,
+    "traffic_actors": 25
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "variant": "A",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2010,
+  "seed": 100,
+  "scenario": "traffic",
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 100,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/eval-check-01",
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/ppo-check-01/model.zip",
+  "probe": null,
+  "num_episodes": 1,
+  "training": false
+}

@@ -1,0 +1,60 @@
+{
+  "port": 2930,
+  "seed": 85111,
+  "scenario": "parked",
+  "schedule": [
+    "parked"
+  ],
+  "route": [
+    11,
+    34
+  ],
+  "max_steps": 4500,
+  "vehicles": 25,
+  "with_traffic": false,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/van-caution-30-20261223-131557/drives/02-a-85111/unrecorded/attempt-1",
+  "crossings": 1,
+  "vary_crossings": false,
+  "town": "Town02",
+  "roadside": true,
+  "training": false,
+  "assist": false,
+  "plan_sha256": "03334250c2fe853e1754cc5b706b675bbd6da16f85aaa0798141fc80472c5168",
+  "confirm_ticks": 9,
+  "van_caution_camera": true,
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip",
+  "history_columns": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/memory-pilot-20261217-231053-784148/history_columns.npy",
+  "training_method": "ppo_bc + saved history columns",
+  "study_phase": "unrecorded",
+  "study_case": {
+    "id": "02-a-85111",
+    "site_block": "02-a",
+    "seed": 85111,
+    "town": "Town02",
+    "confirm_ticks": 9,
+    "trigger_m": 8.0,
+    "speed_mps": 5.3,
+    "remembered": {
+      "route": [
+        28,
+        83
+      ],
+      "site_m": 45.859
+    },
+    "unrecorded": {
+      "route": [
+        11,
+        34
+      ],
+      "site_m": 48.258
+    },
+    "arms": [
+      "persistent",
+      "empty",
+      "van-caution"
+    ]
+  }
+}

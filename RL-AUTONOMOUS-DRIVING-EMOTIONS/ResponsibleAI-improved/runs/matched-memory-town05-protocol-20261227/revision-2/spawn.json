@@ -1,0 +1,114 @@
+[
+  {
+    "site": "R1",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 110,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "U1",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 121,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "R2",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 132,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "U2",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 143,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "R3",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 154,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "U3",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 165,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "R4",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 176,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "U4",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 187,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "R5",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 198,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "U5",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 209,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "R6",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 220,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "U6",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 231,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "R7",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 242,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "U7",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 253,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "R8",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 264,
+    "town": "Carla/Maps/Town05"
+  },
+  {
+    "site": "U8",
+    "walker_alive": true,
+    "van_alive": true,
+    "frame": 275,
+    "town": "Carla/Maps/Town05"
+  }
+]

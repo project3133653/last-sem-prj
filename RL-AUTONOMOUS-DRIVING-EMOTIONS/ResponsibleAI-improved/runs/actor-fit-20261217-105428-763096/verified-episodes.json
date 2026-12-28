@@ -1,0 +1,404 @@
+[
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 200,
+    "scenario": "clear",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 9,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 201,
+    "scenario": "lead",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 18,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 202,
+    "scenario": "crossing",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 14,
+    "pedestrian_decisions": [
+      {
+        "actor_id": 120,
+        "first_tick": 137,
+        "switches": 0,
+        "stopped_ticks": 43,
+        "first_stop_m": 11.08,
+        "resume_tick": 191,
+        "last_tick": 185
+      },
+      {
+        "actor_id": 121,
+        "first_tick": 535,
+        "switches": 0,
+        "stopped_ticks": 43,
+        "first_stop_m": 11.25,
+        "resume_tick": 589,
+        "last_tick": 583
+      },
+      {
+        "actor_id": 122,
+        "first_tick": 810,
+        "switches": 0,
+        "stopped_ticks": 43,
+        "first_stop_m": 11.09,
+        "resume_tick": 864,
+        "last_tick": 858
+      }
+    ]
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42000,
+    "scenario": "clear",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 9,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42001,
+    "scenario": "lead",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 18,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42002,
+    "scenario": "crossing",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 14,
+    "pedestrian_decisions": [
+      {
+        "actor_id": 120,
+        "first_tick": 137,
+        "switches": 0,
+        "stopped_ticks": 43,
+        "first_stop_m": 11.08,
+        "resume_tick": 191,
+        "last_tick": 185
+      },
+      {
+        "actor_id": 121,
+        "first_tick": 535,
+        "switches": 0,
+        "stopped_ticks": 43,
+        "first_stop_m": 11.25,
+        "resume_tick": 589,
+        "last_tick": 583
+      },
+      {
+        "actor_id": 122,
+        "first_tick": 810,
+        "switches": 0,
+        "stopped_ticks": 43,
+        "first_stop_m": 11.09,
+        "resume_tick": 864,
+        "last_tick": 858
+      }
+    ]
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42003,
+    "scenario": "traffic",
+    "outcome": "success",
+    "steps": 1540,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 60,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42004,
+    "scenario": "lead-clear",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 12,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42005,
+    "scenario": "crossing-clear",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 9,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42006,
+    "scenario": "clear",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 9,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42007,
+    "scenario": "lead",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 18,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42008,
+    "scenario": "crossing",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 14,
+    "pedestrian_decisions": [
+      {
+        "actor_id": 168,
+        "first_tick": 137,
+        "switches": 0,
+        "stopped_ticks": 43,
+        "first_stop_m": 11.08,
+        "resume_tick": 191,
+        "last_tick": 185
+      },
+      {
+        "actor_id": 169,
+        "first_tick": 535,
+        "switches": 0,
+        "stopped_ticks": 43,
+        "first_stop_m": 11.25,
+        "resume_tick": 589,
+        "last_tick": 583
+      },
+      {
+        "actor_id": 170,
+        "first_tick": 810,
+        "switches": 0,
+        "stopped_ticks": 43,
+        "first_stop_m": 11.09,
+        "resume_tick": 864,
+        "last_tick": 858
+      }
+    ]
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42009,
+    "scenario": "traffic",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 14,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42010,
+    "scenario": "lead-clear",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 12,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      28,
+      83
+    ],
+    "seed": 42011,
+    "scenario": "crossing-clear",
+    "outcome": "success",
+    "steps": 1458,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 9,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      0,
+      72
+    ],
+    "seed": 61000,
+    "scenario": "crossing",
+    "outcome": "success",
+    "steps": 1238,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 17,
+    "pedestrian_decisions": [
+      {
+        "actor_id": 113,
+        "first_tick": 511,
+        "switches": 0,
+        "stopped_ticks": 44,
+        "first_stop_m": 13.49,
+        "resume_tick": 566,
+        "last_tick": 560
+      },
+      {
+        "actor_id": 114,
+        "first_tick": 746,
+        "switches": 0,
+        "stopped_ticks": 38,
+        "first_stop_m": 11.42,
+        "resume_tick": 795,
+        "last_tick": 789
+      }
+    ]
+  },
+  {
+    "route": [
+      0,
+      72
+    ],
+    "seed": 61001,
+    "scenario": "lead",
+    "outcome": "success",
+    "steps": 1238,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 14,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      0,
+      72
+    ],
+    "seed": 61002,
+    "scenario": "clear",
+    "outcome": "success",
+    "steps": 1237,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 9,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      0,
+      72
+    ],
+    "seed": 61003,
+    "scenario": "traffic",
+    "outcome": "success",
+    "steps": 1237,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 12,
+    "pedestrian_decisions": []
+  },
+  {
+    "route": [
+      0,
+      72
+    ],
+    "seed": 61004,
+    "scenario": "crossing",
+    "outcome": "success",
+    "steps": 1238,
+    "violations": 0,
+    "near_misses": 0,
+    "switches": 15,
+    "pedestrian_decisions": [
+      {
+        "actor_id": 153,
+        "first_tick": 517,
+        "switches": 0,
+        "stopped_ticks": 39,
+        "first_stop_m": 10.54,
+        "resume_tick": 567,
+        "last_tick": 561
+      },
+      {
+        "actor_id": 154,
+        "first_tick": 727,
+        "switches": 0,
+        "stopped_ticks": 38,
+        "first_stop_m": 13.56,
+        "resume_tick": 776,
+        "last_tick": 770
+      }
+    ]
+  }
+]

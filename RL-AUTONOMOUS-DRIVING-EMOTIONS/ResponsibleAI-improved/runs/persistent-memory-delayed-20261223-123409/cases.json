@@ -1,0 +1,19 @@
+{
+  "max_steps": 900,
+  "fps": 15,
+  "record_confirm_ticks": 1,
+  "record_trigger_m": 12.0,
+  "record_speed_mps": 4.1,
+  "side": "right",
+  "replay_conditions": ["occluded-runner", "parked-van-without-pedestrian"],
+  "replay_order": "Hazard then parked control. Empty store first for even seeds and stored memory first for odd seeds.",
+  "unavailable_policy": "If a recording produces no stored risk on the route, retain the empty-memory runs and mark the stored-memory runs as unavailable.",
+  "passage_definition": "Time from reset until progress exceeds the crossing position by 5 m.",
+  "gap_definition": "Minimum estimated planar body gap after the pedestrian begins moving. No gap for parked-van controls.",
+  "cases": [
+    {"id": "town01-105", "town": "Town01", "route": [105, 164], "site_m": 78.7, "seed": 84610, "confirm_ticks": 6, "trigger_m": 8.4, "speed_mps": 4.1},
+    {"id": "town01-239", "town": "Town01", "route": [239, 245], "site_m": 78.6, "seed": 84611, "confirm_ticks": 9, "trigger_m": 7.6, "speed_mps": 4.8},
+    {"id": "town02-11", "town": "Town02", "route": [11, 34], "site_m": 74.3, "seed": 84612, "confirm_ticks": 9, "trigger_m": 8.0, "speed_mps": 5.3},
+    {"id": "town03-92", "town": "Town03", "route": [92, 208], "site_m": 79.4, "seed": 84613, "confirm_ticks": 6, "trigger_m": 8.4, "speed_mps": 4.1}
+  ]
+}

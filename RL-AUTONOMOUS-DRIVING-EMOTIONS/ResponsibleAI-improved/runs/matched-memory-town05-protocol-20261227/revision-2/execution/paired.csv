@@ -1,0 +1,49 @@
+site,road,visit,trigger_tick,off_run,on_run,off_outcome,on_outcome,off_conflict,on_conflict,off_collision,on_collision,added_collision,added_timeout,off_invalid,on_invalid,motion,motion_first_mismatch_tick,motion_max_position_delta_m,motion_common_ticks,motion_last_shared_tick,motion_off_onset_tick,motion_on_onset_tick,motion_verified_complete,decision_ticks_off,decision_ticks_on,decision_mismatch_ticks,first_decision_mismatch,parity,delta_brake_onset_s,brake_onset_s_availability,delta_brake_upstream_m,delta_brake_speed_mps,delta_min_gap_m,min_gap_m_availability,delta_passage_s,delta_first_visible_tick,delta_first_detection_tick,invalid_reason
+R1,9,exposure,139,1,2,timeout,timeout,possible conflict,possible conflict,False,False,False,False,,,matched,,0.0,4501,4500,140,140,True,4500,4500,0,,matched,0.0,paired,0.0,0.0,0.0,paired,,0,0,
+R1,9,hazard,139,4,3,timeout,passed_site,possible conflict,no conflict,False,False,False,False,,,matched,,0.0,271,270,140,140,True,,,,,,-3.466666666666667,paired,22.033349218032463,-0.011449813842773438,2.4360244567047644,paired,,11,11,
+R1,9,hazard,183,5,6,passed_site,passed_site,passed before trigger,no conflict,False,False,False,False,,,matched,,0.0,215,214,184,184,True,,,,,,-3.466666666666667,paired,22.033349218032463,-0.011449813842773438,0.3382096032927251,paired,7.333333333333332,48,,
+R1,9,empty,,7,8,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,,,,,,,on only,,,,neither,5.266666666666666,,,
+U1,19,hazard,139,10,9,passed_site,passed_site,no conflict,no conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,150,150,0,,matched,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,
+U1,19,empty,,11,12,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,149,149,0,,matched,,neither,,,,neither,0.0,,,
+R2,19,exposure,139,13,14,collision,collision,possible conflict,possible conflict,True,True,False,False,,,incomplete,,0.0,154,153,140,140,False,153,153,0,,matched,0.0,paired,0.0,0.0,0.0,paired,,0,,incomplete; invalid exposure memory
+R2,19,empty,,16,15,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,,,,,,,neither,,,,neither,0.0,,,invalid exposure memory
+R2,19,hazard,183,17,18,passed_site,passed_site,passed before trigger,passed before trigger,False,False,False,False,,,matched,,0.0,215,214,184,184,True,,,,,,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,invalid exposure memory
+R2,19,hazard,139,20,19,passed_site,passed_site,no conflict,no conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,,,,,,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,invalid exposure memory
+U2,20,empty,,22,21,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,153,153,0,,matched,,neither,,,,neither,0.0,,,
+U2,20,hazard,139,23,24,passed_site,passed_site,no conflict,no conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,153,153,0,,matched,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,
+R3,24,exposure,139,25,26,passed_site,passed_site,unclassifiable,unclassifiable,False,False,False,False,,,matched,,0.0,171,170,140,140,True,139,139,0,,matched,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,unclassifiable conflict; invalid exposure memory
+R3,24,hazard,139,28,27,passed_site,passed_site,passed before trigger,passed before trigger,False,False,False,False,,,matched,,0.0,171,170,140,140,True,,,,,,,neither,,,0.0,paired,0.0,0,,invalid exposure memory
+R3,24,hazard,183,29,30,passed_site,passed_site,passed before trigger,passed before trigger,False,False,False,False,,,matched,,0.0,215,214,184,184,True,,,,,,,neither,,,0.0,paired,0.0,0,,invalid exposure memory
+R3,24,empty,,31,32,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,,,,,,,neither,,,,neither,0.0,,,invalid exposure memory
+U3,30,hazard,139,34,33,collision,collision,possible conflict,possible conflict,True,True,False,False,,,incomplete,,0.0,154,153,140,140,False,153,153,0,,matched,,neither,,,0.0,paired,,0,,incomplete
+U3,30,empty,,35,36,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,164,164,0,,matched,,neither,,,,neither,0.0,,,
+R4,34,exposure,139,37,38,collision,collision,possible conflict,possible conflict,True,True,False,False,,,incomplete,,0.0,154,153,140,140,False,153,153,0,,matched,0.0,paired,0.0,0.0,0.0,paired,,0,,incomplete; invalid exposure memory
+R4,34,empty,,40,39,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,,,,,,,neither,,,,neither,0.0,,,invalid exposure memory
+R4,34,hazard,183,41,42,passed_site,passed_site,passed before trigger,passed before trigger,False,False,False,False,,,matched,,0.0,215,214,184,184,True,,,,,,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,invalid exposure memory
+R4,34,hazard,139,44,43,passed_site,passed_site,no conflict,no conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,,,,,,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,invalid exposure memory
+U4,34,empty,,46,45,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,162,162,0,,matched,,neither,,,,neither,0.0,,,
+U4,34,hazard,139,47,48,collision,collision,possible conflict,possible conflict,True,True,False,False,,,incomplete,,0.0,154,153,140,140,False,153,153,0,,matched,0.0,paired,0.0,0.0,0.0,paired,,0,,incomplete
+R5,37,exposure,139,49,50,collision,collision,possible conflict,possible conflict,True,True,False,False,,,incomplete,,0.0,154,153,140,140,False,153,153,0,,matched,0.0,paired,0.0,0.0,0.0,paired,,0,,incomplete; invalid exposure memory
+R5,37,hazard,139,52,51,passed_site,passed_site,possible conflict,possible conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,,,,,,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,invalid exposure memory
+R5,37,hazard,183,53,54,passed_site,passed_site,passed before trigger,passed before trigger,False,False,False,False,,,matched,,0.0,215,214,184,184,True,,,,,,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,invalid exposure memory
+R5,37,empty,,55,56,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,,,,,,,neither,,,,neither,0.0,,,invalid exposure memory
+U5,37,hazard,139,58,57,passed_site,passed_site,possible conflict,possible conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,158,158,0,,matched,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,
+U5,37,empty,,59,60,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,158,158,0,,matched,,neither,,,,neither,0.0,,,
+R6,37,exposure,139,61,62,timeout,timeout,possible conflict,possible conflict,False,False,False,False,,,matched,,0.0,4501,4500,140,140,True,4500,4500,0,,matched,0.0,paired,0.0,0.0,0.0,paired,,0,0,
+R6,37,empty,,64,63,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,,,,,,,on only,,,,neither,5.599999999999998,,,
+R6,37,hazard,183,65,66,passed_site,passed_site,passed before trigger,no conflict,False,False,False,False,,,matched,,0.0,215,214,184,184,True,,,,,,-3.7333333333333325,paired,23.67552812706189,-0.0008234977722167969,0.3934056668557986,paired,7.866666666666667,51,,
+R6,37,hazard,139,68,67,collision,passed_site,possible conflict,no conflict,True,False,False,False,,,mismatch,153,0.15240697151448804,154,153,140,140,False,,,,,,-3.7333333333333325,paired,23.67552812706189,-0.0008234977722167969,2.5727956875116504,paired,,15,,mismatch
+U6,37,empty,,70,69,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,153,153,0,,matched,,neither,,,,neither,0.0,,,
+U6,37,hazard,139,71,72,passed_site,passed_site,no conflict,no conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,153,153,0,,matched,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,
+R7,37,exposure,139,73,74,timeout,timeout,possible conflict,possible conflict,False,False,False,False,,,matched,,0.0,4501,4500,140,140,True,4500,4500,0,,matched,0.0,paired,0.0,0.0,0.0,paired,,0,0,
+R7,37,hazard,139,76,75,collision,passed_site,possible conflict,no conflict,True,False,False,False,,,mismatch,153,0.1499905230297057,154,153,140,140,False,,,,,,-3.0666666666666664,paired,19.491287896431942,-0.0037636756896972656,2.5779369158298704,paired,,0,,mismatch
+R7,37,hazard,183,77,78,passed_site,timeout,passed before trigger,possible conflict,False,False,False,True,,,matched,,0.0,215,214,184,184,True,,,,,,-3.0666666666666664,paired,19.491287896431942,-0.0037636756896972656,-1.0275508135593352,paired,,0,,
+R7,37,empty,,79,80,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,,,,,,,on only,,,,neither,4.866666666666667,,,
+U7,37,hazard,139,82,81,passed_site,passed_site,no conflict,no conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,152,152,0,,matched,,neither,,,0.0,paired,0.0,0,,
+U7,37,empty,,83,84,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,152,152,0,,matched,,neither,,,,neither,0.0,,,
+R8,37,exposure,139,85,86,passed_site,passed_site,no conflict,no conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,156,156,0,,matched,0.0,paired,0.0,0.0,0.0,paired,0.0,0,,invalid exposure memory
+R8,37,empty,,88,87,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,,,,,,,neither,,,,neither,0.0,,,invalid exposure memory
+R8,37,hazard,183,89,90,passed_site,passed_site,passed before trigger,passed before trigger,False,False,False,False,,,matched,,0.0,215,214,184,184,True,,,,,,,neither,,,0.0,paired,0.0,0,,invalid exposure memory
+R8,37,hazard,139,92,91,passed_site,passed_site,no conflict,no conflict,False,False,False,False,,,matched,,0.0,171,170,140,140,True,,,,,,,neither,,,0.0,paired,0.0,0,,invalid exposure memory
+U8,38,empty,,94,93,passed_site,passed_site,empty,empty,False,False,False,False,,,empty,,,,,,,,162,162,0,,matched,,neither,,,,neither,0.0,,,
+U8,38,hazard,139,95,96,collision,collision,possible conflict,possible conflict,True,True,False,False,,,incomplete,,0.0,154,153,140,140,False,153,153,0,,matched,0.0,paired,0.0,0.0,0.0,paired,,0,,incomplete

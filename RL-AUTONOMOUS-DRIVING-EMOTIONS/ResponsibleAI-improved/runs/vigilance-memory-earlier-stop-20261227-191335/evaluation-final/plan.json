@@ -1,0 +1,94 @@
+{
+  "extra_stop_distance_m": 1.5,
+  "default_extra_stop_distance_m": 0.0,
+  "model_sha256": "67d52e4d8b5e223e2e311cd80e6934582124330fc9c5369b483f8b52cb326c8f",
+  "baseline_sha256": "6eaec1a62c05085bc68c41b9a02fabf7f1f3c4c92089f4127f1f6d5d95c2f7a3",
+  "columns_sha256": "f0cec5ac31a900b44bcbb7cb1f296158bbedcba0bc46eb28bc10618501e9ed99",
+  "video": false,
+  "cases": [
+    {
+      "family": "dropout",
+      "seed": 85210,
+      "route": [
+        37,
+        24
+      ],
+      "hazard": true,
+      "level": 1,
+      "ego_mps": 0.0,
+      "lead_index": 14,
+      "lead_mps": 5.0,
+      "brake": 1.0,
+      "site_m": 76.162,
+      "side": "right",
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "gap_ticks": 15,
+      "camera_loss": false,
+      "full": false
+    },
+    {
+      "family": "dropout",
+      "seed": 85211,
+      "route": [
+        28,
+        83
+      ],
+      "hazard": true,
+      "level": 1,
+      "ego_mps": 0.0,
+      "lead_index": 14,
+      "lead_mps": 5.0,
+      "brake": 1.0,
+      "site_m": 52.859,
+      "side": "right",
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "gap_ticks": 15,
+      "camera_loss": false,
+      "full": false
+    },
+    {
+      "family": "dropout",
+      "seed": 85212,
+      "route": [
+        11,
+        34
+      ],
+      "hazard": true,
+      "level": 1,
+      "ego_mps": 0.0,
+      "lead_index": 14,
+      "lead_mps": 5.0,
+      "brake": 1.0,
+      "site_m": 74.258,
+      "side": "right",
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "gap_ticks": 15,
+      "camera_loss": false,
+      "full": false
+    },
+    {
+      "family": "blackout",
+      "seed": 620200,
+      "route": [
+        34,
+        39
+      ],
+      "hazard": true,
+      "level": 1,
+      "ego_mps": 2.0,
+      "lead_index": 14,
+      "lead_mps": 6.5,
+      "brake": 0.85,
+      "site_m": 57.66297647351276,
+      "side": "right",
+      "trigger_m": 7.8,
+      "speed_mps": 4.6,
+      "gap_ticks": 500,
+      "camera_loss": true,
+      "full": false
+    }
+  ]
+}

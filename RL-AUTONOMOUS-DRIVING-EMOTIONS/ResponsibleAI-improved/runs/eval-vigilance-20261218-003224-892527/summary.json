@@ -1,0 +1,134 @@
+[
+  {
+    "kind": "gap",
+    "arm": "baseline",
+    "n": 4,
+    "passed": 2,
+    "collisions": 2,
+    "exposed": 4,
+    "gap_m": 0.0,
+    "pass_s": 12.167,
+    "stopped_s": 0.0
+  },
+  {
+    "kind": "gap",
+    "arm": "control",
+    "n": 4,
+    "passed": 3,
+    "collisions": 1,
+    "exposed": 4,
+    "gap_m": 0.126,
+    "pass_s": 12.733,
+    "stopped_s": 0.0
+  },
+  {
+    "kind": "gap",
+    "arm": "shaped",
+    "n": 4,
+    "passed": 4,
+    "collisions": 0,
+    "exposed": 4,
+    "gap_m": 0.614,
+    "pass_s": 13.367,
+    "stopped_s": 0.2
+  },
+  {
+    "kind": "blackout",
+    "arm": "baseline",
+    "n": 4,
+    "passed": 2,
+    "collisions": 2,
+    "exposed": 4,
+    "gap_m": 0.0,
+    "pass_s": 12.133,
+    "stopped_s": 0.0
+  },
+  {
+    "kind": "blackout",
+    "arm": "control",
+    "n": 4,
+    "passed": 3,
+    "collisions": 1,
+    "exposed": 4,
+    "gap_m": 0.092,
+    "pass_s": 12.667,
+    "stopped_s": 0.0
+  },
+  {
+    "kind": "blackout",
+    "arm": "shaped",
+    "n": 4,
+    "passed": 4,
+    "collisions": 0,
+    "exposed": 4,
+    "gap_m": 0.614,
+    "pass_s": 13.367,
+    "stopped_s": 0.2
+  },
+  {
+    "kind": "retreat",
+    "arm": "baseline",
+    "n": 4,
+    "passed": 4,
+    "collisions": 0,
+    "exposed": 4,
+    "gap_m": 1.834,
+    "pass_s": 12.5,
+    "stopped_s": 0.0
+  },
+  {
+    "kind": "retreat",
+    "arm": "control",
+    "n": 4,
+    "passed": 4,
+    "collisions": 0,
+    "exposed": 4,
+    "gap_m": 1.834,
+    "pass_s": 12.967,
+    "stopped_s": 0.0
+  },
+  {
+    "kind": "retreat",
+    "arm": "shaped",
+    "n": 4,
+    "passed": 4,
+    "collisions": 0,
+    "exposed": 4,
+    "gap_m": 1.834,
+    "pass_s": 13.5,
+    "stopped_s": 0.1
+  },
+  {
+    "kind": "intact",
+    "arm": "baseline",
+    "n": 4,
+    "passed": 4,
+    "collisions": 0,
+    "exposed": 0,
+    "gap_m": 1.502,
+    "pass_s": 14.633,
+    "stopped_s": 1.1
+  },
+  {
+    "kind": "intact",
+    "arm": "control",
+    "n": 4,
+    "passed": 4,
+    "collisions": 0,
+    "exposed": 0,
+    "gap_m": 1.502,
+    "pass_s": 14.633,
+    "stopped_s": 1.1
+  },
+  {
+    "kind": "intact",
+    "arm": "shaped",
+    "n": 4,
+    "passed": 4,
+    "collisions": 0,
+    "exposed": 0,
+    "gap_m": 1.502,
+    "pass_s": 14.633,
+    "stopped_s": 1.1
+  }
+]

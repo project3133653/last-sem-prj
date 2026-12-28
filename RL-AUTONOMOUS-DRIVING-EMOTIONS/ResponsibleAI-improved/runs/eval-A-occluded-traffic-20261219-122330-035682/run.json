@@ -1,0 +1,44 @@
+{
+  "variant": "A",
+  "reward_version": "A3",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2010,
+  "seed": 72007,
+  "scenario": "occluded",
+  "schedule": [
+    "occluded"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 2600,
+  "vehicles": 25,
+  "with_traffic": true,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/eval-A-occluded-traffic-20261219-122330-035682",
+  "crossings": 3,
+  "vary_crossings": false,
+  "town": "Town02",
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip",
+  "probe": null,
+  "num_episodes": 1,
+  "assist": false,
+  "original_braking": true,
+  "roadside": true,
+  "training": false,
+  "training_method": "ppo_bc",
+  "training_reward": "A2",
+  "training_steps": 102400,
+  "blind_pair": "wait"
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "variant": "B",
+    "name": "gap",
+    "family": "gap",
+    "hazard": true,
+    "seed": 400200,
+    "level": 0,
+    "steps": 242,
+    "progress_m": 47.079,
+    "status": "pass",
+    "outcome": "passed_site",
+    "collision": "",
+    "reds": 0,
+    "clear_stop": false,
+    "min_ttc_s": null,
+    "min_gap_m": 2.3809581623010305,
+    "trigger": 163,
+    "site_m": 40.99727797954916,
+    "exposed": true,
+    "reversed": false,
+    "masked": 8,
+    "reappear": 177,
+    "first_detect": 167,
+    "first_brake": null,
+    "peak_v": 1.0,
+    "initial_speed_mps": 0.002919950522482395,
+    "initial_lead_mps": null,
+    "visibility": null
+  }
+]

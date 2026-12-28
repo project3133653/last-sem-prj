@@ -1,0 +1,40 @@
+{
+  "variant": "A",
+  "reward_version": "A3",
+  "map": "Town03",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2020,
+  "seed": 202,
+  "scenario": "mixed",
+  "schedule": [
+    "crossing",
+    "lead",
+    "traffic",
+    "clear"
+  ],
+  "route": [
+    63,
+    154
+  ],
+  "max_steps": 2600,
+  "vehicles": 25,
+  "gui": true,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/eval-A-mixed-20261217-111526-403209",
+  "crossings": 3,
+  "vary_crossings": false,
+  "town": "Town03",
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-105428-763096/model.zip",
+  "probe": null,
+  "num_episodes": 4,
+  "assist": false,
+  "training": false
+}

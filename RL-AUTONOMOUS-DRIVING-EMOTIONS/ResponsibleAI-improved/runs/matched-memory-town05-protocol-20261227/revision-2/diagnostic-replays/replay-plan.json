@@ -1,0 +1,83 @@
+{
+  "original_runs": [
+    {
+      "run": "13",
+      "site": "R2",
+      "town": "Town05",
+      "road": "19",
+      "lane": "-1",
+      "station_m": "194",
+      "start_station_m": "140",
+      "seed": "927103",
+      "visit": "exposure",
+      "store": "off",
+      "trigger_tick": "139",
+      "confirm_frames": "1",
+      "nominal_profile": "fast",
+      "nominal_upstream_m": "5.72"
+    },
+    {
+      "run": "33",
+      "site": "U3",
+      "town": "Town05",
+      "road": "30",
+      "lane": "-2",
+      "station_m": "94",
+      "start_station_m": "40",
+      "seed": "927106",
+      "visit": "hazard",
+      "store": "on",
+      "trigger_tick": "139",
+      "confirm_frames": "6",
+      "nominal_profile": "fast",
+      "nominal_upstream_m": "5.72"
+    },
+    {
+      "run": "77",
+      "site": "R7",
+      "town": "Town05",
+      "road": "37",
+      "lane": "-3",
+      "station_m": "670",
+      "start_station_m": "616",
+      "seed": "927113",
+      "visit": "hazard",
+      "store": "off",
+      "trigger_tick": "183",
+      "confirm_frames": "6",
+      "nominal_profile": "fast",
+      "nominal_upstream_m": "-14.65"
+    },
+    {
+      "run": "78",
+      "site": "R7",
+      "town": "Town05",
+      "road": "37",
+      "lane": "-3",
+      "station_m": "670",
+      "start_station_m": "616",
+      "seed": "927113",
+      "visit": "hazard",
+      "store": "on",
+      "trigger_tick": "183",
+      "confirm_frames": "6",
+      "nominal_profile": "slow",
+      "nominal_upstream_m": "2.71"
+    }
+  ],
+  "source_checksums": {
+    "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/matched-memory-town05-protocol-20261227/revision-2/execution/13/result.json": "b66092353363e34a6a77f173faa905b1ff13e96a57f7db2a358e84636ea48ed4",
+    "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/matched-memory-town05-protocol-20261227/revision-2/execution/33/result.json": "154194d9da0d134b225b49ca6c2f69f9ac888c6ed25ee3054e0ced8cd53fe303",
+    "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/matched-memory-town05-protocol-20261227/revision-2/execution/77/result.json": "0688f7551aa24185aa58a59ec1a33101a1dc7456afcb459874c0d69848ca8ade",
+    "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/matched-memory-town05-protocol-20261227/revision-2/execution/78/result.json": "45265fafe6802bbbfab6d62bdea30e9ee9927b364229e032dafe66186af30028",
+    "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/matched-memory-town05-protocol-20261227/revision-2/execution/exposure-R7-on.json": "ef915958d9a9853292d3fc3d177f094a527654e5e04bcb2a5cb92786ab074a1a"
+  },
+  "protected_files": {
+    "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/bc-anticipation-fit-20261221-104712-573235/response.zip": "67d52e4d8b5e223e2e311cd80e6934582124330fc9c5369b483f8b52cb326c8f",
+    "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip": "6eaec1a62c05085bc68c41b9a02fabf7f1f3c4c92089f4127f1f6d5d95c2f7a3",
+    "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/memory-pilot-20261217-231053-784148/history_columns.npy": "f0cec5ac31a900b44bcbb7cb1f296158bbedcba0bc46eb28bc10618501e9ed99",
+    "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/vae/log_dir/vae_64/best.tar": "3b397968627445a2bbb8fa89802fe436f8088093c8faeb7067e777048ad9419b"
+  },
+  "video": false,
+  "observer_only": true
+}

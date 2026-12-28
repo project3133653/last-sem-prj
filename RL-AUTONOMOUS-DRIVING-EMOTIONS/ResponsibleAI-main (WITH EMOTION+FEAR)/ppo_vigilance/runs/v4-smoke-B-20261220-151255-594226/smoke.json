@@ -1,0 +1,32 @@
+{
+  "steps": 512,
+  "route": {
+    "variant": "B",
+    "name": "route",
+    "family": "route",
+    "hazard": false,
+    "seed": 810100,
+    "level": 0,
+    "steps": 632,
+    "progress_m": 263.942,
+    "status": "red",
+    "outcome": "success",
+    "collision": "",
+    "reds": 3,
+    "clear_stop": false,
+    "min_ttc_s": null,
+    "min_gap_m": null,
+    "trigger": null,
+    "site_m": null,
+    "exposed": true,
+    "reversed": false,
+    "masked": 0,
+    "reappear": null,
+    "first_detect": null,
+    "first_brake": null,
+    "peak_v": 0.0,
+    "initial_speed_mps": 0.00292001711204648,
+    "initial_lead_mps": null,
+    "visibility": null
+  }
+}

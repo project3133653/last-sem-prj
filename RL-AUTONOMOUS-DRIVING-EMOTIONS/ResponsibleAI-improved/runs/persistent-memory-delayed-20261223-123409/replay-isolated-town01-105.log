@@ -1,0 +1,20 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+eval | Town01 105 -> 164 | ['occluded', 'parked']
+Output /home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/persistent-memory-delayed-20261223-123409/replay-isolated/town01-105
+CARLA 0.9.15 loading Town01
+Verified CARLA map Town01
+Crossing sites (m) [78.7]
+Episode 1, seed 84610, occluded, 2 traffic actors, gap 60.0 m
+town01-105 runner empty passed 15.666666666666666 0.46807607979475563 None
+Crossing sites (m) [78.7]
+Episode 2, seed 84610, occluded, 2 traffic actors, gap 60.0 m
+town01-105 runner memory passed 21.133333333333333 2.5818450823444827 None
+Crossing sites (m) []
+Episode 3, seed 84610, parked, 1 traffic actors, gap 60.0 m
+town01-105 empty empty passed 14.0 None None
+Crossing sites (m) []
+Episode 4, seed 84610, parked, 1 traffic actors, gap 60.0 m
+town01-105 empty memory passed 19.933333333333334 None None

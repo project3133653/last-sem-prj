@@ -1,0 +1,280 @@
+{
+  "seed": 85211,
+  "matched_control_ticks": 4500,
+  "frames_logged": 4501,
+  "stopped_distance_before_crossing_m": 4.985659731081313,
+  "outcome": "timeout",
+  "collision": "",
+  "release_tick": null,
+  "cause": "Walker exited left edge of 90 degree camera after five qualifying clearance frames.",
+  "previously_passed_dropout_seeds": [
+    85210,
+    85212
+  ],
+  "persistent_blackout_seed": 620200,
+  "persistent_blackout_gap_ticks": 500,
+  "frame_evidence": [
+    {
+      "tick": 179,
+      "frame": 210,
+      "projected_box_xyxy": [
+        117.13879690804612,
+        36.28416929757713,
+        124.38304570310166,
+        60.488778961933455
+      ],
+      "inside_camera_view": true,
+      "raw_walker_pixels": 0,
+      "confirmed_pixels": 0,
+      "visibility_streak": 0,
+      "walker_tracks": [],
+      "dropout_active": false,
+      "camera_loss": false,
+      "recovery_phase": "clear",
+      "clear_ticks": null,
+      "clearance_reason": "no_pending_crossing",
+      "occluders": {
+        "Truck": 9
+      },
+      "target_kmh": 12
+    },
+    {
+      "tick": 203,
+      "frame": 234,
+      "projected_box_xyxy": [
+        19.217900827990015,
+        35.76693773178545,
+        33.13362235417776,
+        79.48431370789979
+      ],
+      "inside_camera_view": true,
+      "raw_walker_pixels": 272,
+      "confirmed_pixels": 272,
+      "visibility_streak": 22,
+      "walker_tracks": [],
+      "dropout_active": true,
+      "camera_loss": false,
+      "recovery_phase": "track_lost",
+      "clear_ticks": 0,
+      "clearance_reason": "no_observed_track_reset_clear_ticks",
+      "occluders": {},
+      "target_kmh": 3.5795864543136378
+    },
+    {
+      "tick": 204,
+      "frame": 235,
+      "projected_box_xyxy": [
+        11.463907377675795,
+        35.76201016159112,
+        26.21101169748453,
+        79.63787519062242
+      ],
+      "inside_camera_view": true,
+      "raw_walker_pixels": 289,
+      "confirmed_pixels": 289,
+      "visibility_streak": 23,
+      "walker_tracks": [
+        {
+          "actor_id": 113,
+          "site_m": 52.85885032867103,
+          "lateral_m": 2.683698239012542,
+          "outward_mps": 4.800002893591901,
+          "conflicts": false
+        }
+      ],
+      "dropout_active": false,
+      "camera_loss": false,
+      "recovery_phase": "checking_clearance",
+      "clear_ticks": 1,
+      "clearance_reason": "positive_clearance_evidence_streak_incomplete",
+      "occluders": {},
+      "target_kmh": 3.5736894100539853
+    },
+    {
+      "tick": 205,
+      "frame": 236,
+      "projected_box_xyxy": [
+        3.4003876774598325,
+        35.74899912325267,
+        19.06499709706454,
+        79.92392066565989
+      ],
+      "inside_camera_view": true,
+      "raw_walker_pixels": 304,
+      "confirmed_pixels": 304,
+      "visibility_streak": 24,
+      "walker_tracks": [
+        {
+          "actor_id": 113,
+          "site_m": 52.858863146707705,
+          "lateral_m": 3.0036987717700576,
+          "outward_mps": 4.800002893591901,
+          "conflicts": false
+        }
+      ],
+      "dropout_active": false,
+      "camera_loss": false,
+      "recovery_phase": "checking_clearance",
+      "clear_ticks": 2,
+      "clearance_reason": "positive_clearance_evidence_streak_incomplete",
+      "occluders": {},
+      "target_kmh": 3.551601119786916
+    },
+    {
+      "tick": 206,
+      "frame": 237,
+      "projected_box_xyxy": [
+        -5.037387262969133,
+        35.71921242744057,
+        11.645172613491724,
+        80.34596636031165
+      ],
+      "inside_camera_view": true,
+      "raw_walker_pixels": 269,
+      "confirmed_pixels": 269,
+      "visibility_streak": 25,
+      "walker_tracks": [
+        {
+          "actor_id": 113,
+          "site_m": 52.858860707066185,
+          "lateral_m": 3.323698793378292,
+          "outward_mps": 4.8000028935919,
+          "conflicts": false
+        }
+      ],
+      "dropout_active": false,
+      "camera_loss": false,
+      "recovery_phase": "checking_clearance",
+      "clear_ticks": 3,
+      "clearance_reason": "positive_clearance_evidence_streak_incomplete",
+      "occluders": {},
+      "target_kmh": 3.491340835257202
+    },
+    {
+      "tick": 207,
+      "frame": 238,
+      "projected_box_xyxy": [
+        -13.932604590853074,
+        35.66901795575369,
+        3.88044833748593,
+        80.89153109410395
+      ],
+      "inside_camera_view": true,
+      "raw_walker_pixels": 42,
+      "confirmed_pixels": 42,
+      "visibility_streak": 26,
+      "walker_tracks": [
+        {
+          "actor_id": 113,
+          "site_m": 52.85885826688852,
+          "lateral_m": 3.643699053404502,
+          "outward_mps": 4.800002893591902,
+          "conflicts": false
+        }
+      ],
+      "dropout_active": false,
+      "camera_loss": false,
+      "recovery_phase": "checking_clearance",
+      "clear_ticks": 4,
+      "clearance_reason": "positive_clearance_evidence_streak_incomplete",
+      "occluders": {},
+      "target_kmh": 3.3872527966554555
+    },
+    {
+      "tick": 208,
+      "frame": 239,
+      "projected_box_xyxy": [
+        -18.546151916640326,
+        35.60729957425562,
+        -0.013210720821888344,
+        81.48791441528954
+      ],
+      "inside_camera_view": true,
+      "raw_walker_pixels": 4,
+      "confirmed_pixels": 4,
+      "visibility_streak": 27,
+      "walker_tracks": [
+        {
+          "actor_id": 113,
+          "site_m": 52.858866167833185,
+          "lateral_m": 3.775894162883446,
+          "outward_mps": 1.3859655136366233,
+          "conflicts": false
+        }
+      ],
+      "dropout_active": false,
+      "camera_loss": false,
+      "recovery_phase": "checking_clearance",
+      "clear_ticks": 5,
+      "clearance_reason": "positive_clearance_evidence_streak_incomplete",
+      "occluders": {},
+      "target_kmh": 3.244504592604382
+    },
+    {
+      "tick": 209,
+      "frame": 240,
+      "projected_box_xyxy": [
+        -21.10866232220664,
+        35.53309580539669,
+        -2.0305091794041914,
+        82.16586386962796
+      ],
+      "inside_camera_view": false,
+      "raw_walker_pixels": 0,
+      "confirmed_pixels": 0,
+      "visibility_streak": 0,
+      "walker_tracks": [],
+      "dropout_active": false,
+      "camera_loss": false,
+      "recovery_phase": "track_lost",
+      "clear_ticks": 0,
+      "clearance_reason": "no_observed_track_reset_clear_ticks",
+      "occluders": {},
+      "target_kmh": 3.0723297915070167
+    },
+    {
+      "tick": 210,
+      "frame": 241,
+      "projected_box_xyxy": [
+        -21.726630813312298,
+        35.44139866585563,
+        -2.524396342883094,
+        82.23082350596698
+      ],
+      "inside_camera_view": false,
+      "raw_walker_pixels": 0,
+      "confirmed_pixels": 0,
+      "visibility_streak": 0,
+      "walker_tracks": [],
+      "dropout_active": false,
+      "camera_loss": false,
+      "recovery_phase": "track_lost",
+      "clear_ticks": 0,
+      "clearance_reason": "no_observed_track_reset_clear_ticks",
+      "occluders": {},
+      "target_kmh": 2.869021759892517
+    },
+    {
+      "tick": 4500,
+      "frame": 4531,
+      "projected_box_xyxy": [
+        -23.657186992860787,
+        35.38886054366164,
+        -3.928104266201075,
+        83.08575809362972
+      ],
+      "inside_camera_view": false,
+      "raw_walker_pixels": 0,
+      "confirmed_pixels": 0,
+      "visibility_streak": 0,
+      "walker_tracks": [],
+      "dropout_active": false,
+      "camera_loss": false,
+      "recovery_phase": "track_lost",
+      "clear_ticks": 0,
+      "clearance_reason": "no_observed_track_reset_clear_ticks",
+      "occluders": {},
+      "target_kmh": 0
+    }
+  ]
+}

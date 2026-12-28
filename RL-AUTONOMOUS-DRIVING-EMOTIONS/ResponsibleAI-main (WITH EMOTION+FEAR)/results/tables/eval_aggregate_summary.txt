@@ -1,0 +1,22 @@
+==========================================================================================
+AGGREGATE EVALUATION SUMMARY — Emotion + Fear Aware Agent
+==========================================================================================
+
+                   Metric      Mean       Std       Min       Max
+             Total Reward 4064.6061 2489.8976 1123.9201 8433.5891
+              Mean Reward    3.0327    0.9688    1.4519    4.6672
+           Episode Length 1232.1000  442.3235  602.0000 1838.0000
+         Avg Speed (km/h)   10.3527    4.5873    3.9914   18.4687
+ Avg Center Deviation (m)    0.3542    0.3475    0.1012    1.1471
+          Collision Count    0.3000    0.4583    0.0000    1.0000
+           Avg Fear Score    0.2704    0.0324    0.2214    0.3276
+           Max Fear Score    0.7856    0.0303    0.7666    0.8625
+          Fear Dominant %   17.8243    7.9392    8.1566   31.9533
+   Red Lights Encountered    2.6000    0.9165    1.0000    4.0000
+       Red Lights Stopped    2.5000    1.0247    1.0000    4.0000
+      Red Lights Violated    0.0000    0.0000    0.0000    0.0000
+Red Light Compliance Rate   95.0000   15.0000   50.0000  100.0000
+  Pedestrians Encountered    2.9000    3.2388    0.0000   10.0000
+        Pedestrian Yields    0.5000    0.6708    0.0000    2.0000
+    Pedestrian Collisions    0.3000    0.4583    0.0000    1.0000
+    Pedestrian Yield Rate   22.3333   31.9739    0.0000  100.0000

@@ -1,0 +1,45 @@
+{
+  "mode": "fit",
+  "model": "runs/curriculum-A-20261217-101058-467140/model.zip",
+  "examples": "runs/actor-collect-20261217-105232-592134/examples.npz",
+  "epochs": 35,
+  "seed": 5100,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-105428-763096",
+  "method": "actor behaviour cloning",
+  "samples": 7288,
+  "source_ppo_steps": 102400,
+  "diagnostics": [
+    {
+      "epoch": 0,
+      "label_agreement": 0.552001953125
+    },
+    {
+      "epoch": 5,
+      "label_agreement": 0.902587890625
+    },
+    {
+      "epoch": 10,
+      "label_agreement": 0.94873046875
+    },
+    {
+      "epoch": 15,
+      "label_agreement": 0.955810546875
+    },
+    {
+      "epoch": 20,
+      "label_agreement": 0.954833984375
+    },
+    {
+      "epoch": 25,
+      "label_agreement": 0.969482421875
+    },
+    {
+      "epoch": 30,
+      "label_agreement": 0.973388671875
+    },
+    {
+      "epoch": 35,
+      "label_agreement": 0.969970703125
+    }
+  ]
+}

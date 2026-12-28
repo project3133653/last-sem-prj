@@ -1,0 +1,15 @@
+{
+  "outcome": "time_limit",
+  "town": "Town02",
+  "route": [
+    28,
+    83
+  ],
+  "checkpoint": "all_towns/model_0030_0.pth",
+  "revision": "48e6a6dbcb133220333bd65e242fbc2b492bb15b",
+  "distance_m": 239.61,
+  "peak_kmh": 69.47,
+  "frames": 2400,
+  "goal_distance_m": 20.09,
+  "collision_with": []
+}

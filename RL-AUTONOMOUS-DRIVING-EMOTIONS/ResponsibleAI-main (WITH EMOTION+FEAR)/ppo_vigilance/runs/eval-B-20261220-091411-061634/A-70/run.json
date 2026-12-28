@@ -1,0 +1,39 @@
+{
+  "variant": "A",
+  "reward_version": "A3",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2110,
+  "seed": 71005,
+  "scenario": "clear",
+  "schedule": [
+    "clear"
+  ],
+  "route": [
+    70,
+    11
+  ],
+  "max_steps": 2600,
+  "vehicles": 25,
+  "with_traffic": false,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/eval-B-20261220-091411-061634/A-70",
+  "crossings": 1,
+  "vary_crossings": true,
+  "town": "Town02",
+  "roadside": false,
+  "training": false,
+  "assist": false,
+  "profile": "original",
+  "checkpoint": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261219-114504-622024/model.zip",
+  "training_steps": 102400
+}

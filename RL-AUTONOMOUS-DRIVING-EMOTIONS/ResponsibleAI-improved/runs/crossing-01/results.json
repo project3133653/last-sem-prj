@@ -1,0 +1,32 @@
+[
+  {
+    "episode": 1,
+    "seed": 100,
+    "steps": 65,
+    "outcome": "collision",
+    "collision_type": "walker.pedestrian.0001",
+    "progress_m": 21.993092737014386,
+    "return_sum": -80.28065469985388,
+    "leads": 0,
+    "pedestrians": 1,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 32,
+    "traffic_actors": 1
+  },
+  {
+    "episode": 2,
+    "seed": 101,
+    "steps": 65,
+    "outcome": "collision",
+    "collision_type": "walker.pedestrian.0001",
+    "progress_m": 21.99701424602661,
+    "return_sum": -80.26857807661796,
+    "leads": 0,
+    "pedestrians": 1,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 32,
+    "traffic_actors": 1
+  }
+]

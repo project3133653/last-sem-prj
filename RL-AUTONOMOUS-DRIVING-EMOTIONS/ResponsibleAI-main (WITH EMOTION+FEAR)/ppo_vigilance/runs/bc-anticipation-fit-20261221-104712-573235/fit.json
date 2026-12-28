@@ -1,0 +1,7 @@
+{
+  "samples": 3806,
+  "epochs": 350,
+  "mse": 0.18860100209712982,
+  "trainable_action_parameters": 14,
+  "source_trace": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance/runs/bc-anticipation-response-20261221-104222-643672/steps.csv"
+}

@@ -1,0 +1,36 @@
+{
+  "variant": "A",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2020,
+  "seed": 100,
+  "scenario": "mixed",
+  "schedule": [
+    "lead",
+    "lead-clear",
+    "crossing",
+    "crossing-clear",
+    "clear"
+  ],
+  "route": [
+    0,
+    72
+  ],
+  "max_steps": 550,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/paired-06",
+  "model": null,
+  "probe": "go",
+  "num_episodes": 5,
+  "training": false
+}

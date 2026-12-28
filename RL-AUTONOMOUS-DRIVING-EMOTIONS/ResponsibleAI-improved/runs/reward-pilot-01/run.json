@@ -1,0 +1,38 @@
+{
+  "variant": "A",
+  "reward_version": "A2",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2020,
+  "seed": 100,
+  "scenario": "mixed",
+  "schedule": [
+    "clear",
+    "lead-clear",
+    "lead",
+    "crossing-clear",
+    "crossing"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 640,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/reward-pilot-01",
+  "crossings": 3,
+  "steps": 10240,
+  "rollout": 512,
+  "training": true,
+  "assist": false
+}

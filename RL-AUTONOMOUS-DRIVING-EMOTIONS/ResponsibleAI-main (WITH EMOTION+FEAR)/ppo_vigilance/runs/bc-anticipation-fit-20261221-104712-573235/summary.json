@@ -1,0 +1,46 @@
+{
+  "validation": {
+    "reference": {
+      "passed": 12,
+      "attempts": 12,
+      "collisions": 0,
+      "near_misses": 0,
+      "clear_stops": 0,
+      "red_violations": 0
+    },
+    "response": {
+      "passed": 12,
+      "attempts": 12,
+      "collisions": 0,
+      "near_misses": 0,
+      "clear_stops": 0,
+      "red_violations": 0
+    }
+  },
+  "test": {
+    "reference": {
+      "passed": 18,
+      "attempts": 18,
+      "collisions": 0,
+      "near_misses": 0,
+      "clear_stops": 0,
+      "red_violations": 0
+    },
+    "response": {
+      "passed": 18,
+      "attempts": 18,
+      "collisions": 0,
+      "near_misses": 0,
+      "clear_stops": 0,
+      "red_violations": 0
+    }
+  },
+  "regression": {
+    "passed": 40,
+    "attempts": 40,
+    "collisions": 0,
+    "near_misses": 0,
+    "clear_stops": 0,
+    "red_violations": 0
+  }
+}

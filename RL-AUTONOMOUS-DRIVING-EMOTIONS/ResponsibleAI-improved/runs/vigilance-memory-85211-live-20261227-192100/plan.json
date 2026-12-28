@@ -1,0 +1,29 @@
+{
+  "case": {
+    "family": "dropout",
+    "seed": 85211,
+    "route": [
+      28,
+      83
+    ],
+    "hazard": true,
+    "level": 1,
+    "ego_mps": 0.0,
+    "lead_index": 14,
+    "lead_mps": 5.0,
+    "brake": 1.0,
+    "site_m": 52.859,
+    "side": "right",
+    "trigger_m": 7.6,
+    "speed_mps": 4.8,
+    "gap_ticks": 15,
+    "camera_loss": false,
+    "full": false
+  },
+  "extra_stop_distance_m": 1.5,
+  "camera_fov_deg": 90,
+  "video": false,
+  "mode": "live",
+  "store_sha256": "e877d45de53012829d65b24a7c8d57c8a925c0d9ece40976e54afd7bb320e1f8",
+  "response_sha256": "67d52e4d8b5e223e2e311cd80e6934582124330fc9c5369b483f8b52cb326c8f"
+}

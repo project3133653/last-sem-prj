@@ -1,0 +1,40 @@
+{
+  "variant": "A",
+  "reward_version": "A2",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2020,
+  "seed": 42000,
+  "scenario": "mixed",
+  "schedule": [
+    "clear",
+    "lead",
+    "crossing",
+    "traffic",
+    "lead-clear",
+    "crossing-clear"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 2600,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/eval-A-mixed-20261217-103801-437725",
+  "crossings": 3,
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/curriculum-A-20261217-101058-467140/model.zip",
+  "probe": null,
+  "num_episodes": 12,
+  "assist": false,
+  "training": false
+}

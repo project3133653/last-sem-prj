@@ -1,0 +1,94 @@
+{
+  "variant": "A",
+  "reward_version": "A2",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2020,
+  "seed": 100,
+  "scenario": "mixed",
+  "schedule": [
+    "clear",
+    "clear",
+    "clear",
+    "lead",
+    "lead",
+    "lead",
+    "crossing",
+    "crossing",
+    "clear",
+    "clear"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 2100,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/reward-audit-01",
+  "crossings": 3,
+  "training": false,
+  "assist": false,
+  "audit": [
+    [
+      "go",
+      "clear",
+      100
+    ],
+    [
+      "slow",
+      "clear",
+      100
+    ],
+    [
+      "idle",
+      "clear",
+      100
+    ],
+    [
+      "follow",
+      "lead",
+      110
+    ],
+    [
+      "late",
+      "lead",
+      110
+    ],
+    [
+      "rear_end",
+      "lead",
+      110
+    ],
+    [
+      "yield",
+      "crossing",
+      215
+    ],
+    [
+      "hit",
+      "crossing",
+      215
+    ],
+    [
+      "obey",
+      "clear",
+      2100
+    ],
+    [
+      "violate",
+      "clear",
+      2100
+    ]
+  ],
+  "gamma": 0.99
+}

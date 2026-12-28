@@ -1,0 +1,53 @@
+Historical command, run from ResponsibleAI-improved in carla-ppo. Its output paths are the original Dec 23 artifacts.
+
+v='../ResponsibleAI-main (WITH EMOTION+FEAR)/ppo_vigilance'
+export PYTHONPATH="$v:$PWD"
+ulimit -c 0
+python -u - <<'PY' 2>&1 | tee runs/vigilance-memory-20261223-164455/compare-retry.log
+from contextlib import contextmanager
+from pathlib import Path
+import json
+from unittest.mock import patch
+
+import torch
+from stable_baselines3 import PPO
+import bc_persistent_memory as trial
+from v3_env import simulator
+
+root=Path('runs/vigilance-memory-20261223-164455').resolve()
+plan=json.loads((root/'plan.json').read_text())
+for saved,key in ((trial.BASELINE,'baseline'),(trial.CHECKPOINT,'response'),(trial.SAVED_COLUMNS,'columns')):
+    assert trial.fingerprint(saved)==plan[f'{key}_sha256']
+recording,cases=trial.trials()
+def store(case):
+    return root/'stores'/f'{case.seed}.json'
+
+before=[trial.fingerprint(store(c)) for c in recording]
+rows=json.loads((root/'results.json').read_text())
+assert len(rows)==len(cases) and all(r['arm']=='vigilance' for r in rows)
+completed=json.loads((root/'combined/episodes/episodes.json').read_text())
+assert len(completed)==1
+rows.extend(trial.score(root,'combined',cases[:len(completed)],completed))
+trial.write_json(root/'results.json', rows)
+
+@contextmanager
+def with_rpc_allowance(args):
+    with simulator(args) as (client,world):
+        client.set_timeout(25.)
+        yield client,world
+
+torch.set_num_threads(2)
+response=PPO.load(trial.CHECKPOINT,device='cpu')
+response.policy.set_training_mode(False)
+base,actor=trial.load_policy(trial.BASELINE),trial.load_policy(trial.BASELINE)
+trial.load_columns(actor)
+actor.policy.set_training_mode(False)
+with patch('v3_env.simulator', with_rpc_allowance):
+    pending=cases[len(completed):]
+    episodes=trial.run_arm(root,2170,response,base,actor.policy,pending,'combined-retry',store)
+    recovered=trial.score(root,'combined-retry',pending,episodes)
+assert [trial.fingerprint(store(c)) for c in recording]==before
+rows.extend(dict(row,arm='combined',attempt='retry') for row in recovered)
+trial.write_json(root/'results.json',rows)
+print(f'Completed {len(rows)} matched driving results')
+PY

@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "B",
+    "name": "gap",
+    "family": "gap",
+    "hazard": true,
+    "seed": 323,
+    "level": 1,
+    "steps": 136,
+    "progress_m": 52.849,
+    "status": "collision",
+    "outcome": "collision",
+    "collision": "walker.pedestrian.0001",
+    "reds": 0,
+    "clear_stop": false,
+    "min_ttc_s": null,
+    "min_gap_m": 0.0,
+    "trigger": 123,
+    "site_m": 54.85864952711997,
+    "exposed": true,
+    "masked": 9,
+    "reappear": null,
+    "first_detect": 126,
+    "first_brake": null,
+    "peak_v": 1.0,
+    "initial_speed_mps": 0.00292001711204648,
+    "visibility": null
+  }
+]

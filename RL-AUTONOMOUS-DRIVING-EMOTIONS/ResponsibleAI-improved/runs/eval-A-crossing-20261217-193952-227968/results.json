@@ -1,0 +1,59 @@
+[
+  {
+    "episode": 1,
+    "scenario": "crossing",
+    "seed": 202,
+    "steps": 169,
+    "training_method": "ppo_only",
+    "assisted": false,
+    "override_steps": 0,
+    "peak_kmh": 23.71,
+    "red_stops": 0,
+    "pedestrian_stops": 0,
+    "pedestrian_decisions": [
+      {
+        "actor_id": 113,
+        "first_tick": 140,
+        "switches": 23,
+        "stopped_ticks": 0,
+        "first_stop_m": null,
+        "resume_tick": null,
+        "last_tick": 169
+      }
+    ],
+    "clean_finish": false,
+    "crossing_sites_m": [
+      65.86,
+      132.45,
+      199.75
+    ],
+    "crossing_triggers_m": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "walker_speeds_mps": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "crossing_ticks": [
+      133,
+      null,
+      null
+    ],
+    "outcome": "collision",
+    "collision_type": "walker.pedestrian.0001",
+    "progress_m": 63.60750451336909,
+    "return_sum": -115.89189582024426,
+    "leads": 0,
+    "pedestrians": 1,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 133,
+    "parked_vehicles": 0,
+    "traffic_actors": 3,
+    "traffic_vehicles": 0,
+    "walkers_spawned": 3
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "family": "gap",
+    "seed": 400200,
+    "route": [
+      21,
+      26
+    ],
+    "hazard": true,
+    "level": 0,
+    "ego_mps": 0.0,
+    "lead_index": 17,
+    "lead_mps": 5.7,
+    "brake": 0.65,
+    "site_m": 40.83901768419997,
+    "side": "left",
+    "trigger_m": 10.0,
+    "speed_mps": 4.0,
+    "gap_ticks": 8,
+    "camera_loss": false,
+    "full": false
+  }
+]

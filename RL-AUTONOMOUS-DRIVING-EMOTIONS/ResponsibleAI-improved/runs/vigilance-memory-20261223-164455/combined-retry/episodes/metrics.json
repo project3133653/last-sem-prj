@@ -1,0 +1,21 @@
+{
+  "pass": 7,
+  "collision": 0,
+  "near_miss": 0,
+  "red": 0,
+  "incomplete": 1,
+  "off_route": 0,
+  "unverified": 0,
+  "attempts": 8,
+  "red_violations": 0,
+  "clear_stops": 0,
+  "hazard_passes": 4,
+  "hazard_attempts": 5,
+  "rank": [
+    0.88888889,
+    0,
+    0,
+    0,
+    -2039
+  ]
+}

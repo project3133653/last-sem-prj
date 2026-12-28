@@ -1,0 +1,54 @@
+{
+  "variant": "A",
+  "reward_version": "A3",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2040,
+  "seed": 84500,
+  "scenario": "dash",
+  "schedule": [
+    "dash"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 310,
+  "vehicles": 25,
+  "with_traffic": false,
+  "gui": false,
+  "video": true,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/memory-pilot-20261217-231439-721571",
+  "crossings": 1,
+  "vary_crossings": false,
+  "town": "Town02",
+  "roadside": true,
+  "training": false,
+  "assist": false,
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip",
+  "confirm_ticks": 1,
+  "study": {
+    "port": 2040,
+    "seed": 84500,
+    "count": 1,
+    "group": "tracking",
+    "variants": null,
+    "confirm_ticks": 1,
+    "short": false,
+    "gui": false,
+    "video": true
+  },
+  "variants": {
+    "tracking": "AB",
+    "repeat": "ACD"
+  },
+  "training_method": "ppo_bc + experimental history columns"
+}

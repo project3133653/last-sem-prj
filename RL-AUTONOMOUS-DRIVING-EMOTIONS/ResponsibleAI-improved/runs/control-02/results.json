@@ -1,0 +1,17 @@
+[
+  {
+    "episode": 1,
+    "seed": 100,
+    "steps": 165,
+    "outcome": "timeout",
+    "collision_type": "",
+    "progress_m": 32.06134333392559,
+    "return_sum": -27.792974054195845,
+    "leads": 0,
+    "pedestrians": 0,
+    "lead_near_misses": 0,
+    "red_light_violations": 1,
+    "trigger_tick": null,
+    "traffic_actors": 0
+  }
+]

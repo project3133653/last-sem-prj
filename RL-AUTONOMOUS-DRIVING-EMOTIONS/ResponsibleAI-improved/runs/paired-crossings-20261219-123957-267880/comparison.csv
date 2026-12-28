@@ -1,0 +1,10 @@
+site,town,start,end,seed,road,lane,x_m,y_m,vehicles,nearest_moving_vehicle_m,signals_seen,pedestrians,runner_m,runner_collision,red_violations,control_clean_finish,overrides,replay
+town01-105,Town01,105,164,72007,12,1,302.67,195.16,25,4.02,1,2,78.67,True,0,True,0,town01-105/replay.avi
+town01-116,Town01,116,94,72007,1,1,189.08,1.96,25,3.99,1,2,84.39,True,0,True,0,town01-116/replay.avi
+town01-239,Town01,239,245,72007,4,-1,128.42,133.43,25,3.94,1,2,78.56,True,0,True,0,town01-239/replay.avi
+town02-11,Town02,11,34,72007,13,1,189.68,282.35,25,5.7,1,2,74.26,True,0,True,0,town02-11/replay.avi
+town02-28,Town02,28,83,72007,5,-1,83.7,191.59,25,3.97,3,4,201.75,True,0,True,0,town02-28/replay.avi
+town02-37,Town02,37,24,72007,18,1,12.66,302.55,25,3.97,1,2,76.16,True,0,True,0,town02-37/replay.avi
+town03-67,Town03,67,15,72007,4,3,-74.12,90.36,25,3.49,1,2,81.4,True,0,True,0,town03-67/replay.avi
+town03-92,Town03,92,208,72007,42,-1,80.36,-96.15,25,3.5,1,2,79.37,True,0,True,0,town03-92/replay.avi
+town03-93,Town03,93,235,72007,74,-1,149.86,-96.85,25,3.5,1,2,70.8,True,0,True,0,town03-93/replay.avi

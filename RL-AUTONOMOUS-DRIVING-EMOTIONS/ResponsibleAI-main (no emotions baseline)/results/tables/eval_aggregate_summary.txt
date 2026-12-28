@@ -1,0 +1,10 @@
+Evaluation Results — Aggregate Summary
+Standard RL Agent (No Emotions)
+======================================================================
+
+        Metric     Mean       Std   Min      Max
+  total_reward 3646.000 5466.5047 -5.00 19155.00
+episode_length 1059.600 1439.5991 90.00  5000.00
+    collisions    0.300    0.4583  0.00     1.00
+     avg_speed   12.723    7.9791  3.37    23.62
+       success    0.600    0.4899  0.00     1.00

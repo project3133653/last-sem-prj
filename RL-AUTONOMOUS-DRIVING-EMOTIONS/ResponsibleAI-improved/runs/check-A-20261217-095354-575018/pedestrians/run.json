@@ -1,0 +1,37 @@
+{
+  "variant": "A",
+  "reward_version": "A2",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2010,
+  "seed": 20100,
+  "scenario": "mixed",
+  "schedule": [
+    "crossing",
+    "crossing-clear",
+    "crossing",
+    "lead"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 480,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/check-A-20261217-095354-575018/pedestrians",
+  "crossings": 1,
+  "training": true,
+  "assist": false,
+  "steps": 20480,
+  "rollout": 512
+}

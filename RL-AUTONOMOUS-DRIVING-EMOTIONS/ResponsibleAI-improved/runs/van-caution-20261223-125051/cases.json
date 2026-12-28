@@ -1,0 +1,39 @@
+{
+  "van_m": 0.6504603566814319,
+  "van_m_source": "runs/persistent-memory-delayed-20261223-123409/stores/84610.json",
+  "detector": {
+    "source": "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.3.7/yolov8n-oiv7.onnx",
+    "sha256": "73c1d27ff67f964b2c43965943fcaa608a09c29a9ea90ff4ef59779c12222870",
+    "van_class": 564,
+    "van_confidence": 0.25,
+    "camera": "forward dashboard RGB, 640 by 320; live current frame only"
+  },
+  "fps": 15,
+  "max_steps": 900,
+  "record_trigger_m": 12.0,
+  "record_speed_mps": 4.1,
+  "record_confirm_ticks": 1,
+  "case_order": ["record", "delayed-hazard", "empty-remembered", "empty-unrecorded"],
+  "read_only_replay_stores": true,
+  "failure_policy": "Keep every outcome. Repeat identical driving settings only for recoverable infrastructure failures, preserving both attempts. If acquisition fails to save usable risk, mark the memory arm unavailable at that remembered site.",
+  "cases": [
+    {
+      "id": "town01-116", "seed": 84720, "town": "Town01", "confirm_ticks": 6, "trigger_m": 8.4, "speed_mps": 4.1,
+      "remembered": {"route": [116, 94], "site_m": 84.4},
+      "unrecorded": {"route": [105, 164], "site_m": 78.7},
+      "arms": ["empty", "persistent", "van-caution"]
+    },
+    {
+      "id": "town03-67", "seed": 84721, "town": "Town03", "confirm_ticks": 9, "trigger_m": 7.6, "speed_mps": 4.8,
+      "remembered": {"route": [67, 15], "site_m": 81.4},
+      "unrecorded": {"route": [93, 23], "site_m": 70.8},
+      "arms": ["persistent", "van-caution", "empty"]
+    },
+    {
+      "id": "town02-0", "seed": 84722, "town": "Town02", "confirm_ticks": 9, "trigger_m": 8.0, "speed_mps": 5.3,
+      "remembered": {"route": [0, 72], "site_m": 112.4},
+      "unrecorded": {"route": [11, 34], "site_m": 74.3},
+      "arms": ["van-caution", "empty", "persistent"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Metric,Peak Value,Step at Peak,Mean (first 25%),Mean (last 25%),Overall Mean
+rollout/ep_rew_mean,63629.1278,73728,29193.1911,17268.5443,21769.4382
+rollout/ep_len_mean,24078.6667,73728,11197.2562,7006.3807,8657.5238
+train/value_loss,7565.4037,28672,2743.2962,1187.7886,1692.2032
+train/entropy_loss,-0.0955,344064,-0.3339,-0.3322,-0.341
+train/policy_gradient_loss,0.0009,151552,-0.0057,-0.0043,-0.005
+train/clip_fraction,0.2085,8192,0.0429,0.0305,0.0379
+train/explained_variance,0.9312,104448,0.7349,0.8655,0.8155
+train/learning_rate,0.0003,4096,0.0003,0.0003,0.0003

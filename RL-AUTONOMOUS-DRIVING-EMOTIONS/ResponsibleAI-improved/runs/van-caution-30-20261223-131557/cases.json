@@ -1,0 +1,894 @@
+{
+  "van_m": 0.6504603566814319,
+  "van_m_source": "runs/persistent-memory-delayed-20261223-123409/stores/84610.json",
+  "detector": {
+    "source": "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.3.7/yolov8n-oiv7.onnx",
+    "sha256": "73c1d27ff67f964b2c43965943fcaa608a09c29a9ea90ff4ef59779c12222870",
+    "van_class": 564,
+    "van_confidence": 0.25,
+    "camera": "forward dashboard RGB, 640 by 320; live current frame only"
+  },
+  "fps": 15,
+  "max_steps": 4500,
+  "record_trigger_m": 12.0,
+  "record_speed_mps": 4.1,
+  "record_confirm_ticks": 1,
+  "case_order": [
+    "record",
+    "delayed-hazard",
+    "empty-remembered",
+    "empty-unrecorded"
+  ],
+  "read_only_replay_stores": true,
+  "failure_policy": "Keep every outcome and any partial attempt. Repeat only infrastructure failures on fresh simulator ports with the same case settings, at most once per case phase. Do not replace cases or retry collisions, off-route outcomes or driving timeouts. Unavailable memory and placement mismatches are reported as failures.",
+  "cases": [
+    {
+      "id": "01-a-85100",
+      "site_block": "01-a",
+      "seed": 85100,
+      "town": "Town01",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          105,
+          164
+        ],
+        "site_m": 62.672
+      },
+      "unrecorded": {
+        "route": [
+          116,
+          94
+        ],
+        "site_m": 70.39
+      },
+      "arms": [
+        "empty",
+        "persistent",
+        "van-caution"
+      ]
+    },
+    {
+      "id": "01-a-85101",
+      "site_block": "01-a",
+      "seed": 85101,
+      "town": "Town01",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          105,
+          164
+        ],
+        "site_m": 62.672
+      },
+      "unrecorded": {
+        "route": [
+          116,
+          94
+        ],
+        "site_m": 70.39
+      },
+      "arms": [
+        "persistent",
+        "van-caution",
+        "empty"
+      ]
+    },
+    {
+      "id": "01-a-85102",
+      "site_block": "01-a",
+      "seed": 85102,
+      "town": "Town01",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          105,
+          164
+        ],
+        "site_m": 62.672
+      },
+      "unrecorded": {
+        "route": [
+          116,
+          94
+        ],
+        "site_m": 70.39
+      },
+      "arms": [
+        "van-caution",
+        "empty",
+        "persistent"
+      ]
+    },
+    {
+      "id": "01-b-85103",
+      "site_block": "01-b",
+      "seed": 85103,
+      "town": "Town01",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          116,
+          94
+        ],
+        "site_m": 72.39
+      },
+      "unrecorded": {
+        "route": [
+          239,
+          245
+        ],
+        "site_m": 58.56
+      },
+      "arms": [
+        "van-caution",
+        "persistent",
+        "empty"
+      ]
+    },
+    {
+      "id": "01-b-85104",
+      "site_block": "01-b",
+      "seed": 85104,
+      "town": "Town01",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          116,
+          94
+        ],
+        "site_m": 72.39
+      },
+      "unrecorded": {
+        "route": [
+          239,
+          245
+        ],
+        "site_m": 58.56
+      },
+      "arms": [
+        "empty",
+        "van-caution",
+        "persistent"
+      ]
+    },
+    {
+      "id": "01-b-85105",
+      "site_block": "01-b",
+      "seed": 85105,
+      "town": "Town01",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          116,
+          94
+        ],
+        "site_m": 72.39
+      },
+      "unrecorded": {
+        "route": [
+          239,
+          245
+        ],
+        "site_m": 58.56
+      },
+      "arms": [
+        "persistent",
+        "empty",
+        "van-caution"
+      ]
+    },
+    {
+      "id": "01-c-85106",
+      "site_block": "01-c",
+      "seed": 85106,
+      "town": "Town01",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          239,
+          245
+        ],
+        "site_m": 59.56
+      },
+      "unrecorded": {
+        "route": [
+          105,
+          164
+        ],
+        "site_m": 65.672
+      },
+      "arms": [
+        "empty",
+        "persistent",
+        "van-caution"
+      ]
+    },
+    {
+      "id": "01-c-85107",
+      "site_block": "01-c",
+      "seed": 85107,
+      "town": "Town01",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          239,
+          245
+        ],
+        "site_m": 59.56
+      },
+      "unrecorded": {
+        "route": [
+          105,
+          164
+        ],
+        "site_m": 65.672
+      },
+      "arms": [
+        "persistent",
+        "van-caution",
+        "empty"
+      ]
+    },
+    {
+      "id": "01-c-85108",
+      "site_block": "01-c",
+      "seed": 85108,
+      "town": "Town01",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          239,
+          245
+        ],
+        "site_m": 59.56
+      },
+      "unrecorded": {
+        "route": [
+          105,
+          164
+        ],
+        "site_m": 65.672
+      },
+      "arms": [
+        "van-caution",
+        "empty",
+        "persistent"
+      ]
+    },
+    {
+      "id": "02-a-85109",
+      "site_block": "02-a",
+      "seed": 85109,
+      "town": "Town02",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          28,
+          83
+        ],
+        "site_m": 45.859
+      },
+      "unrecorded": {
+        "route": [
+          11,
+          34
+        ],
+        "site_m": 48.258
+      },
+      "arms": [
+        "van-caution",
+        "persistent",
+        "empty"
+      ]
+    },
+    {
+      "id": "02-a-85110",
+      "site_block": "02-a",
+      "seed": 85110,
+      "town": "Town02",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          28,
+          83
+        ],
+        "site_m": 45.859
+      },
+      "unrecorded": {
+        "route": [
+          11,
+          34
+        ],
+        "site_m": 48.258
+      },
+      "arms": [
+        "empty",
+        "van-caution",
+        "persistent"
+      ]
+    },
+    {
+      "id": "02-a-85111",
+      "site_block": "02-a",
+      "seed": 85111,
+      "town": "Town02",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          28,
+          83
+        ],
+        "site_m": 45.859
+      },
+      "unrecorded": {
+        "route": [
+          11,
+          34
+        ],
+        "site_m": 48.258
+      },
+      "arms": [
+        "persistent",
+        "empty",
+        "van-caution"
+      ]
+    },
+    {
+      "id": "02-b-85112",
+      "site_block": "02-b",
+      "seed": 85112,
+      "town": "Town02",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          11,
+          34
+        ],
+        "site_m": 54.258
+      },
+      "unrecorded": {
+        "route": [
+          28,
+          83
+        ],
+        "site_m": 47.859
+      },
+      "arms": [
+        "empty",
+        "persistent",
+        "van-caution"
+      ]
+    },
+    {
+      "id": "02-b-85113",
+      "site_block": "02-b",
+      "seed": 85113,
+      "town": "Town02",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          11,
+          34
+        ],
+        "site_m": 54.258
+      },
+      "unrecorded": {
+        "route": [
+          28,
+          83
+        ],
+        "site_m": 47.859
+      },
+      "arms": [
+        "persistent",
+        "van-caution",
+        "empty"
+      ]
+    },
+    {
+      "id": "02-b-85114",
+      "site_block": "02-b",
+      "seed": 85114,
+      "town": "Town02",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          11,
+          34
+        ],
+        "site_m": 54.258
+      },
+      "unrecorded": {
+        "route": [
+          28,
+          83
+        ],
+        "site_m": 47.859
+      },
+      "arms": [
+        "van-caution",
+        "empty",
+        "persistent"
+      ]
+    },
+    {
+      "id": "02-c-85115",
+      "site_block": "02-c",
+      "seed": 85115,
+      "town": "Town02",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          61,
+          39
+        ],
+        "site_m": 51.947
+      },
+      "unrecorded": {
+        "route": [
+          37,
+          24
+        ],
+        "site_m": 61.162
+      },
+      "arms": [
+        "van-caution",
+        "persistent",
+        "empty"
+      ]
+    },
+    {
+      "id": "02-c-85116",
+      "site_block": "02-c",
+      "seed": 85116,
+      "town": "Town02",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          61,
+          39
+        ],
+        "site_m": 51.947
+      },
+      "unrecorded": {
+        "route": [
+          37,
+          24
+        ],
+        "site_m": 61.162
+      },
+      "arms": [
+        "empty",
+        "van-caution",
+        "persistent"
+      ]
+    },
+    {
+      "id": "02-c-85117",
+      "site_block": "02-c",
+      "seed": 85117,
+      "town": "Town02",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          61,
+          39
+        ],
+        "site_m": 51.947
+      },
+      "unrecorded": {
+        "route": [
+          37,
+          24
+        ],
+        "site_m": 61.162
+      },
+      "arms": [
+        "persistent",
+        "empty",
+        "van-caution"
+      ]
+    },
+    {
+      "id": "02-d-85118",
+      "site_block": "02-d",
+      "seed": 85118,
+      "town": "Town02",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          48,
+          21
+        ],
+        "site_m": 44.632
+      },
+      "unrecorded": {
+        "route": [
+          28,
+          83
+        ],
+        "site_m": 50.859
+      },
+      "arms": [
+        "empty",
+        "persistent",
+        "van-caution"
+      ]
+    },
+    {
+      "id": "02-d-85119",
+      "site_block": "02-d",
+      "seed": 85119,
+      "town": "Town02",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          48,
+          21
+        ],
+        "site_m": 44.632
+      },
+      "unrecorded": {
+        "route": [
+          28,
+          83
+        ],
+        "site_m": 50.859
+      },
+      "arms": [
+        "persistent",
+        "van-caution",
+        "empty"
+      ]
+    },
+    {
+      "id": "02-d-85120",
+      "site_block": "02-d",
+      "seed": 85120,
+      "town": "Town02",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          48,
+          21
+        ],
+        "site_m": 44.632
+      },
+      "unrecorded": {
+        "route": [
+          28,
+          83
+        ],
+        "site_m": 50.859
+      },
+      "arms": [
+        "van-caution",
+        "empty",
+        "persistent"
+      ]
+    },
+    {
+      "id": "03-a-85121",
+      "site_block": "03-a",
+      "seed": 85121,
+      "town": "Town03",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          67,
+          15
+        ],
+        "site_m": 58.402
+      },
+      "unrecorded": {
+        "route": [
+          93,
+          23
+        ],
+        "site_m": 53.801
+      },
+      "arms": [
+        "van-caution",
+        "persistent",
+        "empty"
+      ]
+    },
+    {
+      "id": "03-a-85122",
+      "site_block": "03-a",
+      "seed": 85122,
+      "town": "Town03",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          67,
+          15
+        ],
+        "site_m": 58.402
+      },
+      "unrecorded": {
+        "route": [
+          93,
+          23
+        ],
+        "site_m": 53.801
+      },
+      "arms": [
+        "empty",
+        "van-caution",
+        "persistent"
+      ]
+    },
+    {
+      "id": "03-a-85123",
+      "site_block": "03-a",
+      "seed": 85123,
+      "town": "Town03",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          67,
+          15
+        ],
+        "site_m": 58.402
+      },
+      "unrecorded": {
+        "route": [
+          93,
+          23
+        ],
+        "site_m": 53.801
+      },
+      "arms": [
+        "persistent",
+        "empty",
+        "van-caution"
+      ]
+    },
+    {
+      "id": "03-b-85124",
+      "site_block": "03-b",
+      "seed": 85124,
+      "town": "Town03",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          92,
+          208
+        ],
+        "site_m": 63.371
+      },
+      "unrecorded": {
+        "route": [
+          63,
+          154
+        ],
+        "site_m": 41.0
+      },
+      "arms": [
+        "empty",
+        "persistent",
+        "van-caution"
+      ]
+    },
+    {
+      "id": "03-b-85125",
+      "site_block": "03-b",
+      "seed": 85125,
+      "town": "Town03",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          92,
+          208
+        ],
+        "site_m": 63.371
+      },
+      "unrecorded": {
+        "route": [
+          63,
+          154
+        ],
+        "site_m": 41.0
+      },
+      "arms": [
+        "persistent",
+        "van-caution",
+        "empty"
+      ]
+    },
+    {
+      "id": "03-b-85126",
+      "site_block": "03-b",
+      "seed": 85126,
+      "town": "Town03",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          92,
+          208
+        ],
+        "site_m": 63.371
+      },
+      "unrecorded": {
+        "route": [
+          63,
+          154
+        ],
+        "site_m": 41.0
+      },
+      "arms": [
+        "van-caution",
+        "empty",
+        "persistent"
+      ]
+    },
+    {
+      "id": "03-c-85127",
+      "site_block": "03-c",
+      "seed": 85127,
+      "town": "Town03",
+      "confirm_ticks": 6,
+      "trigger_m": 8.4,
+      "speed_mps": 4.1,
+      "remembered": {
+        "route": [
+          63,
+          154
+        ],
+        "site_m": 36.0
+      },
+      "unrecorded": {
+        "route": [
+          67,
+          15
+        ],
+        "site_m": 60.402
+      },
+      "arms": [
+        "van-caution",
+        "persistent",
+        "empty"
+      ]
+    },
+    {
+      "id": "03-c-85128",
+      "site_block": "03-c",
+      "seed": 85128,
+      "town": "Town03",
+      "confirm_ticks": 9,
+      "trigger_m": 7.6,
+      "speed_mps": 4.8,
+      "remembered": {
+        "route": [
+          63,
+          154
+        ],
+        "site_m": 36.0
+      },
+      "unrecorded": {
+        "route": [
+          67,
+          15
+        ],
+        "site_m": 60.402
+      },
+      "arms": [
+        "empty",
+        "van-caution",
+        "persistent"
+      ]
+    },
+    {
+      "id": "03-c-85129",
+      "site_block": "03-c",
+      "seed": 85129,
+      "town": "Town03",
+      "confirm_ticks": 9,
+      "trigger_m": 8.0,
+      "speed_mps": 5.3,
+      "remembered": {
+        "route": [
+          63,
+          154
+        ],
+        "site_m": 36.0
+      },
+      "unrecorded": {
+        "route": [
+          67,
+          15
+        ],
+        "site_m": 60.402
+      },
+      "arms": [
+        "persistent",
+        "empty",
+        "van-caution"
+      ]
+    }
+  ],
+  "runtime_s": 300,
+  "detector_cpu_threads": 4,
+  "analysis": {
+    "primary_matched_sample": "For gap and passage comparisons, all three methods must pass the 5 m endpoint at the planned site.",
+    "collision_matched_sample": "For collisions, count matched triplets with a terminal driving outcome from all three methods at the planned site, including collisions and timeouts.",
+    "estimator": "Compute each method pair difference within seed and site, then take the case-weighted mean across eligible triplets.",
+    "gap_metric": "Mean of per-run minimum body gaps; also report the worst observed gap. Empty-van runs have no pedestrian gap.",
+    "passage_metric": "Simulated seconds from reset to the 5 m passage endpoint.",
+    "confidence_intervals": "95% percentile bootstrap over geographic site blocks with 20,000 resamples; retain all eligible matched cases in a sampled block. A degenerate empirical interval reflects no observed variation.",
+    "bootstrap_seed": 19596,
+    "contrasts": [
+      [
+        "persistent",
+        "empty"
+      ],
+      [
+        "van-caution",
+        "empty"
+      ],
+      [
+        "persistent",
+        "van-caution"
+      ]
+    ],
+    "placement_tolerance_m": 0.6,
+    "draws": 20000,
+    "no_replacements": true
+  }
+}

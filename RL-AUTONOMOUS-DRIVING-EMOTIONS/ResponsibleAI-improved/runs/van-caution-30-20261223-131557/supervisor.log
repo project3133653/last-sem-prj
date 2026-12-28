@@ -1,0 +1,13 @@
+{"stage": "record", "town": "Town01", "shard": 1, "attempt": 1, "port": 2690, "exit_code": 0, "log": "servers/record-Town01-1-1/batch.log"}
+{"stage": "record", "town": "Town01", "shard": 0, "attempt": 1, "port": 2610, "exit_code": 0, "log": "servers/record-Town01-0-1/batch.log"}
+{"stage": "record", "town": "Town02", "shard": 0, "attempt": 1, "port": 2810, "exit_code": 0, "log": "servers/record-Town02-0-1/batch.log"}
+{"stage": "record", "town": "Town02", "shard": 1, "attempt": 1, "port": 2890, "exit_code": 0, "log": "servers/record-Town02-1-1/batch.log"}
+{"stage": "record", "town": "Town03", "shard": 0, "attempt": 1, "port": 3010, "exit_code": 0, "log": "servers/record-Town03-0-1/batch.log"}
+{"stage": "record", "town": "Town03", "shard": 1, "attempt": 1, "port": 3090, "exit_code": 0, "log": "servers/record-Town03-1-1/batch.log"}
+{"stage": "replay", "town": "Town01", "shard": 1, "attempt": 1, "port": 2730, "exit_code": 0, "log": "servers/replay-Town01-1-1/batch.log"}
+{"stage": "replay", "town": "Town01", "shard": 0, "attempt": 1, "port": 2650, "exit_code": 0, "log": "servers/replay-Town01-0-1/batch.log"}
+{"stage": "replay", "town": "Town02", "shard": 0, "attempt": 1, "port": 2850, "exit_code": 0, "log": "servers/replay-Town02-0-1/batch.log"}
+{"stage": "replay", "town": "Town02", "shard": 1, "attempt": 1, "port": 2930, "exit_code": 0, "log": "servers/replay-Town02-1-1/batch.log"}
+{"stage": "replay", "town": "Town03", "shard": 0, "attempt": 1, "port": 3050, "exit_code": 0, "log": "servers/replay-Town03-0-1/batch.log"}
+{"stage": "replay", "town": "Town03", "shard": 1, "attempt": 1, "port": 3130, "exit_code": 0, "log": "servers/replay-Town03-1-1/batch.log"}
+Workers complete

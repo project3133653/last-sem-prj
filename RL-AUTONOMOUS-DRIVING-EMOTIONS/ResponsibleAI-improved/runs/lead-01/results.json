@@ -1,0 +1,32 @@
+[
+  {
+    "episode": 1,
+    "seed": 100,
+    "steps": 62,
+    "outcome": "collision",
+    "collision_type": "vehicle.audi.a2",
+    "progress_m": 20.262164456848055,
+    "return_sum": -97.60878552727979,
+    "leads": 1,
+    "pedestrians": 0,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 56,
+    "traffic_actors": 1
+  },
+  {
+    "episode": 2,
+    "seed": 101,
+    "steps": 60,
+    "outcome": "collision",
+    "collision_type": "vehicle.audi.a2",
+    "progress_m": 19.848251034997254,
+    "return_sum": -98.10820584444309,
+    "leads": 1,
+    "pedestrians": 0,
+    "lead_near_misses": 0,
+    "red_light_violations": 0,
+    "trigger_tick": 56,
+    "traffic_actors": 1
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "variant": "A",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2020,
+  "seed": 100,
+  "scenario": "mixed",
+  "schedule": [
+    "clear",
+    "lead",
+    "crossing",
+    "lead-clear"
+  ],
+  "route": [
+    0,
+    72
+  ],
+  "max_steps": 32,
+  "vehicles": 25,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/ppo-check-09",
+  "steps": 128,
+  "rollout": 32,
+  "training": true
+}

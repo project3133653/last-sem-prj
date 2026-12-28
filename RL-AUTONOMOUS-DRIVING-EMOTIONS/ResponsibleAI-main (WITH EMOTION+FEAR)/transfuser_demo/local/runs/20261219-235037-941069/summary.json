@@ -1,0 +1,29 @@
+{
+  "outcome": "incomplete_occlusion",
+  "town": "Town02",
+  "route": [
+    28,
+    83
+  ],
+  "checkpoint": "all_towns/model_0030_0.pth",
+  "revision": "48e6a6dbcb133220333bd65e242fbc2b492bb15b",
+  "distance_m": 81.44,
+  "peak_kmh": 69.8,
+  "frames": 143,
+  "goal_distance_m": 148.39,
+  "collision_with": [],
+  "case": "truck",
+  "truck": "vehicle.carlamotors.carlacola",
+  "fps": 20,
+  "trigger_tick": 105,
+  "trigger_speed_kmh": 60.64,
+  "walker_mps": 3.2,
+  "visibility_ticks": {
+    "visible": 75
+  },
+  "occlusion_verified": false,
+  "hidden_s": null,
+  "min_gap_m": 0.3405025527990012,
+  "lidar_live": true,
+  "camera_loss_frames": 0
+}

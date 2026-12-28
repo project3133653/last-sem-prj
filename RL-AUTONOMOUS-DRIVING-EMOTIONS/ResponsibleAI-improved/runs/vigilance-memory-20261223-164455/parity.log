@@ -1,0 +1,15 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+CARLA 0.9.15 loading Town02
+Verified CARLA map Town02
+Crossing sites (m) [76.2]
+Episode 1, seed 85210, occluded, 2 traffic actors, gap 60.0 m
+Score hidden 85210 incomplete 4500
+CARLA 0.9.15 loading Town02
+Verified CARLA map Town02
+Crossing sites (m) [76.2]
+Episode 1, seed 85210, occluded, 2 traffic actors, gap 60.0 m
+Score hidden 85210 incomplete 4500
+Empty-store parity passed for 4500 ticks

@@ -1,0 +1,17 @@
+{
+  "mode": "synthetic",
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "seed": 100,
+  "warmup_steps": 512,
+  "timed_steps": 2048,
+  "results": {
+    "cpu": {
+      "seconds": 1.1536668610060588,
+      "steps_per_second": 1775.2091779892467
+    },
+    "cuda": {
+      "seconds": 3.928940051991958,
+      "steps_per_second": 521.260180328196
+    }
+  }
+}

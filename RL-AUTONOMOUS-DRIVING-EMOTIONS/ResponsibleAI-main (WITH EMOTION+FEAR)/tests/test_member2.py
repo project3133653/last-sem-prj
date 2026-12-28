@@ -113,4 +113,3 @@ class Member2Snapshot(unittest.TestCase):
         for variant, expected in zip("ABCD", [(0.,0.),(v,0.),(0.,m),(v,m)]):
             np.testing.assert_allclose(h.features(variant,0.), expected)
         self.assertAlmostEqual(h.vigilance, .4)
-

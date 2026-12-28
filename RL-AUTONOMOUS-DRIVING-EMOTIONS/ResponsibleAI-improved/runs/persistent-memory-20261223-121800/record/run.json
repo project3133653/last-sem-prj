@@ -1,0 +1,58 @@
+{
+  "variant": "multiple",
+  "reward_version": "A3",
+  "map": "Town02",
+  "fps": 15,
+  "targets_kmh": [
+    0,
+    12,
+    25
+  ],
+  "emotion_weight": 0.1,
+  "fear_weight": 0.05,
+  "port": 2160,
+  "seed": 84500,
+  "scenario": "occluded",
+  "schedule": [
+    "occluded"
+  ],
+  "route": [
+    28,
+    83
+  ],
+  "max_steps": 310,
+  "vehicles": 25,
+  "with_traffic": false,
+  "gui": false,
+  "video": false,
+  "emergency_brake": false,
+  "output_dir": "runs/persistent-memory-20261223-121800/record",
+  "crossings": 1,
+  "vary_crossings": false,
+  "town": "Town02",
+  "roadside": true,
+  "training": false,
+  "assist": false,
+  "model": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/actor-fit-20261217-113051-812018/model.zip",
+  "confirm_ticks": 1,
+  "study": {
+    "port": 2160,
+    "seed": 84500,
+    "count": 2,
+    "group": "both",
+    "variants": null,
+    "confirm_ticks": 1,
+    "short": false,
+    "gui": false,
+    "video": false,
+    "persistent": "record",
+    "memory_dir": "runs/persistent-memory-20261223-121800/stores",
+    "output_dir": "runs/persistent-memory-20261223-121800/record"
+  },
+  "variants": [
+    "C"
+  ],
+  "training_method": "ppo_bc + saved history columns",
+  "training_reward": "A2",
+  "history_columns": "/home/ai-81/Carla-project/RL-AUTONOMOUS-DRIVING-EMOTIONS/ResponsibleAI-improved/runs/memory-pilot-20261217-231053-784148/history_columns.npy"
+}

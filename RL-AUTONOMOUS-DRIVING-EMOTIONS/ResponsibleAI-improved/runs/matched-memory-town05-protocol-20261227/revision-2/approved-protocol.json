@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "sha256": {
+    "model_sha256": "67d52e4d8b5e223e2e311cd80e6934582124330fc9c5369b483f8b52cb326c8f",
+    "baseline_sha256": "6eaec1a62c05085bc68c41b9a02fabf7f1f3c4c92089f4127f1f6d5d95c2f7a3",
+    "columns_sha256": "f0cec5ac31a900b44bcbb7cb1f296158bbedcba0bc46eb28bc10618501e9ed99"
+  },
+  "camera_fov_deg": 90,
+  "fps": 15,
+  "extra_stop_margin_m": 1.5,
+  "limit_ticks": 4500,
+  "video": false,
+  "start": "Station is OpenDRIVE s in metres. Ego stationary, 54 station metres upstream.",
+  "placement_tolerance_m": 0.6,
+  "passage": "First tick ego passes site + 5 m; time since visit reset. Timeout and unavailable metrics explicitly reported.",
+  "walker": "Right curb, parked van present on every visit, 4.1 m/s straight across, fixed trigger from first visit control tick, no distance fallback. Same actor blueprint, transform, control sequence and seed within pair.",
+  "motion_check": "Compare world xyz each matched tick up to contact or end of common trace at 0.01 m tolerance, movement onset same tick. Report any divergence and unmatched tail. Collision still counted.",
+  "stores": "Reset at each site. Both exposure arms start empty, record for audit, no retrieved risk. Freeze enabled exposure store, reload in fresh process per revisit. Off retrieves nothing. Unfamiliar starts empty on every visit. No learning during tests.",
+  "brake": "First executed brake >=0.05 at speed >2 km/h within 40 m before crossing. Record time since reset, signed distance upstream, ego speed, and timing relative to detection; missing onset stays missing.",
+  "report": "All runs, reasons, first raw pixel and six-frame confirmation separately, reset M, stored segment risk, first nonzero M tick. Compare decisions per tick on unfamiliar sites including requested and executed actions. Memory-on minus off; paired times and gaps only when defined, with denominators. Timeout and collision counted separately; no replacements, no tuning.",
+  "sensitivity": {
+    "samples": 256,
+    "switches": 240,
+    "stored_M": 0.6499191810877,
+    "neutral_auxiliary_hazard_cues": true
+  },
+  "title": "Town05 new-town test",
+  "kinematics": "Independent design model. From rest 54 m upstream accelerate at 1.5 m/s^2 to 25 km/h. Fast holds cruise. Slow uses same approach then decelerates at 2.0 m/s^2 at 25 m upstream to 12 km/h. Walker centreline time 3.45/4.1 s after command. Aim ego centre at crossing at walker centreline; trigger = round(15*(arrival_time-3.45/4.1)). Speeds from code, accelerations assumed. No Town05 drives or prior performance used.",
+  "forecast": "Fast centre arrival 10.091 s, slow 13.013 s. Signed upstream distances are kinematic predictions using the scenario path, not measurements. Signals, van visibility, steering and observed memory can change them.",
+  "fixed_clocks": "139 for exposure and unfamiliar hazards (both clean stores); both 139 and 183 on each remembered hazard. Skip trigger only on empty visits. No distance fallback or retiming.",
+  "eligibility": "Exposure must record positive risk on the intended segment. Check both exposure logs against each other and store before revisits. Empty/wrong segment or zero recorded M invalidates that site for memory efficacy. Log resets, store and effective M separately. Run and retain both visits with whatever was actually recorded, never fabricate positive memory. No replacements.",
+  "conflict": "At scheduled walker release, evaluate counterfactual unchanged ego speed along route from measured pose, projecting measured ego footprint; predict oriented footprint intersection with the walking actor frame-by-frame along the observed walker path for its complete scripted traversal (linear interpolation and swept boxes between samples, horizontal plane). Include overlap at zero speed. Label possible-conflict if overlapping at any time or actual collision with walker, otherwise no-conflict. If ego already passed mark passed-before-trigger, a no-conflict. Empty visits are separate controls. Missing geometry/actor data is unclassifiable, never a no-conflict. Label each arm independently. Report all four paired classifications and no-conflict separately. Distinguish prevention by pre-trigger braking from an inherently nonthreatening fixture without claiming causality from the label alone.",
+  "motion": "Continue actor-only telemetry through the scripted crossing when passage occurs before/within crossing if possible. Score passage at the original boundary. Verify spawn and actual trajectory at matched ticks, flag mismatch >0.01 m or differing motion onset; compare up to contact and flag any unverified tail. No silent retries, moves or deletions.",
+  "benefit": "Compare paired memory-on minus off on valid remembered hazards with equal weight per site, first by clock and then within-site averaging. A pass requires mean brake onset at least 0.5 seconds earlier OR mean minimum gap at least 0.5 metres larger. Neither mean may worsen by more than 0.5 in its respective units. Require the same benefit threshold and no material worsening in the subset whose no-memory arm faced a possible conflict. No newly introduced collision or timeout on any matched remembered hazard. Unavailable measurements cannot earn a pass. Report denominators, missing/unilateral onsets, signs and all raw outcomes. Empty-site time difference is the cost. Report by road, overall, and excluding road 37.",
+  "run_count": {
+    "exposures": 16,
+    "remembered_hazards": 32,
+    "remembered_empty": 16,
+    "unfamiliar_hazards": 16,
+    "unfamiliar_empty": 16
+  },
+  "approved_revision": "Revision 2 with approved scoring amendment only. Exact same drive schedule.",
+  "schedule_sha256": "509b7379d7b785d96818eb9dfe9d5f9bac544f62a7a6ef46df4ca0a1c1959799"
+}

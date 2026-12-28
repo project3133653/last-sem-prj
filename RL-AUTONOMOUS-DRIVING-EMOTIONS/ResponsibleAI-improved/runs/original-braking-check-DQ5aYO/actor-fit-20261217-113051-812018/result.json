@@ -1,0 +1,32 @@
+{
+  "model": "runs/actor-fit-20261217-113051-812018/model.zip",
+  "seed": 205,
+  "route": [
+    28,
+    83
+  ],
+  "original_braking": true,
+  "steps": 1456,
+  "outcome": "success",
+  "violations": 0,
+  "stops": [
+    [
+      18,
+      5.07,
+      5.07,
+      200
+    ],
+    [
+      8,
+      4.63,
+      4.63,
+      67
+    ],
+    [
+      5,
+      4.24,
+      4.24,
+      421
+    ]
+  ]
+}

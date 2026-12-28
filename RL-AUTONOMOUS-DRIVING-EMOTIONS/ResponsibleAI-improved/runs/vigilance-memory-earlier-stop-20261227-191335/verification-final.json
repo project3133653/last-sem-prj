@@ -1,0 +1,22 @@
+{
+  "camera_fov_deg": 90,
+  "release_conditions_unchanged": true,
+  "memory_rules_unchanged": true,
+  "source_changes": [
+    "zero-default per-instance distance",
+    "distance added to unresolved STOP boundary"
+  ],
+  "final_extra_stop_distance_m": 1.5,
+  "blackout_mask_ticks": [
+    142,
+    390
+  ],
+  "blackout_stationary_ticks": [
+    146,
+    390
+  ],
+  "blackout_brake": 1.0,
+  "blackout_throttle": 0.0,
+  "no_pre_dropout_decision_differences": true,
+  "unit_tests_passed": 77
+}

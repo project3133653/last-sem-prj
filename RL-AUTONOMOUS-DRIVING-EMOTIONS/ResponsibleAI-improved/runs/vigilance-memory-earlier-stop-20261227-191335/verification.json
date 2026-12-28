@@ -1,0 +1,12 @@
+{
+  "only_recovery_changes": [
+    "zero-default distance",
+    "distance added to unresolved STOP boundary"
+  ],
+  "release_conditions_unchanged": true,
+  "blackout_masked_ticks": [
+    142,
+    390
+  ],
+  "blackout_all_masked_frames_command_stop": false
+}
